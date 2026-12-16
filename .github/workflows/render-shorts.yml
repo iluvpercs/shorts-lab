@@ -38,7 +38,7 @@ jobs:
           pip install -q edge-tts pillow requests
 
       - name: Render every script on the cloud runner
-        run: python scripts/make_short.py --all
+        run: python scripts/make_short.py --all --caps karaoke
 
       - name: Upload videos as build artifacts
         uses: actions/upload-artifact@v4
@@ -51,7 +51,7 @@ jobs:
 
       - name: Upload to YouTube
         if: env.YOUTUBE_CLIENT_ID != '' && env.YOUTUBE_REFRESH_TOKEN != ''
-        run: python scripts/upload.py --all
+        run: python scripts/upload.py --all --schedule --intervals 2,3,4,6 --limit 6
 
       - name: Save upload state
         if: env.YOUTUBE_CLIENT_ID != '' && env.YOUTUBE_REFRESH_TOKEN != ''

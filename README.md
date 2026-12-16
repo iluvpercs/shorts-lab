@@ -111,7 +111,29 @@ At 10 Shorts/week the honest timeline is **4–8 months to the first tier, 8–1
 
 ---
 
-## Cloud rendering (GitHub Actions — nothing runs on your PC)
+### Scheduling uploads (one by one, staggered)
+
+`upload.py` supports spaced publish times using YouTube's native `publishAt` (videos upload now, go public automatically at each slot):
+
+```powershell
+# start immediately: slots at now, +2h, +5h, +9h, +15h ... (interval cycle 2,3,4,6)
+python scripts/upload.py --all --schedule --intervals 2,3,4,6 --limit 6
+# pick a start time
+python scripts/upload.py --all --schedule --schedule-start "2026-12-16T18:00"
+```
+
+`--dry-run` prints the planned slot for every video without uploading. State (`data/uploaded.json`) records `publishAt` so nothing double-uploads.
+
+**Quota cap:** each upload costs 1,600 API units, daily free quota is 10,000 → **max 6 uploads/day per Google Cloud project**. For more, request a free quota increase in Cloud Console (APIs & Services → YouTube Data API v3 → Quotas) or upload on later days — the scheduler picks up new videos automatically. And yes, no processing/upload limit issue: YouTube's 15-video-per-day per-channel cap only applies to *new channels* (first 24h/30 days), so 6/day is safe.
+
+### Counter that goes up
+
+`#counter: LIE 1/3` (or `TRAP 1/10`) auto-increments with video progress: 1/3 → 2/3 → 3/3. It accepts any `text N/M` or `N of M`.
+
+### Karaoke captions (default in cloud)
+`--caps karaoke` highlights each word yellow as it is spoken (`--highlight "&H0000E5FF"` to change). `--caps phrase` gives the old whole-phrase style.
+
+### Cloud rendering (GitHub Actions — nothing runs on your PC)
 
 Push to the repo or click **Actions → render-shorts → Run workflow**. The runner installs ffmpeg, renders all `scripts-text/*.txt` into stickman Shorts, uploads them as the **shorts** artifact, and (if OAuth secrets are set) publishes them to YouTube.
 

@@ -6,8 +6,16 @@ No microphone needed. No editor needed.
 
   python scripts/make_short.py scripts-text/001-sample.txt
   python scripts/make_short.py scripts-text/001-sample.txt --bg assets/desk.jpg --voice en-US-AvaMultilingualNeural
+  python scripts/make_short.py scripts-text/001-sample.txt --caps karaoke
+  python scripts/make_short.py scripts-text/001-sample.txt --caps karaoke --highlight "&H0000E5FF"
   python scripts/make_short.py --all
   python scripts/make_short.py --voices
+
+Caption modes:
+  --caps phrase     Whole phrase shown at once (default, white text).
+  --caps karaoke    Word-by-word highlighted captions: the active word uses
+                    --highlight (default yellow &H0000E5FF, ASS BGR hex) while
+                    unsung words stay in --color (default white).
 
 Output lands in output/<name>.mp4 plus a matching .srt.
 """
@@ -145,10 +153,11 @@ def group_cues(words: list[dict], max_words: int = 3, max_chars: int = 16) -> li
         cur.append(w)
         text = " ".join(x["text"] for x in cur)
         if len(cur) >= max_words or len(text) >= max_chars or re.search(r"[.!?,;:]$", w["text"]):
-            cues.append({"text": text, "start": cur[0]["start"], "end": cur[-1]["end"]})
+            cues.append({"text": text, "start": cur[0]["start"], "end": cur[-1]["end"], "words": list(cur)})
             cur = []
     if cur:
-        cues.append({"text": " ".join(x["text"] for x in cur), "start": cur[0]["start"], "end": cur[-1]["end"]})
+        cues.append({"text": " ".join(x["text"] for x in cur), "start": cur[0]["start"],
+                     "end": cur[-1]["end"], "words": list(cur)})
 
     # hold each cue until the next one starts so there is no flicker gap
     for i in range(len(cues) - 1):
@@ -167,7 +176,34 @@ def ts(sec: float) -> str:
     return f"{h}:{m:02d}:{s:05.2f}"
 
 
-def write_ass(cues: list[dict], path: Path, font: str, size: int, color: str, margin_v: int):
+def karaoke_text(cue: dict, cue_end: float | None = None) -> str:
+    """Build ASS karaoke text: {\\k<cs>}WORD ... with a trailing gap to cue end."""
+    words = cue.get("words")
+    if not words:
+        words = [{"text": cue["text"], "start": cue["start"], "end": cue.get("end", cue_end or cue["start"])}]
+    end = cue["end"] if cue_end is None else cue_end
+    parts = []
+    used_cs = 0
+    for w in words:
+        dur_cs = max(1, int(round((w["end"] - w["start"]) * 100)))
+        used_cs += dur_cs
+        word = w["text"].upper().replace("\n", " ")
+        parts.append(f"{{\\k{dur_cs}}}{word} ")
+    cue_cs = max(1, int(round((end - cue["start"]) * 100)))
+    remaining = cue_cs - used_cs
+    if remaining > 0:
+        parts.append(f"{{\\k{remaining}}}")
+    return "".join(parts)
+
+
+def write_ass(cues: list[dict], path: Path, font: str, size: int, color: str, margin_v: int,
+              caps: str = "phrase", highlight: str = "&H0000E5FF"):
+    if caps == "karaoke":
+        style = (f"Style: Main,{font},{size},{highlight},{color},&H00000000,&H80000000,"
+                 f"-1,0,0,0,100,100,0,0,1,9,2,2,90,90,{margin_v},1")
+    else:
+        style = (f"Style: Main,{font},{size},{color},&H000000FF,&H00000000,&H80000000,"
+                 f"-1,0,0,0,100,100,0,0,1,9,2,2,90,90,{margin_v},1")
     head = f"""[Script Info]
 ScriptType: v4.00+
 PlayResX: {W}
@@ -177,14 +213,17 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Main,{font},{size},{color},&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,2,2,90,90,{margin_v},1
+{style}
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     lines = []
     for c in cues:
-        text = c["text"].upper().replace("\n", " ")
+        if caps == "karaoke":
+            text = karaoke_text(c)
+        else:
+            text = c["text"].upper().replace("\n", " ")
         lines.append(f"Dialogue: 0,{ts(c['start'])},{ts(c['end'])},Main,,0,0,0,,{text}")
     path.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
 
@@ -349,7 +388,8 @@ def make_one(ffmpeg: str, script_path: Path, args) -> Path:
     dur = min(dur, args.max_seconds)
     cues = group_cues(words)
     ass = work / "captions.ass"
-    write_ass(cues, ass, args.font, args.size, args.color, args.margin_v)
+    write_ass(cues, ass, args.font, args.size, args.color, args.margin_v,
+              caps=args.caps, highlight=args.highlight)
     write_srt(cues, work / "captions.srt")
 
     out = OUT / f"{name}.mp4"
@@ -377,7 +417,12 @@ def main():
     p.add_argument("--bg", default="", help="background image or video (gradient style only)")
     p.add_argument("--font", default="Arial" if os.name == "nt" else "DejaVu Sans")
     p.add_argument("--size", type=int, default=92)
-    p.add_argument("--color", default="&H00FFFFFF", help="ASS colour, BGR hex. yellow = &H0000E5FF")
+    p.add_argument("--color", default="&H00FFFFFF", help="BASE text colour, ASS BGR hex. yellow = &H0000E5FF")
+    p.add_argument("--caps", default="phrase", choices=["phrase", "karaoke"],
+                   help="caption mode: phrase = whole phrase at once (default), "
+                        "karaoke = highlight the active word as it is spoken")
+    p.add_argument("--highlight", default="&H0000E5FF",
+                   help="active-word colour for --caps karaoke, ASS BGR hex (default yellow &H0000E5FF)")
     p.add_argument("--margin-v", type=int, default=430)
     p.add_argument("--crf", type=int, default=21)
     p.add_argument("--max-seconds", type=float, default=59)

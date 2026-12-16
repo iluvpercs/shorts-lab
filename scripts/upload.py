@@ -11,6 +11,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -75,11 +76,44 @@ def script_meta(mp4_name):
     return title, desc, tags[:15]
 
 
-def upload_one(path: Path, token: str, privacy: str, category: str = "28") -> str:
+def next_slots(start: datetime, count: int, intervals: list[float]) -> list[datetime]:
+    """Slot 1 = start, then each next slot adds intervals[i % len] (hours)."""
+    out, t = [], start
+    for i in range(count):
+        out.append(t)
+        if i < count - 1:
+            t = t + timedelta(hours=intervals[i % len(intervals)])
+    return out
+
+
+def parse_start(text: str) -> datetime:
+    if not text:
+        return datetime.now(timezone.utc).replace(microsecond=0)
+    s = text.strip()
+    if s.endswith("Z"):
+        dt = datetime.fromisoformat(s[:-1]).replace(tzinfo=timezone.utc)
+    elif "T" in s or " " in s:
+        try:
+            dt = datetime.fromisoformat(s)
+        except ValueError:
+            die(f"Bad --schedule-start: {text}")
+        local = datetime.now().astimezone().tzinfo
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=local)
+    else:
+        die("Use ISO like 2026-12-16T18:00 or 2026-12-16T18:00:00Z")
+    return dt.astimezone(timezone.utc).replace(microsecond=0)
+
+
+def upload_one(path: Path, token: str, privacy: str, category: str = "28",
+               publish_at: datetime | None = None) -> str:
     title, desc, tags = script_meta(path.stem)
+    status = {"privacyStatus": "private" if publish_at else privacy, "selfDeclaredMadeForKids": False}
+    if publish_at:
+        status["publishAt"] = publish_at.isoformat().replace("+00:00", "Z")
     meta = {
         "snippet": {"title": title, "description": desc, "tags": tags, "categoryId": category},
-        "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False},
+        "status": status,
     }
     raw = json.dumps(meta).encode()
     size = path.stat().st_size
@@ -122,6 +156,12 @@ def main():
     p.add_argument("--only", default="", help="comma separated names like 004-usb-colors")
     p.add_argument("--privacy", default=env("YT_PRIVACY") or "public",
                    choices=["public", "unlisted", "private"])
+    p.add_argument("--schedule", action="store_true", help="stagger publish times")
+    p.add_argument("--schedule-start", default="",
+                   help="ISO start, e.g. 2026-12-16T18:00 (local) or ...Z. Default: now")
+    p.add_argument("--intervals", default="2,3,4,6",
+                   help="hours between publish slots, cycled (default 2,3,4,6)")
+    p.add_argument("--limit", type=int, default=0, help="max uploads this run (quota is ~6/day)")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
 
@@ -134,18 +174,39 @@ def main():
         files = [f for f in files if f.stem in wanted or f.name in wanted]
 
     todo = [f for f in files if f.name not in state]
+    if args.limit:
+        todo = todo[:args.limit]
+
+    intervals = [float(x) for x in args.intervals.split(",") if x.strip()] or [2, 3, 4, 6]
+    if args.schedule or args.schedule_start:
+        start = parse_start(args.schedule_start)
+        slots = next_slots(start, len(todo), intervals)
+    else:
+        slots = [None] * len(todo)
+
     print(f"{len(files)} videos found, {len(todo)} not uploaded yet.")
     if not todo or args.dry_run:
-        for f in todo:
-            print("  would upload:", f.name, "->", script_meta(f.stem)[0])
+        tz = datetime.now().astimezone().tzinfo
+        for f, when in zip(todo, slots):
+            label = when.astimezone(tz).strftime("%a %d %b %H:%M") if when else "immediately"
+            print(f"  would upload: {f.name}  ->  {script_meta(f.stem)[0]}  [{label}]")
         return
 
     token = access_token()
-    for f in todo:
-        vid = upload_one(f, token, args.privacy)
-        state[f.name] = vid
+    for f, when in zip(todo, slots):
+        vid = upload_one(f, token, args.privacy, publish_at=when)
+        state[f.name] = {
+            "id": vid,
+            "publishAt": when.isoformat().replace("+00:00", "Z") if when else None,
+            "uploadedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
+        }
         STATE.write_text(json.dumps(state, indent=2), encoding="utf-8")
-        print(f"✅ {f.name} -> https://youtube.com/shorts/{vid}")
+        if when:
+            tz = datetime.now().astimezone().tzinfo
+            label = "scheduled for " + when.astimezone(tz).strftime("%a %d %b %H:%M")
+        else:
+            label = "published"
+        print(f"✅ {f.name} -> https://youtube.com/shorts/{vid}  ({label})")
 
 
 if __name__ == "__main__":
