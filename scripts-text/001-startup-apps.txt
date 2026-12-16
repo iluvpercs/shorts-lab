@@ -1,0 +1,2 @@
+#title: Startup Apps Are Slowing Your PC
+Your PC feels slow for one reason. Windows is wasting memory on stuff you never use. Press Control Shift Escape. Click Startup apps. Sort by status. Everything here boots every single time you turn the PC on. You probably need three of them. Disable the rest. Reboot and time it. That's the whole fix. Free, permanent, takes forty seconds. Follow for more PC fixes that actually work.

@@ -1,0 +1,2 @@
+#title: Windows God Mode Is Hidden In Here
+Windows has a hidden folder that unlocks every setting in one place. It's called God Mode. Right click your desktop, make a new folder, then paste this exact name. GodMode with the curly brackets and the long string of numbers. The folder icon changes, and inside it is every control panel setting Windows has, in one list. No more hunting through menus. This has shipped in Windows for fifteen years and almost nobody knows it exists. The exact text is in the description.

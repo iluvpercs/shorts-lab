@@ -1,0 +1,2 @@
+#title: Stop Dragging Windows Around
+Stop dragging windows around. Hold Windows and press an arrow key. The window snaps to half the screen. Press it twice and it goes to a quarter. Now hold Windows and press Z. You get every layout option at once, and you can pick where each window lands. This is how people with two monitors work on one. Learn it once and you'll never drag a window again.

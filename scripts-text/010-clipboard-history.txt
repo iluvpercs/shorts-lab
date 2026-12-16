@@ -1,0 +1,2 @@
+#title: Clipboard History Is Off By Default
+You copy and paste all day and you're doing it the slow way. Windows has a clipboard history and it's off by default. Press Windows and V. Then turn it on. Now press Windows and V again and every single thing you copied is there. Text from an hour ago, links from yesterday. Pin the ones you use daily. This is the single most useful Windows feature nobody enables. Do it now and thank me at work tomorrow.

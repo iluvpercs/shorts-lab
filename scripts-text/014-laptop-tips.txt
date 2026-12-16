@@ -1,0 +1,2 @@
+#title: 3 Things I Wish I Knew About Laptops
+Three things I wish I knew about laptops. One. Never buy one with soldered RAM unless you're certain. It's the difference between a five year laptop and a two year laptop. Two. Battery life claims are tested at half brightness with nothing running. Halve whatever the box says. Three. The charger matters. A weak charger makes a fast laptop feel slow, because it throttles to survive. Nobody tells you these in the store.

@@ -1,0 +1,2 @@
+#title: Turn Off Windows Ads Right Now
+Windows is showing you ads and you agreed to it. Open Settings, then Privacy and security, then General. Turn off every option on that page. Now go to Notifications and turn off the ones from Windows itself. Then search for suggested content and disable that too. That's it. No more tips, no more suggested apps, no more ads in your start menu. Windows should be quiet. Make it quiet.

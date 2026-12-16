@@ -1,0 +1,3 @@
+#title: Your USB Cable Is Lying To You
+#counter: LIE 1/3
+Your USB cable is lying to you. Look at the plastic inside the plug. Black or white means USB 2. That's from 2000 and it's slow. Blue means 3.0. Teal or red means it's fast enough for an external drive. And if it has a lightning bolt, it charges. Same cable, same shape, completely different speeds. Check every cable you own right now. The one charging your phone is probably the slowest one in the house. Follow for more hardware lies.

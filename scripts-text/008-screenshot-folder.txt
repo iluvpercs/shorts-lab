@@ -1,0 +1,2 @@
+#title: Screenshots Keep Disappearing - Fix It
+Every screenshot you take saves to the same folder and you never find it again. Here's the fix. Open the Snipping Tool, click the three dots, then settings. Change the save location to your desktop. Now every screenshot lands somewhere you actually look. Takes ten seconds, saves you ten minutes a week. Follow for the small Windows changes nobody bothers to make.

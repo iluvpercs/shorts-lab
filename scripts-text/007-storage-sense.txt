@@ -1,0 +1,2 @@
+#title: Your Drive Is Full (Not Your Files)
+Your drive is full and it's not your files. It's Windows keeping old updates you'll never use. Open Settings, go to System, then Storage. Turn on Storage Sense. Now set it to delete temporary files and old updates automatically. Most people are carrying twenty to forty gigabytes of nothing. This takes thirty seconds and you never think about it again. Do it now, before you buy a bigger drive you don't need. Follow for the fixes Microsoft should have shipped by default.
