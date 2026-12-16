@@ -1,0 +1,5 @@
+#title: Why a $5 Ethernet Cable Beats WiFi
+#counter: PLUG 1/3
+#desc: See why a cheap Ethernet cable beats Wi-Fi for stable speed, lower ping, and no lag spikes, and when to plug one in. Follow for more easy PC fixes.
+#tags: ethernet cable, ethernet vs wifi, wifi tips, ethernet, ping, lag fix, home network, internet speed, pc tips, gaming tips, networking, tech tips
+Stop blaming your router. This cheap cable is faster. One, grab any Ethernet cable, even a five dollar one, and plug it from your router straight into your PC. Two, that connection never fights your neighbors for airwaves and ignores walls and distance. Three, you get full speed, lower ping, and no random lag spikes during downloads or ranked matches. Wi-Fi is great for phones. Your desk PC deserves a cable. Follow for more speed fixes.

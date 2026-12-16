@@ -1,0 +1,5 @@
+#title: Check Any Free App Before You Install It
+#counter: CHECK 1/3
+#desc: A quick three-step check for any free app: vet the publisher, review the project, and scan the installer before it touches your PC. Follow for more safe PC tips.
+#tags: free apps, pc security, virustotal, windows sandbox, safe downloads, check apps, free software, malware, pc tips, tech tips, windows tips, cybersecurity
+That free app looks great. Check it before you install. One. Find out who made it. A brand new publisher with no website and no history is a red flag. Two. If the code is on GitHub, check how many people use and review it. Popular isn't proof, but zero history is a warning. Three. Scan the installer on VirusTotal, or better, open it in Windows Sandbox first. It takes two minutes and saves your whole PC. Follow for more safe free tools.

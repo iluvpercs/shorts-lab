@@ -1,0 +1,5 @@
+#title: 2.4GHz vs 5GHz: Pick the Right WiFi Band
+#counter: BAND 1/3
+#desc: Learn the real difference between 2.4GHz and 5GHz Wi-Fi, and which band to use for speed, range, and smart home devices. Follow for more Wi-Fi tips.
+#tags: 2.4ghz, 5ghz, wifi bands, wifi tips, wifi speed, router tips, home network, frequency bands, internet tips, pc tips, tech tips, networking
+Your router has two signals. One is slower. The 2.4 gigahertz band travels farther and pushes through walls better, but it's slower and crowded by neighbors, Bluetooth, and even microwaves. The 5 gigahertz band is much faster, but its range is shorter and walls slow it down quickly. So use 5 gigahertz when you're close to the router and streaming or gaming. Use 2.4 gigahertz in far rooms or for smart home gadgets. Follow for more Wi-Fi fixes.

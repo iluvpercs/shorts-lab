@@ -1,0 +1,5 @@
+#title: Turn Your Old Android Into a Free Stream Deck
+#counter: DECK 1/3
+#desc: Give an old Android phone a second life as a free touch control panel for your PC with programmable macro buttons. Follow for more free PC tricks.
+#tags: old android, stream deck, android tips, macro deck, diy tech, free pc tools, phone tricks, android tricks, pc setup, desk setup, tech tips, diy
+Don't sell that old phone. Turn it into buttons. One. Dig out that old Android and install a free button pad app like Macro Deck. Two. Install its companion program on your PC and connect both to the same Wi-Fi. Three. Fill the screen with buttons for mute, record, scene switches, or any keyboard shortcut. You get a touch control panel for zero dollars. Your dusty phone just got a second job. Follow for more free PC tricks.

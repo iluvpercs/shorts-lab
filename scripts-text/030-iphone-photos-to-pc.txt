@@ -1,0 +1,5 @@
+#title: Move iPhone Photos to Your PC Without Paying
+#counter: CABLE 1/3
+#desc: Transfer photos from iPhone to PC free with a USB cable, the Trust prompt, and the DCIM folder in File Explorer, no iCloud storage needed. Follow for more free PC tricks.
+#tags: iphone to pc, transfer photos, iphone photos, windows tips, iphone tips, dcim folder, file explorer, no icloud, free pc tricks, pc tips, tech tips, iphone backup
+Stop emailing photos to yourself. Do this instead. One. Plug your iPhone into your PC with a USB data cable, not a cheap charge-only cable. Two. Unlock the phone and tap Trust when it asks. Three. On your PC, open File Explorer, click your iPhone under This PC, then open the DCIM folder. Every photo is there. Copy them into a folder you choose. No iCloud storage, no subscription, no email attachments. Follow for more free PC tricks.

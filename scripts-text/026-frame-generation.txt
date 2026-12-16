@@ -1,0 +1,5 @@
+#title: Frame Generation Isn't Free Frames. Here's Why
+#counter: FRAME 1/3
+#desc: Understand what frame generation really does: it smooths motion with AI-guessed frames but doesn't cut input lag or make your GPU faster. Follow for more PC myths.
+#tags: frame generation, dlss, fsr, pc gaming, gaming myths, input lag, gpu, pc tips, gaming tips, tech explained, pc myths, performance
+Frame generation doesn't make your graphics card faster. One. Your GPU still renders real frames. The AI only guesses the frames in between to make motion look smoother. Two. Those extra frames don't cut input lag. Your mouse clicks and key presses still wait on the real ones, so aiming can feel the same or even heavier. Three. It works best when your base frame rate is already decent. Don't use it to fix a slideshow. Follow for more PC myths.

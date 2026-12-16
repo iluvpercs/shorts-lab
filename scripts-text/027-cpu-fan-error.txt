@@ -1,0 +1,5 @@
+#title: CPU Fan Error but It's Spinning? Here's the Fix
+#counter: FAN 1/3
+#desc: Fix the CPU fan error on startup by checking which motherboard header your cooler is plugged into, and what to do if you use a liquid cooler. Follow for more PC fixes.
+#tags: cpu fan error, pc boot error, bios error, cpu cooler, pc troubleshooting, pc fixes, motherboard, cpu_fan header, build tips, pc tips, tech tips, pc hardware
+Your PC says the CPU fan failed. It's still spinning. One. Shut down and unplug the power. Trace the CPU cooler's wire to the motherboard. Two. It should be plugged into the header labeled CPU FAN, not a random system fan port. Many boards throw this error when that header reports nothing, even if a fan spins on another header. Three. Plug it in firmly. Using a liquid cooler? Check your manual. Then boot again. Follow for more PC fixes.
