@@ -57,6 +57,7 @@ def _pt(p, ang_deg, length):
 # (upper arm angle, forearm angle) for left and right; 0=down, 180=up
 POSES = {
     "idle": ((-16, -8), (16, 8)),
+    "walk": ((-34, -20), (34, 22)),
     "point": ((-22, -14), (118, 138)),
     "explain": ((-28, -58), (66, 102)),
     "shrug": ((-72, -152), (72, 152)),
@@ -95,8 +96,13 @@ class StickmanRenderer:
         head = _pt(shoulder, 180 + lean, 96)
         r = 74
 
-        # legs: hip -> knee -> foot on ground
-        for side, a1, a2 in ((-1, -13, -5), (1, 13, 5)):
+        # legs: hip -> knee -> foot on ground (walk cycle when pose == "walk")
+        if pose == "walk":
+            sw = 30.0 * math.sin(t * 11.0)
+            legs = ((-15 + sw, -6 + sw * 0.45), (15 - sw, 6 - sw * 0.45))
+        else:
+            legs = ((-13, -5), (13, 5))
+        for side, (a1, a2) in zip((-1, 1), legs):
             knee = _pt(hip, a1, 132)
             foot = _pt(knee, a2, 132)
             d.line([hip, knee, foot], fill=INK, width=lw, joint="curve")
@@ -182,6 +188,14 @@ class StickmanRenderer:
               title: str = "", counter: str = "", progress: float | None = None) -> Image.Image:
         img = self.paper.copy()
         d = ImageDraw.Draw(img)
+        # walk in from the left during the first 0.9s
+        if t < 0.9:
+            k = t / 0.9
+            k = 1 - (1 - k) ** 2
+            self.cx = int(-140 + (W // 2 + 140) * k)
+            pose = "walk"
+        else:
+            self.cx = W // 2
         self._header(d, title, counter, progress if progress is not None else t / max(duration, 0.01))
         self._stickman(d, pose, t)
         return img
