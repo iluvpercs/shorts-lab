@@ -3,5 +3,6 @@ output/
 data/cache/
 data/research/
 data/ref.jpg
+data/cloud-batch1/
 __pycache__/
 *.pyc
