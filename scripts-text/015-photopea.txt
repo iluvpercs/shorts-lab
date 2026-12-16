@@ -1,2 +1,4 @@
 #title: Photoshop Is Optional - Use This Free
+#desc: Learn how Photopea, a free browser-based photo editor, opens PSD files and handles layers, masks, and curves with no install and no account. Follow for more free tools.
+#tags: photopea, photoshop alternative, free photo editor, photo editing, psd files, free software, browser tools, tech tips, pc tips, design tools, no subscription, thumbnails
 You don't need Photoshop. There's a free website that does almost everything it does, in your browser, with no install and no account. It's called Photopea. It opens Photoshop files. It handles layers, masks, and curves exactly like the real thing. It even looks the same, so the skills transfer. I've edited thumbnails in it on a laptop that couldn't run Photoshop at all. Link's in the description. That's another subscription you just cancelled.

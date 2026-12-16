@@ -22,6 +22,10 @@ TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
 
 
+class QuotaExceeded(Exception):
+    pass
+
+
 def die(msg, code=1):
     print(msg, file=sys.stderr)
     sys.exit(code)
@@ -133,9 +137,13 @@ def upload_one(path: Path, token: str, privacy: str, category: str = "28",
             loc = r.headers.get("Location")
     except urllib.error.HTTPError as e:
         body = e.read().decode("utf-8", "replace")
-        if "quotaExceeded" in body or e.code == 403:
-            die(f"YouTube quota/403 on '{title}': {body[:300]}\n"
-                "Daily upload quota is ~6 videos. Retry tomorrow or request more quota.")
+        if e.code == 429 or any(k in body for k in ("quotaExceeded", "rateLimitExceeded", "dailyLimitExceeded", "uploadLimitExceeded")):
+            raise QuotaExceeded(f"YouTube quota reached while uploading '{title}'.")
+        if "has not been used in project" in body or "it is disabled" in body:
+            die(f"YouTube Data API v3 is not enabled for this project:\n{body[:350]}\n"
+                "Enable it: console.cloud.google.com/apis/library/youtube.googleapis.com")
+        if e.code == 403:
+            die(f"Upload refused for '{title}': {body[:400]}")
         die(f"Upload init failed ({e.code}): {body[:400]}")
     if not loc:
         die("No resumable upload URL returned.")
@@ -162,13 +170,15 @@ def main():
     p.add_argument("--intervals", default="2,3,4,6",
                    help="hours between publish slots, cycled (default 2,3,4,6)")
     p.add_argument("--limit", type=int, default=0, help="max uploads this run (quota is ~6/day)")
+    p.add_argument("--dir", default="", help="folder of mp4s (default output/)")
     p.add_argument("--dry-run", action="store_true")
     args = p.parse_args()
 
     STATE.parent.mkdir(parents=True, exist_ok=True)
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
 
-    files = sorted(OUT.glob("*.mp4"), key=lambda x: x.name)
+    src = Path(args.dir) if args.dir else OUT
+    files = sorted(src.glob("*.mp4"), key=lambda x: x.name)
     if args.only:
         wanted = {s.strip() for s in args.only.split(",") if s.strip()}
         files = [f for f in files if f.stem in wanted or f.name in wanted]
@@ -194,16 +204,22 @@ def main():
 
     token = access_token()
     for f, when in zip(todo, slots):
-        vid = upload_one(f, token, args.privacy, publish_at=when)
+        # YouTube wants publishAt at least a few minutes in the future; first slot goes live now.
+        pub = when if when and when > datetime.now(timezone.utc) + timedelta(minutes=10) else None
+        try:
+            vid = upload_one(f, token, args.privacy, publish_at=pub)
+        except QuotaExceeded as q:
+            print(f"⏸  {q} Stopping — the remaining videos go out tomorrow.")
+            break
         state[f.name] = {
             "id": vid,
-            "publishAt": when.isoformat().replace("+00:00", "Z") if when else None,
+            "publishAt": pub.isoformat().replace("+00:00", "Z") if pub else None,
             "uploadedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
         }
         STATE.write_text(json.dumps(state, indent=2), encoding="utf-8")
-        if when:
+        if pub:
             tz = datetime.now().astimezone().tzinfo
-            label = "scheduled for " + when.astimezone(tz).strftime("%a %d %b %H:%M")
+            label = "scheduled for " + pub.astimezone(tz).strftime("%a %d %b %H:%M")
         else:
             label = "published"
         print(f"✅ {f.name} -> https://youtube.com/shorts/{vid}  ({label})")

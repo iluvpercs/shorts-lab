@@ -1,2 +1,4 @@
 #title: 3 Things I Wish I Knew Before Buying a PC
+#desc: Learn why the power supply, fast RAM, and an SSD matter more than you think when buying your first PC, and how to avoid expensive beginner mistakes. Follow for more PC buying tips.
+#tags: pc buying guide, pc tips, gaming pc, power supply, ram, ssd, first pc, pc build, tech tips, computer tips, budget pc, hardware
 Three things I wish I knew before buying my first PC. One. The power supply is the one part you never upgrade, so never buy the cheap one. Two. RAM speed matters more than RAM amount for most games. Sixteen gigabytes at fast speed beats thirty two at slow. Three. Buy the SSD before the graphics card. A slow drive makes a fast PC feel broken. Nobody tells you these until after you've already spent the money. Follow so you don't learn it the expensive way.

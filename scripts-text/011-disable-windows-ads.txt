@@ -1,2 +1,4 @@
 #title: Turn Off Windows Ads Right Now
+#desc: Learn which privacy and notification settings to turn off to remove suggested apps, tips, and ads from Windows and your Start menu. Follow for more PC tips.
+#tags: windows ads, disable ads, windows 11, privacy settings, windows, pc tips, windows tips, tech tips, computer tips, remove ads, windows settings, tech tricks
 Windows is showing you ads and you agreed to it. Open Settings, then Privacy and security, then General. Turn off every option on that page. Now go to Notifications and turn off the ones from Windows itself. Then search for suggested content and disable that too. That's it. No more tips, no more suggested apps, no more ads in your start menu. Windows should be quiet. Make it quiet.

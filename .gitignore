@@ -3,6 +3,7 @@ output/
 data/cache/
 data/research/
 data/ref.jpg
-data/cloud-batch1/
+data/cloud-batch*/
+data/local-render.log
 __pycache__/
 *.pyc

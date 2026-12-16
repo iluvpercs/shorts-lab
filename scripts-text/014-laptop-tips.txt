@@ -1,2 +1,4 @@
 #title: 3 Things I Wish I Knew About Laptops
+#desc: Learn the truth about soldered RAM, exaggerated laptop battery life claims, and weak chargers that make fast laptops feel slow before you spend your money. Follow for more tech buying tips.
+#tags: laptop buying guide, laptop tips, soldered ram, battery life, laptop charger, pc tips, tech tips, computer tips, budget laptop, buying guide, laptops, hardware
 Three things I wish I knew about laptops. One. Never buy one with soldered RAM unless you're certain. It's the difference between a five year laptop and a two year laptop. Two. Battery life claims are tested at half brightness with nothing running. Halve whatever the box says. Three. The charger matters. A weak charger makes a fast laptop feel slow, because it throttles to survive. Nobody tells you these in the store.

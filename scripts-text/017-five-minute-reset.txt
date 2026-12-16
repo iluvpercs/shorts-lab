@@ -1,2 +1,4 @@
 #title: Your PC Isn't Old - It's Clogged
+#desc: Learn how to speed up a slow PC with a free five-minute Windows reset: clear temp files with Storage Sense, disable startup apps, run Disk Cleanup as administrator, and install updates. Follow for more PC fixes.
+#tags: slow pc, speed up pc, pc optimization, disk cleanup, storage sense, startup apps, windows, pc tips, windows 11, tech tips, computer tips, pc maintenance
 Your PC is running slower than it did last year and it's not the hardware. It's startup bloat, temp files, and updates you never installed. Here's the five minute reset. Clear temp files with Storage Sense. Disable startup apps you don't recognise. Run the built in disk cleanup as administrator. Then check for updates and actually install them. That's it. No paid cleaner, no registry tool, nothing to buy. Your PC feels new again for free.

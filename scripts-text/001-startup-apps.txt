@@ -1,2 +1,4 @@
 #title: Startup Apps Are Slowing Your PC
+#desc: Learn how to find and disable hidden Windows startup apps in Task Manager so your PC boots faster and uses less memory. Follow for more quick PC fixes.
+#tags: windows, pc tips, startup apps, speed up pc, slow pc, windows 11, task manager, pc optimization, computer tips, tech tips, windows tips, boot time
 Your PC feels slow for one reason. Windows is wasting memory on stuff you never use. Press Control Shift Escape. Click Startup apps. Sort by status. Everything here boots every single time you turn the PC on. You probably need three of them. Disable the rest. Reboot and time it. That's the whole fix. Free, permanent, takes forty seconds. Follow for more PC fixes that actually work.

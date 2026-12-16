@@ -1,2 +1,4 @@
 #title: Stop Dragging Windows Around
+#desc: Learn Windows Snap keyboard shortcuts with the arrow keys and Windows + Z to tile windows in seconds like a pro. Follow for more Windows shortcuts.
+#tags: windows snap, snap layouts, window management, keyboard shortcuts, windows 11, windows, pc tips, productivity, windows tips, tech tips, computer tips, multitasking
 Stop dragging windows around. Hold Windows and press an arrow key. The window snaps to half the screen. Press it twice and it goes to a quarter. Now hold Windows and press Z. You get every layout option at once, and you can pick where each window lands. This is how people with two monitors work on one. Learn it once and you'll never drag a window again.
