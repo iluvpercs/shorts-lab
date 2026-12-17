@@ -1,0 +1,11 @@
+#title: Stop Windows From Restarting at the Worst Time
+#counter: UPDATE 1/3
+#desc: Pause Windows updates, set active hours, and turn off automatic restarts so updates install on your schedule instead of mid-game.
+#tags: windows update, active hours, pause updates, windows 11, restart, pc tips, windows settings, update tips, productivity, tech tips, windows tips
+#theme: terminal
+#palette: cyan
+#photos: laptop, windows, desk
+#voice: jenny
+#rate: +5%
+#scene: 3
+Stop Windows restarting your PC mid-game. Open Settings, then Windows Update, pause updates, then check Advanced options for Active hours so restarts stay outside your work time. In Advanced options, look for the notify-me-first setting, or the option to restart as soon as possible, and turn it off. Then install updates and restart on your own schedule, and on Wi-Fi you can mark the network as metered to hold back big downloads. Follow for more Windows peace of mind.

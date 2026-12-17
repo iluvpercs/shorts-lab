@@ -1,0 +1,11 @@
+#title: Your 1TB SSD Shows 931GB. Here's Why
+#counter: SPACE 1/3
+#desc: A 1TB drive showing 931GB is normal. Here is how decimal versus binary counting, hidden partitions and spare blocks explain the missing space.
+#tags: ssd, 931gb, storage, 1tb ssd, disk management, windows storage, ssd capacity, pc tips, windows tips, computer tips, tech explained, storage space
+#theme: blueprint
+#palette: amber
+#photos: ssd, laptop, desktop
+#voice: emma
+#rate: +6%
+#scene: 2
+Your new 1TB SSD shows 931 gigabytes. You weren't ripped off. One: drive makers count a terabyte as one trillion bytes, while Windows divides by 1024, which lands near 931. Two: Windows also hides small partitions for boot, recovery and reserved space, visible in Disk Management. Three: drives keep spare blocks in reserve for wear management, so advertised capacity is never all usable. Around 931 is normal, so worry only if it's far lower. Follow for more PC truths.

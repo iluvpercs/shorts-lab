@@ -1,0 +1,11 @@
+#title: 3 Samsung Settings That Actually Save Battery
+#counter: BATTERY 1/3
+#desc: Background usage limits, battery protection charging and Always On Display are the three Samsung settings that make the biggest difference to battery life.
+#tags: samsung, galaxy battery, battery saving, one ui, battery protection, background usage, always on display, android tips, samsung tips, phone battery, tech tips, android
+#theme: scrapbook
+#palette: mint
+#photos: phone, android, cable
+#voice: emma
+#rate: +8%
+#scene: 1
+Three Samsung settings that actually save battery. One: open Settings, then Battery, then Background usage limits, and put rarely used apps into Sleeping or Deep sleeping apps so they stop draining in the background. Two: turn on battery protection, labelled Protect battery or Battery protection depending on your One UI version, to cap charging around 80 to 85 percent instead of sitting at 100. Three: set Always On Display to Tap to show, or turn it off. Follow for more phone battery saves.

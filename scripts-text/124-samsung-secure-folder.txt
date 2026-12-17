@@ -1,0 +1,11 @@
+#title: Samsung's Secure Folder Is a Hidden Second Phone
+#counter: VAULT 1/4
+#desc: Samsung's Secure Folder is an encrypted, isolated space with its own copies of apps and files. Set it up from Settings, and remember that removing it deletes everything inside.
+#tags: samsung, secure folder, one ui, galaxy tips, private folder, android privacy, samsung tips, phone security, hidden features, android tips, tech tips
+#theme: scrapbook
+#palette: coral
+#photos: phone, android, security, desk
+#voice: brian
+#rate: +7%
+#scene: 3
+Your Samsung phone hides a second, private phone. On recent One UI, open Settings, then Security and privacy, and look for Secure Folder; older models list it under Biometrics and security. Sign in with your Samsung account and set a PIN, pattern or fingerprint, and it builds an encrypted, isolated space. Add apps or files there; each app keeps its own separate copy. Just know that removing Secure Folder deletes what is inside. Follow for more hidden phone features.

@@ -1,0 +1,11 @@
+#title: A 2016 GPU Runs This 35B AI Model
+#counter: AI 1/4
+#desc: A Reddit user reports running a 35B mixture-of-experts model on a GTX 1070 with 16GB of DDR4, using a llama.cpp fork that streams experts from system RAM.
+#tags: local ai, llama.cpp, gtx 1070, mixture of experts, old gpu, ai on old hardware, llm, pc tips, ai models, tech tips, gpu, free ai
+#theme: blueprint
+#palette: teal
+#photos: gpu, desktop, cpu
+#voice: ava
+#rate: +5%
+#scene: 3
+A 2016 graphics card just ran a 35B AI model. A Reddit user ran a 35B mixture-of-experts model on a GTX 1070, 16 gigs of DDR4 and an i5-6500. Their llama.cpp fork, tandem.cpp, hit about 30 tokens per second, dropping to 23 as context filled. Why: mixture-of-experts models run only a small slice per token and stream the rest from system RAM. That's one person's setup, not a promise. Follow for local AI on old hardware.

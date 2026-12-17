@@ -1,0 +1,11 @@
+#title: Your Weather App Ate 1.2GB of RAM
+#counter: RAM 1/3
+#desc: Windows Latest measured Windows 11's built-in Weather app idling above 1.2GB of RAM. Here is why web-wrapped apps are heavy and what to close on an 8GB PC.
+#tags: windows 11, ram usage, weather app, windows apps, memory, free up ram, windows tips, pc performance, task manager, tech tips, windows, built in apps
+#theme: magazine
+#palette: red
+#photos: laptop, windows, monitor
+#voice: andrew
+#rate: +5%
+#scene: 3
+Your Weather app is eating over a gigabyte of RAM. Windows Latest measured Windows 11's built-in apps idling at over 1.2 gigabytes for Weather, up to 636 megabytes for the new Outlook, and close to a gigabyte for Teams. Their numbers, not a rule for every PC. They're mostly web apps wrapped to look native. On an 8 gig machine, close Weather, new Outlook and Teams when idle, and use the taskbar widget for a forecast instead. Follow so you know what's eating your RAM.

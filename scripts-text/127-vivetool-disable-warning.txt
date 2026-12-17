@@ -1,0 +1,11 @@
+#title: Don't Run ViVeTool 'Disable' Until You See This
+#counter: TOOL 1/3
+#desc: ViVeTool can switch on hidden Windows features, but its disable command can also remove features Microsoft already shipped. Toggle one researched ID at a time and keep a restore point.
+#tags: vivetool, windows 11, hidden features, windows tweaks, restore point, windows warnings, feature flags, pc tips, windows tips, tech tips
+#theme: terminal
+#palette: amber
+#photos: desktop, windows, terminal, laptop
+#voice: andrew
+#rate: +8%
+#scene: 1
+Don't run ViVeTool's disable command until you see this. One: a Reddit user enabled some hidden Windows features, then ran disable, and features Microsoft had already shipped officially, like the resizable Start menu and Run dialog changes, vanished too. Two: the same feature IDs also control things that already shipped. Three: only toggle the exact ID you have researched, never blanket-disable, set a restore point first, and keep a repair install as backup. Follow for more Windows warnings.

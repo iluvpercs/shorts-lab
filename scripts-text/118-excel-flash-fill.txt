@@ -1,0 +1,11 @@
+#title: Type Once, Press Ctrl+E: Excel Does the Rest
+#counter: EXCEL 1/3
+#desc: Flash Fill copies a pattern down a column from one typed example. It splits and joins names, pulls domains from emails and reformats dates, all with Ctrl+E.
+#tags: excel, flash fill, excel tips, ctrl e, excel shortcuts, spreadsheet, microsoft excel, excel tricks, productivity, office tips, data entry, tech tips
+#theme: magazine
+#palette: violet
+#photos: keyboard, laptop, desk
+#voice: guy
+#rate: +8%
+#scene: 3
+Excel can fill a whole column from one example. If column A has full names, type the first name beside it, press Enter, then press Control E and Flash Fill copies the pattern down. It also joins columns, pulls domains out of emails, and reformats dates or phone numbers. But it's a one-time fill: edit the source and it won't update, so press Control E again. Works in desktop Excel on Windows. Follow for more Excel magic.

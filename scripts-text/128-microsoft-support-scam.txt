@@ -1,0 +1,11 @@
+#title: That Microsoft Support Call Is a Scam - Hang Up
+#counter: SCAM 1/3
+#desc: Microsoft does not cold-call about viruses, and error pages with support numbers are scams. Never install remote-access tools for a caller, and know the recovery steps.
+#tags: tech support scam, microsoft scam, phone scam, remote access, anydesk, teamviewer, scam call, security tips, windows security, phishing, tech tips
+#theme: terminal
+#palette: red
+#photos: phone, laptop, security
+#voice: emma
+#rate: +7%
+#scene: 2
+That call from Microsoft Support is a scam, so hang up. One: Microsoft never cold-calls about a virus, and real Windows errors don't show a phone number; those pop-ups are web pages. Two: if they're on the line, don't install AnyDesk or TeamViewer, never give remote access, just hang up. Three: already let them in? Disconnect from Wi-Fi, uninstall the remote app, change your passwords from another device, run a Defender scan, and call your bank if you paid. Follow so you don't get caught.

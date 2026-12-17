@@ -1,0 +1,11 @@
+#title: Lock Your iPhone to One App (Kid Mode)
+#counter: KIOSK 1/4
+#desc: Guided Access locks your iPhone to a single app so a kid, or anyone borrowing it, cannot wander off. Set a passcode, block parts of the screen, and triple-click to get out.
+#tags: iphone tips, guided access, kid mode, iphone settings, parental controls, iphone tricks, ios tips, phone tips, accessibility, screen time, tech tips, apple
+#theme: scrapbook
+#palette: sky
+#photos: phone, desk, security
+#voice: guy
+#rate: +5%
+#scene: 3
+Hand your phone to a kid without the chaos. Open Settings, then Accessibility, then Guided Access, and turn it on with a passcode. Now open the one app they are allowed in and triple-click the side button, or the Home button on older iPhones. Circle any buttons or screen areas to block, and in Options turn off Touch so a video keeps playing, then tap Start. To get out, triple-click, enter the passcode, and tap End. Follow for more iPhone tricks.

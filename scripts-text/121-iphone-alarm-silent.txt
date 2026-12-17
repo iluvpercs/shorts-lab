@@ -1,0 +1,11 @@
+#title: Your iPhone Alarm Can Ring Silent. Check This
+#counter: ALARM 1/3
+#desc: If your iPhone alarm stays silent, check the Ringtone and Alerts volume, the alarm's own sound setting, then test it with a two-minute alarm.
+#tags: iphone, iphone alarm, alarm not ringing, alarm volume, ios tips, iphone tips, sounds and haptics, clock app, phone tips, tech tips, apple, iphone settings
+#theme: scrapbook
+#palette: rose
+#photos: phone, desk
+#voice: jenny
+#rate: +6%
+#scene: 1
+Your iPhone alarm can ring silent. Check this tonight. On recent iOS, alarm volume is separate from the ringer, so open Settings, then Sounds and Haptics, and raise the Ringtone and Alerts slider. Next, open Clock, edit your wake-up alarm, and check its sound and alarm volume, a separate setting on newer versions. Then test it: set an alarm two minutes ahead, lock the phone, and confirm it wakes you. If it stays silent, delete it and recreate it. Follow so you never oversleep.

@@ -1,0 +1,11 @@
+#title: Stop Browser Pop-Ups Without Any App
+#counter: POPUP 1/3
+#desc: Chrome's own Site settings can stop pop-ups and intrusive ads without an extension. Block notifications too, and clear site data if one page keeps hijacking you.
+#tags: chrome pop ups, pop up blocker, chrome settings, site settings, browser tips, chrome tips, block ads, notifications, browser fixes, tech tips
+#theme: neon
+#palette: lime
+#photos: laptop, windows, keyboard
+#voice: jenny
+#rate: +7%
+#scene: 1
+Stop pop-ups in Chrome without installing anything. One: in Chrome on desktop or Android, open Settings, then Site settings, and find Pop-ups and redirects; set it to Don't allow. Two: on the same page, block intrusive ads, which may be listed as Ads, then open Notifications and stop sites from asking to send them. Three: that kills the worst offenders, not every ad, so if one site keeps hijacking you, clear its data. Follow for more browser fixes.

@@ -1,0 +1,11 @@
+#title: Your iPhone Battery Hit 99%. Don't Panic.
+#counter: HEALTH 1/3
+#desc: A one percent drop in iPhone battery health is normal early variation, not a failing battery. Heat and full charges age cells, so use a charge limit on iPhone 15 and later.
+#tags: iphone battery, battery health, charge limit, iphone 15, battery tips, iphone tips, battery care, phone battery, ios tips, tech tips
+#theme: neon
+#palette: violet
+#photos: phone, desk, cable
+#voice: ava
+#rate: +9%
+#scene: 2
+Your iPhone battery health dropped to ninety nine percent. Don't panic. One: Battery Health is an estimate of capacity against a new battery, not a live reading, so an early drop is normal variation. Two: heat and sitting at full charge age a battery, so skip hot cars and charging under a pillow. Three: on iPhone 15 and later, open Settings, then Battery, then Charging, and set a charge limit; 80 to 90 percent is gentler on the cells. Follow for more phone battery truths.

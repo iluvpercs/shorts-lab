@@ -1,0 +1,11 @@
+#title: Gmail Full? Find What's Eating Your Storage
+#counter: INBOX 1/3
+#desc: Use Gmail search operators like larger:10M and has:attachment to find the emails eating your storage, then empty Trash and check your shared Google storage.
+#tags: gmail, gmail storage, gmail full, google storage, gmail search, email cleanup, free up space, gmail tips, google drive, tech tips, productivity, storage
+#theme: magazine
+#palette: coral
+#photos: laptop, desk, phone
+#voice: jenny
+#rate: +4%
+#scene: 3
+Gmail full? Find the heavy emails in seconds. One: search larger:10M or has:attachment, which filters to messages with big files, the usual space hogs; add older than one year for old ones. Two: tick the select-all box, choose Select all conversations that match this search, delete them, then empty Trash so the space actually frees up. Three: storage is shared with Drive and Photos, so check your storage manager at one.google.com. Follow for more free-up-space tricks.

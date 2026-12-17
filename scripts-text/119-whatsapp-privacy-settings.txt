@@ -1,0 +1,11 @@
+#title: 4 WhatsApp Privacy Settings to Change Now
+#counter: PRIVACY 1/4
+#desc: Silence unknown callers, turn off read receipts, set a default message timer and lock individual chats. Four WhatsApp privacy settings worth changing today.
+#tags: whatsapp, whatsapp privacy, whatsapp settings, chat lock, read receipts, phone privacy, messaging apps, android tips, iphone tips, tech tips, privacy, whatsapp tips
+#theme: magazine
+#palette: pink
+#photos: phone, android, security
+#voice: ava
+#rate: +7%
+#scene: 1
+Four WhatsApp settings to lock your chats down. One: in Settings, open Privacy, then Calls, and turn on Silence Unknown Callers. Two: under Privacy, switch off Read receipts, but remember you lose theirs too. Three: in Privacy, set the Default message timer to 24 hours, 7 days or 90 days, so new chats clear old messages. Four: open a chat, tap its name, and choose Chat Lock, which hides it behind your fingerprint or face. Follow for more phone privacy.

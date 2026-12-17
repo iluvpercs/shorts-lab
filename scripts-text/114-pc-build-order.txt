@@ -1,0 +1,11 @@
+#title: Build a PC in This Exact Order - Not That Way
+#counter: BUILD 1/4
+#desc: A simple build order that avoids most first-time headaches: CPU, RAM and SSD outside the case, motherboard and PSU next, graphics card last, then cables and first boot.
+#tags: pc build, build a pc, pc building guide, first pc build, cpu install, gpu install, motherboard, pc tips, computer build, gaming pc, tech tips, diy pc
+#theme: blueprint
+#palette: sky
+#photos: cpu, desktop, gpu, tools
+#voice: andrew
+#rate: +8%
+#scene: 1
+Build a PC in this exact order. One: outside the case, fit the CPU, the RAM in the slots your manual names, and the M.2 SSD. Two: mount the power supply, check the standoffs, and screw the motherboard in. Three: install the graphics card last, into the top PCIe slot until it clicks. Four: connect power, front panel and USB cables, plug your monitor into the GPU, and boot. Follow before your first build.

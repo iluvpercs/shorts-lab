@@ -1,0 +1,11 @@
+#title: No Signal on Your Monitor? Check This First
+#counter: SIGNAL 1/4
+#desc: Your PC is on but the monitor says no signal. Work through the cable, the input source and a full power cycle before you blame the graphics card.
+#tags: no signal, monitor no signal, pc troubleshooting, monitor fix, graphics card, hdmi, displayport, pc tips, windows tips, computer repair, tech tips, monitor
+#theme: blueprint
+#palette: blue
+#photos: monitor, desktop, cable, gpu
+#voice: brian
+#rate: +7%
+#scene: 2
+No signal on your monitor, but your PC is on. One: check the cable goes into the graphics card, not the motherboard, if you have one. Two: press the monitor's input button and pick the right source. Three: shut down, unplug the power, wait thirty seconds, then boot. Four: still nothing, reseat the GPU and its power cables, or test the monitor on another cable or device before blaming the card. Follow for fixes to try before you panic.

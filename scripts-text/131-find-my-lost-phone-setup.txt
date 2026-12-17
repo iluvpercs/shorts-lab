@@ -1,0 +1,11 @@
+#title: Your Lost Phone Can Still Be Found. Set This Up.
+#counter: FIND 1/4
+#desc: Turn on Find My iPhone or Find Hub before you lose the phone, then test it from another device. Marking it lost and calling your carrier beat erasing it.
+#tags: find my iphone, find hub, find my device, lost phone, android tips, iphone tips, phone security, anti theft, phone tracking, tech tips
+#theme: neon
+#palette: cyan
+#photos: phone, android, security
+#voice: brian
+#rate: +4%
+#scene: 2
+Lose your phone and it can still be found. Set this up now. One: on iPhone, open Settings, tap your name, Find My, Find My iPhone, and turn on Find My network and Send Last Location. Two: on Android, open Find Hub, formerly Find My Device, and check it's on. Three: test it from another device by signing in and playing a sound. Four: if it is lost, mark it lost with a contact message and call your carrier; erase last. Follow so you're ready.

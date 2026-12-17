@@ -1,0 +1,11 @@
+#title: It's Over For Paid Screen Recorders
+#counter: RECORD 1/3
+#desc: Windows 11 already records your screen: Snipping Tool for any area, Xbox Game Bar for games and apps. Two built-in recorders, no subscription and nothing to install.
+#tags: screen recorder, windows 11, snipping tool, xbox game bar, free tools, screen recording, windows tips, no subscription, built in tools, pc tips, tech tips
+#theme: terminal
+#palette: green
+#photos: monitor, laptop, keyboard, desk
+#voice: guy
+#rate: +6%
+#scene: 2
+Stop paying for a screen recorder. Windows already has two. One: on Windows 11, press Windows Shift S, pick the video icon in Snipping Tool, drag the area, check your mic, hit Start, and the clip saves to your Videos folder under Screen Recordings. Two: for games and apps, press Windows Alt R and Xbox Game Bar records; clips land in Videos, Captures, and Windows G opens the controls. Nothing to install, nothing to buy. Follow for more free built-in tools.
