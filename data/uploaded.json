@@ -88,5 +88,35 @@
     "id": "pfb0nBoRerA",
     "publishAt": "2026-12-18T00:08:15Z",
     "uploadedAt": "2026-12-17T07:08:20.000000Z"
+  },
+  "019-ethernet-vs-wifi.mp4": {
+    "id": "q23lrYEbKzM",
+    "publishAt": null,
+    "uploadedAt": "2026-12-17T07:53:36.536024Z"
+  },
+  "020-wifi-bands.mp4": {
+    "id": "h17ICK2yf4E",
+    "publishAt": "2026-12-17T09:53:34Z",
+    "uploadedAt": "2026-12-17T07:53:38.644801Z"
+  },
+  "021-check-free-apps.mp4": {
+    "id": "0hSGUCfyVT0",
+    "publishAt": "2026-12-17T12:53:34Z",
+    "uploadedAt": "2026-12-17T07:53:40.168221Z"
+  },
+  "022-run-35b-ai.mp4": {
+    "id": "OfVWeWhsPIg",
+    "publishAt": "2026-12-17T16:53:34Z",
+    "uploadedAt": "2026-12-17T07:53:42.010065Z"
+  },
+  "023-5gb-free-ai.mp4": {
+    "id": "O4e9DO2xVTg",
+    "publishAt": "2026-12-17T22:53:34Z",
+    "uploadedAt": "2026-12-17T07:53:43.355477Z"
+  },
+  "024-old-android-stream-deck.mp4": {
+    "id": "_EX5d3_gFI4",
+    "publishAt": "2026-12-18T00:53:34Z",
+    "uploadedAt": "2026-12-17T07:53:44.866189Z"
   }
 }
