@@ -168,15 +168,24 @@ def audio_duration(ffmpeg: str, path: Path) -> float:
 
 def group_cues(words: list[dict], max_words: int = 3, max_chars: int = 16) -> list[dict]:
     cues, cur = [], []
+
+    def flush():
+        nonlocal cur
+        if cur:
+            cues.append({"text": " ".join(x["text"] for x in cur), "start": cur[0]["start"],
+                         "end": cur[-1]["end"], "words": list(cur)})
+            cur = []
+
     for w in words:
+        # close the current cue BEFORE adding a word that would overflow the
+        # line box (keeps bold karaoke captions off the frame edges)
+        if cur and len(w["text"]) + 1 + sum(len(x["text"]) for x in cur) > max_chars:
+            flush()
         cur.append(w)
         text = " ".join(x["text"] for x in cur)
-        if len(cur) >= max_words or len(text) >= max_chars or re.search(r"[.!?,;:]$", w["text"]):
-            cues.append({"text": text, "start": cur[0]["start"], "end": cur[-1]["end"], "words": list(cur)})
-            cur = []
-    if cur:
-        cues.append({"text": " ".join(x["text"] for x in cur), "start": cur[0]["start"],
-                     "end": cur[-1]["end"], "words": list(cur)})
+        if len(cur) >= max_words or re.search(r"[.!?,;:]$", w["text"]):
+            flush()
+    flush()
 
     # hold each cue until the next one starts so there is no flicker gap
     for i in range(len(cues) - 1):
