@@ -33,11 +33,13 @@ _Updated 2026-12-17 ~07:15 UTC (12:45 IST)._
 - ✅ Old queued run `49996467155` (72 scripts, would have re-uploaded 013–018 from stale state) cancelled before its upload step.
 
 ### In progress / watching
-- ⏳ **Local render queue C** (`queueC.log`): 067–072 (067–071 done, 072 rendering). Deadline ~12:42 IST.
-- ⏳ **Local render queue E** (`queueE.log`): 083–092 (083, 084 done; 085 next).
-- ⏳ Local renders still needed: 073–082 (10) and 093–112 (20) — launch after C/E finish (2 parallel queues of ~10/6/4). Scripts 112 total; rendered locally so far 75 mp4 in `output/`.
-- ⏳ **Cloud run triggered by push of 073–112** (commit to be created now): renders 112 scripts from scratch (~45 min → finishes ~08:10 UTC, after 08:00 UTC quota reset), then uploads next 6 not in `uploaded.json` (019–024). The 08:30 UTC cron run will queue behind it and will see fresh `uploaded.json` (checkout at job start) so no duplicates; quota likely near zero so its upload step should stop gracefully.
-- ⏳ Check 014–018 publish on schedule and that `data/uploaded.json` bot commit lands after the cloud run (new pull-rebase fix).
+- ✅ Local render queue C done: 067–072 QA OK + eyeballed clean (contact sheets). Photos on 072/090 are a bit generic (phone key shows camera price-tag / scooter stock photos) — acceptable but a note for future photo curation (also 089 & 092 share the same "laptop guy" photo).
+- ✅ Local render queue E done: 083–092 QA OK + eyeballed clean (captions inside margins, themes distinct, terminal green/amber/cyan/red + neon magenta/cyan/violet/lime).
+- ⏳ **Local render queue F** (`queueF.log`): 073–082 (073–079 done, 080–082 left). **Queue G** (`queueG.log`): 093–102 started 12:50 IST. **Queue H** (103–112) to launch when F finishes.
+- ⏳ Scripts 112 total; local renders so far: 001–072 (some old 001–032 local outputs untouched; 033–072 new-theme re-rendered) + 083–092 + 073–079. Remaining local: 080–082, 093–112 (23).
+- ⏳ **Cloud run `49998563985`** (push `6a6dceb`, 112 scripts) in progress since ~07:13 UTC; ETA render done ~07:55 UTC — right at the 08:00 UTC quota reset. If its upload step runs before reset it will hit quotaExceeded and stop gracefully (no state change, no dupes); the 08:30 UTC cron run then renders and uploads 019–024. If it slips past 08:00 UTC it uploads 019–024 itself. Confirm which and that `data/uploaded.json` bot commit lands.
+- ⏳ Check 014–018 publish on schedule (09:08, 12:08, 16:08, 22:08, 00:08 UTC).
+- ⏳ Research R4 (subagent `ses_d7d2765acffe0zQ9u2Z6KeSTW4`) drafting `ideas/slots-113-132-draft.md` (20 next topics with evidence/accuracy notes).
 
 ## Changed Files (this stage, to be committed together)
 - `scripts-text/073-*.txt` … `scripts-text/112-*.txt` (40 new scripts)
