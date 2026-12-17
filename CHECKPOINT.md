@@ -35,8 +35,9 @@ _Updated 2026-12-17 ~07:15 UTC (12:45 IST)._
 ### In progress / watching
 - ✅ Local render queue C done: 067–072 QA OK + eyeballed clean (contact sheets). Photos on 072/090 are a bit generic (phone key shows camera price-tag / scooter stock photos) — acceptable but a note for future photo curation (also 089 & 092 share the same "laptop guy" photo).
 - ✅ Local render queue E done: 083–092 QA OK + eyeballed clean (captions inside margins, themes distinct, terminal green/amber/cyan/red + neon magenta/cyan/violet/lime).
-- ⏳ **Local render queue F** (`queueF.log`): 073–082 (073–079 done, 080–082 left). **Queue G** (`queueG.log`): 093–102 started 12:50 IST. **Queue H** (103–112) to launch when F finishes.
-- ⏳ Scripts 112 total; local renders so far: 001–072 (some old 001–032 local outputs untouched; 033–072 new-theme re-rendered) + 083–092 + 073–079. Remaining local: 080–082, 093–112 (23).
+- ✅ Local render queue F done: 073–082 QA OK + eyeballed clean (blueprint 073 cyan / 074 amber / 075 teal / 076 lime; magazine 077 crimson / 078 sky / 079 indigo / 080 violet; scrapbook 081 mint / 082 coral). Photo-curation note (non-blocking): some 'tools'/'cpu' key stock photos are odd/tangential (reversed "M for S" logo sign in 076 & 081, typography "3D" in 075 frames 2–3, camera price-tag & scooter in 072/090/082) — consider curating/replacing those photos in a later pass, not during the cloud run.
+- ⏳ **Local render queue G** (`queueG.log`): 093–102 (093–095 done, 096 rendering). **Queue H** (`queueH.log`): 103–112 started 12:53 IST. Both running parallel.
+- ⏳ Scripts 112 total; local renders: 001–072 + 073–092 all QA'd + eyeballed; remaining local 093–112 (rendering).
 - ⏳ **Cloud run `49998563985`** (push `6a6dceb`, 112 scripts) in progress since ~07:13 UTC; ETA render done ~07:55 UTC — right at the 08:00 UTC quota reset. If its upload step runs before reset it will hit quotaExceeded and stop gracefully (no state change, no dupes); the 08:30 UTC cron run then renders and uploads 019–024. If it slips past 08:00 UTC it uploads 019–024 itself. Confirm which and that `data/uploaded.json` bot commit lands.
 - ⏳ Check 014–018 publish on schedule (09:08, 12:08, 16:08, 22:08, 00:08 UTC).
 - ⏳ Research R4 (subagent `ses_d7d2765acffe0zQ9u2Z6KeSTW4`) drafting `ideas/slots-113-132-draft.md` (20 next topics with evidence/accuracy notes).
