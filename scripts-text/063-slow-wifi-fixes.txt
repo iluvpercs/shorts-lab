@@ -1,0 +1,11 @@
+#title: Slow Wi-Fi? Try These $5 Fixes First
+#counter: WIFI 1/4
+#desc: Slow Wi-Fi is usually a cheap fix, not a new router. Test a wired connection, move the router, and try a cheap Ethernet adapter or powerline kit before paying for a speed upgrade.
+#tags: slow wifi, wifi speed, wifi tips, ethernet cable, usb ethernet adapter, powerline adapter, router tips, home network, internet speed, pc tips, tech tips, networking
+#theme: scrapbook
+#palette: mint
+#photos: router, ethernet, wifi
+#voice: guy
+#rate: +8%
+#scene: 2
+Slow Wi-Fi is a cheap fix, not a new router. First, plug a laptop into the router with an Ethernet cable and run a speed test. If the cable is fast and Wi-Fi is slow, the problem is wireless, not your plan. Second, lift the router off the floor, out of cupboards, and away from your TV. For a desktop, a five dollar Ethernet cable or a cheap USB adapter beats Wi-Fi every time. Thick walls? Try powerline adapters. Follow for more speed fixes.

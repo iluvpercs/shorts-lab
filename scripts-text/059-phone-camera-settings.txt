@@ -1,0 +1,11 @@
+#title: 3 Phone Camera Settings You Should Turn Off
+#counter: CAMERA 1/3
+#desc: Turn off photo location tags, switch from HEIC to JPEG if you share with PCs, and limit cloud backups to Wi-Fi. Simple phone camera tweaks for privacy and convenience.
+#tags: phone camera, camera settings, location tags, exif data, heic, jpeg, phone privacy, android tips, iphone tips, google photos, icloud, phone tips
+#theme: magazine
+#palette: indigo
+#photos: phone, android, security
+#voice: andrew
+#rate: +5%
+#scene: 1
+Three phone camera settings you should turn off today. One: location tags. Your camera embeds GPS coordinates in every photo's hidden data, so turn off Save location info in the camera app. Two: High Efficiency or HEIC format. It saves space, but JPEG is safer when sharing with Windows PCs and older apps, so pick Most Compatible. Three: mobile data auto-backup. Limit Google Photos or iCloud sync to Wi-Fi so every snap doesn't silently upload on your data. Follow for more phone privacy.

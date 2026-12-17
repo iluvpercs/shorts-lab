@@ -1,0 +1,11 @@
+#title: Windows Backup Is Not What You Think
+#counter: BACKUP 1/4
+#desc: OneDrive sync is not a full backup. Learn the difference between OneDrive, File History, system images, and a real cloud backup, then follow the 3-2-1 rule so deleted files and dead drives don't ruin your day.
+#tags: windows backup, onedrive, file history, system image, 3-2-1 backup, data backup, cloud backup, windows 11, backup guide, pc tips, tech tips, computer tips
+#theme: neon
+#palette: cyan
+#photos: ssd, laptop, windows
+#voice: jenny
+#rate: +6%
+#scene: 3
+Your OneDrive folder is not a real backup. Sync copies changes both ways, so a deleted or corrupted file can spread to the cloud too. Here's what works. File History keeps older versions of your files on a separate drive. A system image restores your whole Windows setup after a crash. A separate external or cloud backup adds another copy. Use the three-two-one rule: three copies, two kinds of media, one offsite. Test a restore before you need it. Follow for more backup tips.

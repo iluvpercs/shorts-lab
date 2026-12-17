@@ -1,0 +1,11 @@
+#title: Why Your Laptop Fan Is Always Loud
+#counter: FAN 1/3
+#desc: A loud laptop fan usually means trapped heat. Clear dusty vents, stop blocking the airflow, switch to Balanced mode, and know when thermal paste needs replacing.
+#tags: laptop fan, loud laptop, overheating laptop, laptop tips, dust, thermal paste, power mode, pc care, laptop maintenance, computer tips, pc tips, tech tips
+#theme: scrapbook
+#palette: coral
+#photos: laptop, cpu, tools
+#voice: brian
+#rate: +7%
+#scene: 3
+A loud laptop fan usually means trapped heat. Dust clogs the vents and heatsink fins, so the fan spins harder to move the same air. Shut it down and blow short bursts of compressed air through the vents. Stop using it on a bed or blanket; it needs a hard, flat surface. Switch your power mode from Best Performance to Balanced. If it's still howling, dried thermal paste may need replacing at a repair shop. Follow for more PC care tips.

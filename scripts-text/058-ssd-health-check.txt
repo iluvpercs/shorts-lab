@@ -1,0 +1,11 @@
+#title: Your SSD Is Dying - Check This Number
+#counter: DISK 1/3
+#desc: Check your SSD's health percentage, SMART data, and total host writes with free tools like CrystalDiskInfo, and back up before a drive fails without warning.
+#tags: ssd, ssd health, crystaldiskinfo, smart, ssd failure, data backup, storage, pc tips, windows tips, computer tips, ssd dying, tech tips
+#theme: magazine
+#palette: teal
+#photos: ssd, laptop, desktop
+#voice: jenny
+#rate: +6%
+#scene: 3
+Your SSD could be dying right now with zero warning. Install CrystalDiskInfo, a free tool, and look at the Health Status percentage and the SMART attributes. That number reflects how much of the drive's spare memory is left, based on total data written. Many drives report Good down to the end, then drop fast. Also check temperature and Total Host Writes. Every brand reports differently, so back up anything important today, then set a monthly reminder to look. Follow for more storage tips.

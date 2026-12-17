@@ -1,0 +1,11 @@
+#title: Turn Your Old Phone into a Webcam
+#counter: WEBCAM 1/3
+#desc: Give an old phone a second life as a PC webcam using free apps like DroidCam or Iriun over USB or Wi-Fi, and pick it as your camera in Zoom, Meet, or Discord.
+#tags: old phone, webcam, droidcam, iriun webcam, phone webcam, zoom, discord, google meet, diy tech, phone tips, pc tips, tech tips
+#theme: scrapbook
+#palette: sky
+#photos: phone, laptop, cable
+#voice: emma
+#rate: +6%
+#scene: 1
+Turn that old phone in your drawer into a webcam. Install a free app like DroidCam or Iriun Webcam on the phone and its companion program on your PC, then connect over USB for stability or Wi-Fi for convenience. In Zoom, Meet, or Discord, pick the virtual camera as your video source. Before you install anything, check which permissions the app asks for and stick to trusted developers. A clamp or stack of books makes a great stand. Follow for more reuse ideas.

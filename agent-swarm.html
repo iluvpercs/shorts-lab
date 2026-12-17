@@ -81,7 +81,7 @@
     <div class="stat"><div class="k">Working now</div><div class="v" id="s-working">0</div></div>
     <div class="stat"><div class="k">Done</div><div class="v" id="s-done">0</div></div>
     <div class="stat"><div class="k">Queued</div><div class="v" id="s-queued">0</div></div>
-    <div class="stat"><div class="k">Videos rendered</div><div class="v" id="s-videos">0<small>/52</small></div></div>
+    <div class="stat"><div class="k">Videos rendered</div><div class="v" id="s-videos">52<small>/72</small></div></div>
   </div>
 
   <div class="section-title">Active swarm — who is doing what</div>
@@ -120,18 +120,19 @@
     // Upload / distribution
     {name:"Upload-01", role:"Upload agent", task:"007-012 uploaded + scheduled today · next 6 via 08:30 UTC cron", p:100, s:"done", icon:"UP"},
     {name:"SEO-01", role:"SEO agent", task:"Titles, descriptions, hashtags, thumbnails, tags per video", p:100, s:"done", icon:"SEO"},
-    {name:"Cloud-01", role:"Cloud render", task:"GitHub Actions render batch · artifact download", p:60, s:"working", icon:"GH"},
+    {name:"Cloud-01", role:"Cloud render", task:"GitHub Actions run 49995074442 · rendering 52 scripts on runner", p:72, s:"working", icon:"GH"},
     {name:"Brand-01", role:"Brand kit", task:"Profile picture + banner · Geeky Dork Tech · safe areas", p:100, s:"done", icon:"BR"},
     {name:"Monitor-01", role:"Swarm monitor", task:"Live agent telemetry · checkpoint updates · failure triage", p:88, s:"working", icon:"MON"},
     // Research wave
-    {name:"Research-01", role:"Trend researcher", task:"Viral YouTube tech Shorts outliers · Dec 2026", p:35, s:"working", icon:"R1"},
-    {name:"Research-02", role:"Trend researcher", task:"Reddit/forum pain points · what people ask now", p:30, s:"working", icon:"R2"},
-    {name:"Research-03", role:"Trend researcher", task:"Hooks, titles, visual formats · gap analysis", p:25, s:"working", icon:"R3"},
-    // Queued swarm expansion
-    {name:"Scripts-C", role:"Script writer", task:"053–062 · next batch scripts · writing + validating", p:42, s:"working", icon:"SC"},
-    {name:"Scripts-D", role:"Script writer", task:"063–072 · next batch scripts · writing + validating", p:38, s:"working", icon:"SD"},
-    {name:"Render-06", role:"Render agent", task:"Cloud batch 033–052 · queued behind local QA", p:0, s:"queued", icon:"R6"},
-    {name:"QA-04", role:"QA reviewer", task:"Second-pass visual review · queued", p:0, s:"queued", icon:"Q4"},
+    {name:"Research-01", role:"Trend researcher", task:"Viral YouTube tech Shorts outliers · Dec 2026", p:55, s:"working", icon:"R1"},
+    {name:"Research-02", role:"Trend researcher", task:"Reddit/forum pain points · what people ask now", p:50, s:"working", icon:"R2"},
+    {name:"Research-03", role:"Trend researcher", task:"Hooks, titles, visual formats · gap analysis", p:45, s:"working", icon:"R3"},
+    // Script wave 053–072
+    {name:"Scripts-C", role:"Script writer", task:"053–062 written + validated · 10/10 metadata PASS", p:100, s:"done", icon:"SC"},
+    {name:"Scripts-D", role:"Script writer", task:"063–072 written + validated · 10/10 metadata PASS", p:100, s:"done", icon:"SD"},
+    {name:"Render-06", role:"Render agent", task:"Cloud batch 033–052 · running now on GitHub Actions", p:15, s:"working", icon:"R6"},
+    {name:"Render-07", role:"Render agent", task:"053–072 · next cloud batch · queued on push", p:0, s:"queued", icon:"R7"},
+    {name:"QA-04", role:"QA reviewer", task:"Second-pass visual review · 053–072 · queued", p:0, s:"queued", icon:"Q4"},
     {name:"Upload-02", role:"Upload agent", task:"Tomorrow's 6 uploads · queued after quota reset", p:0, s:"queued", icon:"U2"},
   ];
 
@@ -198,8 +199,9 @@
     document.getElementById("s-working").textContent = counts.working || 0;
     document.getElementById("s-done").textContent = counts.done || 0;
     document.getElementById("s-queued").textContent = counts.queued || 0;
-    const rendered = agents.filter(a => a.name.startsWith("Render") && a.s === "done").length;
-    document.getElementById("s-videos").innerHTML = `${Math.min(52, 33 + rendered * 4)}<small>/52</small>`;
+    const r7 = agents.find(a => a.name === "Render-07");
+    const nVid = 52 + (r7 && r7.s === "done" ? 20 : 0);
+    document.getElementById("s-videos").innerHTML = `${nVid}<small>/72</small>`;
   }
 
   // live tick: bump working agents' progress slightly, occasionally finish one

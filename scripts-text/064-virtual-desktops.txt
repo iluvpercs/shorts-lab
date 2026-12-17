@@ -1,0 +1,11 @@
+#title: Windows 11's Best Hidden Feature for Multitasking
+#counter: DESK 1/4
+#desc: Virtual desktops in Windows 11 keep work, study, and games on separate screens. Learn the shortcuts to create, switch, rename, and close desktops without losing your place.
+#tags: virtual desktops, windows 11, task view, multitasking, windows shortcuts, productivity, windows tips, keyboard shortcuts, pc tips, tech tips, computer tips, organize desktop
+#theme: scrapbook
+#palette: gold
+#photos: desktop, monitor, keyboard
+#voice: jenny
+#rate: +5%
+#scene: 3
+Stop cramming every window onto one desktop. Windows 11 has virtual desktops built in. Press Windows+Ctrl+D to create a fresh desktop, then open only the apps for that task, like work, study, or gaming. Press Windows+Tab to open Task View, where you can rename each desktop and drag windows between them. Switch with Windows+Ctrl+Left or Right, and close the current one with Windows+Ctrl+F4. Your open apps keep running in the background. Follow for more Windows tricks.

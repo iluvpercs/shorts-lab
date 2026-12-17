@@ -1,0 +1,11 @@
+#title: How to Test If Your Internet Is Being Throttled
+#counter: SPEED 1/4
+#desc: Think your internet slows down at night? Test the same speed test at different times, compare with fast.com, and try a VPN, then consider congestion or plan limits before blaming your provider.
+#tags: internet throttling, isp throttling, speed test, fast.com, vpn, internet speed, slow internet, wifi tips, home network, networking, internet tips, tech tips
+#theme: neon
+#palette: magenta
+#photos: router, wifi, laptop
+#voice: guy
+#rate: +8%
+#scene: 2
+Is your internet being throttled, or is it just busy? Here's how to test fairly. First, run a speed test at several times of day, morning, evening, and late night, and write down the numbers. Second, repeat the test on fast.com and compare. Third, connect a VPN and test again. A big jump suggests your provider is slowing certain traffic, but congestion, Wi-Fi, or plan limits can look identical. Test with an Ethernet cable to rule out Wi-Fi. Follow for more internet tips.

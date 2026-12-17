@@ -1,0 +1,11 @@
+#title: The Best Free Antivirus Is Already Installed
+#counter: AV 1/3
+#desc: Windows Security (Microsoft Defender) is built in, free, and good enough for most people. Keep updates on and avoid installing a second real-time antivirus.
+#tags: windows security, microsoft defender, windows defender, antivirus, free antivirus, pc security, malware protection, windows 11, cybersecurity, security tips, pc tips, tech tips
+#theme: magazine
+#palette: amber
+#photos: security, windows, laptop
+#voice: ava
+#rate: +9%
+#scene: 2
+The best free antivirus is probably already on your PC. Windows Security, also called Microsoft Defender, is built in, updates automatically, and scores well in independent tests. It quietly blocks viruses, ransomware, and phishing without pop-up ads. You do not need a second real-time antivirus; running two can slow your PC and cause conflicts. Just keep real-time protection and definition updates turned on, and ignore scary security pop-ups that tell you to install something. Follow for more no-nonsense security tips.

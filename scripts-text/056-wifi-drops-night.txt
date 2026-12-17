@@ -1,0 +1,11 @@
+#title: Why Your Wi-Fi Drops at Night
+#counter: WIFI 1/3
+#desc: Wi-Fi that dies every evening is usually congestion and interference, not bad luck. Learn why it happens and how to fix it. Follow for more Wi-Fi fixes.
+#tags: wifi, wifi drops, slow wifi, 2.4ghz, 5ghz, router tips, wifi interference, home network, internet tips, tech tips, pc tips, networking
+#theme: blueprint
+#palette: magenta
+#photos: router, wifi, laptop
+#voice: emma
+#rate: +7%
+#scene: 1
+Your Wi-Fi drops every night for a reason. At eight p.m. every neighbour, phone, and smart TV starts streaming, and everyone fights over the same crowded channels, especially on 2.4 gigahertz. Nearby microwaves and Bluetooth add noise, and a router tucked behind the TV or in a cabinet makes it worse. Switch your laptop to the 5 gigahertz band when you're close, move the router into the open, and install firmware updates. Follow for more Wi-Fi fixes.

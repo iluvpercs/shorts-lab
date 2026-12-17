@@ -1,0 +1,11 @@
+#title: How to Check Your Phone's Battery Health in 30 Seconds
+#counter: BATT 1/4
+#desc: iPhone and Android both let you check battery health and cycle count. Here is where to find battery health on each phone, what the percentage means, and what to do when it drops.
+#tags: battery health, phone battery, iphone battery, android battery, battery cycle count, accubattery, battery replacement, phone tips, iphone tips, android tips, tech tips, battery life
+#theme: neon
+#palette: lime
+#photos: phone, android, cable
+#voice: ava
+#rate: +5%
+#scene: 2
+Checking your phone's battery health is easier than you think. On iPhone, open Settings, Battery, then Battery Health and Charging. You'll see maximum capacity and cycle count. On Android, the path varies by brand, so check Settings, then Battery, or your maker's support app. Apps like AccuBattery can estimate health from charging sessions. Capacity naturally drops with every charge cycle, and Apple flags service below eighty percent. If it's dropping fast, replace the battery, not the phone. Follow for more phone tips.

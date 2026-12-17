@@ -1,0 +1,11 @@
+#title: The Windows Key Shortcut Everyone Forgets
+#counter: WIN 1/3
+#desc: Three Windows key shortcuts worth using daily: Win+X for the hidden Quick Link menu, Win+E for File Explorer, and Win+L to lock your PC. Follow for more Windows tips.
+#tags: windows key, windows shortcuts, win+x, win+e, win+l, quick link menu, keyboard shortcuts, windows 11, windows tips, pc tips, productivity, tech tips
+#theme: blueprint
+#palette: lime
+#photos: keyboard, windows, laptop
+#voice: brian
+#rate: +5%
+#scene: 3
+The Windows key does more than open the Start menu. Press Windows plus X and a hidden power menu appears with Device Manager, Terminal, Disk Management, and power options in one place. Press Windows plus E and File Explorer opens instantly, no hunting for the icon. Press Windows plus L and your screen locks before you walk away for coffee. Three keys, three daily shortcuts, and none need a mouse. Follow for more Windows tricks.

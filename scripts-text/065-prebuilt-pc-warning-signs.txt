@@ -1,0 +1,11 @@
+#title: Stop Buying Prebuilt PCs With These Specs
+#counter: SPEC 1/4
+#desc: Before you buy a prebuilt gaming PC, check these four warning signs: single-channel RAM, a no-name power supply, an older CPU, and integrated graphics sold as a gaming rig. Ask for exact specs.
+#tags: prebuilt pc, gaming pc, pc buying guide, pc specs, power supply, dual channel ram, pc build, buying guide, computer tips, pc tips, tech tips, gaming pc tips
+#theme: terminal
+#palette: green
+#photos: desktop, cpu, gpu
+#voice: andrew
+#rate: +6%
+#scene: 1
+Don't buy a prebuilt until you check these red flags. One, single-channel RAM. One stick looks fine on the listing, but two matched sticks can be noticeably faster. Ask for the RAM configuration, and confirm it's dual-channel. Two, a no-name power supply with no wattage listed. Ask for the brand and exact wattage, because a cheap PSU can fail and take parts with it. Three, an older CPU hidden behind vague names. Four, integrated graphics marketed as a gaming PC. Follow before you buy.

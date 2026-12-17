@@ -1,0 +1,11 @@
+#title: The Truth About 'Gaming' Keyboards
+#counter: KEYS 1/4
+#desc: Gaming keyboards are mostly marketing: mechanical switches feel different, membrane boards can be fine, and RGB or a high polling rate will not make you play better. Here is what actually matters.
+#tags: gaming keyboard, mechanical keyboard, membrane keyboard, keyboard buying guide, n-key rollover, polling rate, pc gaming, keyboard tips, gaming setup, pc tips, tech tips, computer tips
+#theme: terminal
+#palette: red
+#photos: keyboard, desk, desktop
+#voice: emma
+#rate: +5%
+#scene: 1
+Gaming keyboards are mostly marketing, so don't overspend. Here's what matters. One, the feel. Mechanical switches feel crisper and more consistent, but a decent membrane keyboard is perfectly fine for most people. Two, key rollover. N-key rollover means simultaneous presses all register, which matters for shortcuts and some games. Three, polling rate. Higher rates cut latency by milliseconds, and almost nobody notices. Four, RGB lighting is looks, not performance. A comfortable keyboard you actually enjoy typing on beats any gaming label. Follow before you upgrade.

@@ -1,0 +1,11 @@
+#title: 3 Settings to Change on a New Router
+#counter: ROUTER 1/3
+#desc: A new router isn't secure out of the box. Change the default admin password, install firmware updates, switch to WPA3, turn off WPS, and put visitors on a separate guest network.
+#tags: new router, router setup, router security, wpa3, wps, guest network, firmware update, router admin, home network, wifi security, networking, tech tips
+#theme: neon
+#palette: violet
+#photos: router, wifi, phone
+#voice: andrew
+#rate: +7%
+#scene: 1
+A new router isn't secure out of the box. Change these three settings today. One, the admin page. Replace the default admin password with a strong one, then install firmware updates to patch security holes. Two, wireless security. Pick WPA3 if your devices support it, otherwise WPA2, and turn off WPS, which is an old, easily abused shortcut. Three, turn on the guest network for visitors and smart devices so they stay separated from your main network. Follow for more router setup tips.

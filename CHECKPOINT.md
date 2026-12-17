@@ -18,7 +18,7 @@
 - ✅ Swarm dashboard: `agent-swarm.html` opened in browser; 100-agent visual; updated to reflect real statuses.
 - ✅ Git commit `671b7b3` pushed to origin/master (164 files: themes, photos, scripts 033-052, brand, QA tools, dashboard).
 - ⏳ Cloud workflow `49995074442` running (push trigger); monitor agent watching.
-- ⏳ Scripts 053-062 (agent C) and 063-072 (agent D) being written in background.
+- ✅ Scripts 053-072 (20 new scripts by agents C+D): verified by check_scripts.py — all metadata valid, word counts 75-85, counters, palettes, voices, photos OK; no topic duplicates vs 001-052 (only pre-existing 013/005 overlap). Committed + pushed; triggers next cloud render (queued behind 49995074442).
 - ⏳ Research wave (3 agents): R1 YouTube viral/outlier research → `ideas/research-youtube-dec17.md`; R2 Reddit/forum pain points → `ideas/research-reddit-dec17.md`; R3 hooks/formats → `ideas/research-hooks-dec17.md`.
 
 ## Changed Files
@@ -27,7 +27,7 @@
 - `agent-swarm.html`
 - `scripts/make_short.py` (TTS retry)
 - `scripts/fetch_assets.py`, `assets/`, `scripts/qa_frames.py`, `scripts/brand.py`
-- `scripts-text/033-052` (20 scripts; committed); 053-072 pending from agents
+- `scripts-text/033-052` (committed); `scripts-text/053-072` (20 new scripts, verified + committed)
 - `data/uploaded.json` (007-012 added; committed)
 
 ## Working Commands (tested)
@@ -45,7 +45,8 @@
 - Quota allowed 6 uploads today (007-012); push-triggered upload step may hit quota and stop gracefully.
 
 ## Exact Next Step
-1. Receive script agents' reports for 053-072; verify files, then commit/push them so cloud renders next batch.
-2. Receive cloud monitor report for workflow 49995074442; if failed, pull failed logs and fix theme/import/ffmpeg issue.
-3. Confirm 008-012 publish at scheduled times; next 6 uploads via 08:30 UTC cron (013-018).
-4. Update dashboard/checkpoint after next wave.
+1. Receive research reports (R1 YouTube, R2 Reddit, R3 hooks) in `ideas/research-*-dec17.md`; use top-fire topics to steer 073+ and tune titles/hooks of pending batch if needed.
+2. Receive cloud monitor report for workflow 49995074442; if failed, pull failed logs and fix theme/import/ffmpeg issue. Next queued run (72 scripts) will render 053-072 after 49995074442 ends.
+3. Confirm 008-012 publish at scheduled times; next 6 uploads via 08:30 UTC cron (013-018); quota resets 08:00 UTC.
+4. After 053-072 cloud/local render: run QA + visual contact sheet on the new batch, commit, update dashboard/checkpoint.
+5. Keep checkpoint updated after every stage.

@@ -1,0 +1,11 @@
+#title: Your Monitor Colors Are Wrong - Fix in 2 Minutes
+#counter: COLOR 1/4
+#desc: Washed-out or yellow-looking monitor? Check Night Light, HDR, and your color profile in Windows, reset the monitor's picture preset, and only then think about hardware calibration.
+#tags: monitor colors, monitor calibration, night light, hdr, color profile, color management, display settings, monitor settings, windows 11, monitor tips, pc tips, tech tips
+#theme: terminal
+#palette: amber
+#photos: monitor, desk, windows
+#voice: ava
+#rate: +8%
+#scene: 2
+Your monitor colors look wrong, and it's probably a setting. First, check Night Light. In Settings, System, Display, turn off Night Light if your screen looks yellow. Second, toggle HDR off and on to compare. Some monitors look better with HDR disabled. Third, open Color Management and confirm the correct color profile is selected, or reset it to default. Fourth, open your monitor's own menu and reset the picture preset. Still off? Only a hardware calibrator truly fixes that. Follow for more display tips.
