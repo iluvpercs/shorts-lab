@@ -20,7 +20,8 @@
 - ✅ Local renders of new batch so far (2 parallel at a time): 053 (blueprint/cyan, 27.5s, 4.14MB, motion 5.2), 062 (scrapbook/sky, 27.0s, 2.72MB, motion 11.3), 064 (scrapbook/gold, 33.8s, 3.43MB, motion 10.2), 067 (terminal/cyan, 33.9s, 3.85MB, motion 6.9) — all QA OK, contact sheets eyeballed clean (captions inside margins, stickman clear, photos in theme frames). In progress: 054, 065. Remaining to render: 055-061, 063, 066, 068-072.
 - ⏳ Cloud workflow `49995074442` running (push trigger); monitor agent watching; queued run `49995755440` renders all 72 scripts next.
 - ✅ Scripts 053-072 (20 new scripts by agents C+D): verified by check_scripts.py — all metadata valid, word counts 75-85, counters, palettes, voices, photos OK; no topic duplicates vs 001-052 (only pre-existing 013/005 overlap). Committed + pushed; triggers next cloud render (queued behind 49995074442).
-- ⏳ Research wave (3 agents): R1 YouTube viral/outlier research → `ideas/research-youtube-dec17.md`; R2 Reddit/forum pain points → `ideas/research-reddit-dec17.md`; R3 hooks/formats → `ideas/research-hooks-dec17.md`.
+- ✅ Research-03 (hooks/formats) done → `ideas/research-hooks-dec17.md` (41 KB, ~850 Shorts rows + Google News scan). Top bets: "It's Over For [big name]" replacement verdict (356K/4d on 1.6K-sub channel), "Don't X. Do This Instead.", "Why does [annoyance] happen?", new-device settings (seasonal), episodic "PC Build Mistakes #1/#2/#3"; "what's inside the plug" teardown-by-drawing; plain "How to speed up your…"; price-vs-free anchor. Avoid "tech myths"/"POV:" spam. No renderer changes needed.
+- ⏳ Research wave still running: R1 YouTube viral/outlier research → `ideas/research-youtube-dec17.md`; R2 Reddit/forum pain points → `ideas/research-reddit-dec17.md`.
 
 ## Changed Files
 - `CHECKPOINT.md`
