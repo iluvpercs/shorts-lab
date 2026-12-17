@@ -17,7 +17,8 @@
 - ✅ Brand kit: assets/brand/profile.png + banner.png (Geeky Dork Tech).
 - ✅ Swarm dashboard: `agent-swarm.html` opened in browser; 100-agent visual; updated to reflect real statuses.
 - ✅ Git commit `671b7b3` pushed to origin/master (164 files: themes, photos, scripts 033-052, brand, QA tools, dashboard).
-- ⏳ Cloud workflow `49995074442` running (push trigger); monitor agent watching.
+- ✅ First local renders of new batch: 053 (blueprint/cyan/andrew, 27.5s, 4.14MB) and 064 (scrapbook/gold/jenny, 33.8s, 3.43MB) both render clean, QA 0 flagged; contact sheets eyeballed — chalk stickman + blue ref photos + yellow karaoke captions clean on 053; corkboard/polaroids/paper scrap stickman clean on 064. Motion 5.2 (053) / 10.2 (064), both OK.
+- ⏳ Cloud workflow `49995074442` running (push trigger); monitor agent watching; queued run `49995755440` renders all 72 scripts next.
 - ✅ Scripts 053-072 (20 new scripts by agents C+D): verified by check_scripts.py — all metadata valid, word counts 75-85, counters, palettes, voices, photos OK; no topic duplicates vs 001-052 (only pre-existing 013/005 overlap). Committed + pushed; triggers next cloud render (queued behind 49995074442).
 - ⏳ Research wave (3 agents): R1 YouTube viral/outlier research → `ideas/research-youtube-dec17.md`; R2 Reddit/forum pain points → `ideas/research-reddit-dec17.md`; R3 hooks/formats → `ideas/research-hooks-dec17.md`.
 
