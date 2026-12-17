@@ -24,7 +24,8 @@
 - ⏳ Cloud workflow `49995074442` running (push trigger); monitor agent watching; queued run `49995755440` renders all 72 scripts next.
 - ✅ Scripts 053-072 (20 new scripts by agents C+D): verified by check_scripts.py — all metadata valid, word counts 75-85, counters, palettes, voices, photos OK; no topic duplicates vs 001-052 (only pre-existing 013/005 overlap). Committed + pushed; triggers next cloud render (queued behind 49995074442).
 - ✅ Research-03 (hooks/formats) done → `ideas/research-hooks-dec17.md` (41 KB, ~850 Shorts rows + Google News scan). Top bets: "It's Over For [big name]" replacement verdict (356K/4d on 1.6K-sub channel), "Don't X. Do This Instead.", "Why does [annoyance] happen?", new-device settings (seasonal), episodic "PC Build Mistakes #1/#2/#3"; "what's inside the plug" teardown-by-drawing; plain "How to speed up your…"; price-vs-free anchor. Avoid "tech myths"/"POV:" spam. No renderer changes needed.
-- ⏳ Research wave still running: R1 YouTube viral/outlier research → `ideas/research-youtube-dec17.md`; R2 Reddit/forum pain points → `ideas/research-reddit-dec17.md`.
+- ✅ Research-01 (YouTube outliers) done → `ideas/research-youtube-dec17.md` (17 KB, exact views/subs via YouTube pages). Top fire: 1) Router antenna orientation (Mrrp3D 5.4K subs → 2.2M/9d, 413x), 2) Word & Excel shortcuts (Majoy 5.5K → 2.07M, 375x), 3) "Boss walks by" secret shortcuts (Sofie → 16.7M), 4) Incognito isn't private (6.3K → 428K/7d), 5) "How NOT to build a $4,000 PC" (→ 8.21M/10d). Standout ratio: 4 free AI video generators (382K on ~500 subs, 777x). Avoid: more USB colour/HDMI explainers, generic slow-PC, generic AI tool listicles, iPhone camera settings, charging myths.
+- ⏳ Research-02 (Reddit pain points) still running → `ideas/research-reddit-dec17.md`.
 
 ## Changed Files
 - `CHECKPOINT.md`
