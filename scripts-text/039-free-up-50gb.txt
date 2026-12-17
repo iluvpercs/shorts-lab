@@ -1,0 +1,11 @@
+#title: Free Up 50GB Without Deleting a Single File
+#counter: SPACE 1/3
+#desc: Learn how to reclaim around 50GB on Windows without deleting files: use WizTree to spot space hogs, clear temporary files with Disk Cleanup, move OneDrive to another drive, and turn off hibernation (powercfg /h off) reversibly. Follow for more Windows tips.
+#tags: free up disk space, disk cleanup, wiztree, windows storage, c drive full, onedrive, hibernation, windows 11, pc tips, windows tips, computer tips, tech tips, disk analyzer
+#theme: magazine
+#palette: indigo
+#photos: ssd, laptop, terminal
+#voice: andrew
+#rate: +5%
+#scene: 1
+Free up fifty gigabytes without deleting a single file. First, run a free disk analyzer like WizTree to see what's eating space. Then open Disk Cleanup and clear temporary files and old update leftovers. Move your OneDrive folder to another drive, or keep only the files you need on this PC. Finally, turn off hibernation in an admin terminal. It removes a hidden file the size of your RAM, and you can switch it back on anytime. Follow for more space-saving tricks.

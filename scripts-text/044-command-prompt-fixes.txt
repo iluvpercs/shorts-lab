@@ -1,0 +1,11 @@
+#title: 5 Command Prompt Fixes Every Windows PC Needs
+#counter: FIX 1/3
+#desc: Five admin Command Prompt commands that fix DNS, corrupted system files, disk errors, and outdated apps on Windows. Follow for more quick Windows fixes.
+#tags: command prompt, cmd, windows fixes, sfc scannow, dism, chkdsk, winget, pc repair, windows tips, tech tips, computer tips, troubleshooting
+#theme: scrapbook
+#palette: gold
+#photos: terminal, windows, keyboard
+#voice: jenny
+#rate: +5%
+#scene: 3
+Five commands fix most Windows problems. Open Command Prompt as administrator first, or none of these work. One, ipconfig /flushdns clears a stale DNS cache when websites act strange. Two, for corrupted system files, run sfc /scannow, then DISM /Online /Cleanup-Image /RestoreHealth, then chkdsk C: /scan. Each takes patience, and together they repair Windows itself. Three, winget upgrade --all updates every installed app in one go. Reboot and test. Follow for more Windows fixes.

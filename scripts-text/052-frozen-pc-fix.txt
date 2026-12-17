@@ -1,0 +1,11 @@
+#title: The 10-Second Fix for a Frozen PC
+#counter: FIX 1/4
+#desc: A quick fix for a frozen PC: end the stuck app, restart the graphics driver, then power off safely as a last resort. Follow for more quick fixes.
+#tags: frozen pc, pc freeze, task manager, windows shortcuts, pc fixes, windows tips, tech tips, computer tips, troubleshooting, graphics driver
+#theme: neon
+#palette: lime
+#photos: monitor, keyboard, desktop
+#voice: ava
+#rate: +5%
+#scene: 2
+Your PC froze. Here's the ten-second fix. First, wait ten seconds. Sometimes a heavy app is just busy and recovers on its own. Next, press Ctrl+Shift+Esc to open Task Manager, find the app marked Not responding, and end it. If the screen is frozen but the PC is still running, press Windows+Ctrl+Shift+B. That restarts the graphics driver and often brings the picture back. Still dead? Hold the power button for about ten seconds. Never yank the plug. Follow for more quick fixes.

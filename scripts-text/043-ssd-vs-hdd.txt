@@ -1,0 +1,11 @@
+#title: SSD vs HDD: What Actually Feels Faster
+#counter: DRIVE 1/4
+#desc: Learn why an SSD feels faster than a hard drive, where NVMe and SATA barely differ, and when a cheap HDD still makes sense for storage. Follow for more upgrade advice.
+#tags: ssd, hdd, ssd vs hdd, hard drive, nvme, sata, pc upgrade, storage, pc tips, windows, tech tips, computer tips, boot speed
+#theme: scrapbook
+#palette: mint
+#photos: ssd, desktop, laptop
+#voice: guy
+#rate: +8%
+#scene: 2
+Your PC isn't slow. That old drive is. Hard drives spin platters and move heads, so every tiny random read costs time. SSDs have no moving parts, so boot, app launches, and game loads stop waiting. For everyday feel, random speed beats sequential numbers. NVMe and SATA drives feel nearly identical in normal use, so don't overpay. Keep a hard drive for cheap bulk storage and backups. Still booting from an old 5400 rpm drive? That's your upgrade. Follow for more PC upgrades.

@@ -7,3 +7,6 @@ data/cloud-batch*/
 data/local-render.log
 __pycache__/
 *.pyc
+
+output/qa/
+output/_theme_*_test.png

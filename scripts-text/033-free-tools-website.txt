@@ -1,0 +1,11 @@
+#title: 540 Free Tools in One Website - 5 Worth Using
+#counter: TOOLS 1/3
+#desc: See how one website packs over 540 free tools into a single page, plus five genuinely useful picks for PDFs, images, screen recording, file conversion, and backgrounds. Follow for more free tech tools.
+#tags: free tools, online tools, free websites, pdf tools, image compressor, screen recorder, file converter, background remover, tech tips, pc tips, productivity tools, useful websites, free software
+#theme: blueprint
+#palette: cyan
+#photos: tools, laptop, desktop
+#voice: andrew
+#rate: +8%
+#scene: 1
+One website replaced ten programs I used to pay for. It packs over five hundred free tools into a single page, from PDF editing to image compression. Skip the novelty junk and pick five that do real work: compress a huge PDF, shrink images for a form, record your screen, convert a file, or remove a background in one click. Test one before you trust it with anything private. Save the page, then follow for more free tools.

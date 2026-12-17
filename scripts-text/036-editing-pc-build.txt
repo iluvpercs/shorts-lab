@@ -1,0 +1,11 @@
+#title: Stop Copying Gaming PCs for Video Editing
+#counter: EDIT 1/3
+#desc: Learn why video editing PCs need CPU cores, 32GB of RAM, and a fast SSD far more than RGB or a flagship GPU, and how to spend your build budget smarter. Follow for more PC build advice.
+#tags: video editing pc, pc build, video editing, pc tips, cpu, ram, ssd, gaming pc, pc buying guide, editing tips, tech tips, computer tips, hardware, budget pc
+#theme: blueprint
+#palette: magenta
+#photos: cpu, gpu, ssd
+#voice: emma
+#rate: +7%
+#scene: 1
+Stop copying gaming PCs for video editing. Editing software cares about processor cores, fast memory, and a quick drive, not rainbow lights. Spend your budget on a strong multi-core CPU and thirty-two gigabytes of RAM. That memory keeps timeline previews smooth and effects playing back. Get a fast SSD for your footage and cache, so scrubbing stays instant. Keep a mid-range graphics card, and only chase the flagship if you render in 3D. Follow for more build advice.

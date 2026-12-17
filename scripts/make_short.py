@@ -28,6 +28,7 @@ import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -113,6 +114,24 @@ async def synth(text: str, voice: str, rate: str, mp3: Path):
                     "end": (chunk["offset"] + chunk["duration"]) / 10_000_000,
                 })
     return words
+
+
+def synth_with_retry(text: str, voice: str, rate: str, mp3: Path,
+                     attempts: int = 6) -> list[dict]:
+    """edge-tts sometimes drops a connection mid-stream; retry with backoff."""
+    last: Exception | None = None
+    for i in range(attempts):
+        try:
+            words = asyncio.run(synth(text, voice, rate, mp3))
+            if words:
+                return words
+            last = RuntimeError("voice returned no words")
+        except Exception as e:  # noqa: BLE001 - transient network/voice errors
+            last = e
+        wait = 2.0 + 2.5 * i
+        print(f"  · voice attempt {i + 1}/{attempts} failed ({type(last).__name__}); retrying in {wait:.0f}s")
+        time.sleep(wait)
+    die(f"TTS failed after {attempts} attempts: {last}")
 
 
 def fake_words(text: str, total: float) -> list[dict]:
@@ -312,13 +331,13 @@ def compose(ffmpeg: str, bg: Path, is_video: bool, audio: Path, ass: Path,
         die("ffmpeg failed:\n" + (r.stderr or "")[-2500:])
 
 
-# ---------------------------------------------------------------- stickman compose
+# ---------------------------------------------------------------- frame compose
 
-def compose_stickman(ffmpeg: str, audio: Path, ass: Path, out: Path,
-                     cues: list[dict], seconds: float, meta: dict, crf: int):
-    from stickman import CYCLE, StickmanRenderer
+def compose_frames(ffmpeg: str, renderer, audio: Path, ass: Path, out: Path,
+                   cues: list[dict], seconds: float, meta: dict, crf: int):
+    """Pipe renderer frames into ffmpeg, then burn the ASS captions in."""
+    from themes import CYCLE
 
-    renderer = StickmanRenderer()
     title = meta.get("title", "")
     counter = meta.get("counter", "")
     frames = max(int(math.ceil(seconds * FPS)), FPS)
@@ -337,7 +356,7 @@ def compose_stickman(ffmpeg: str, audio: Path, ass: Path, out: Path,
         "-movflags", "+faststart",
         str(out),
     ]
-    print(f"· rendering {frames} stickman frames...")
+    print(f"· rendering {frames} frames...")
     with open(log, "wb") as errf:
         proc = subprocess.Popen(cmd, cwd=ass.parent, stdin=subprocess.PIPE, stderr=errf)
         assert proc.stdin is not None
@@ -356,6 +375,14 @@ def compose_stickman(ffmpeg: str, audio: Path, ass: Path, out: Path,
         die("ffmpeg failed:\n" + log.read_text(encoding="utf-8", errors="replace")[-2500:])
 
 
+def compose_stickman(ffmpeg: str, audio: Path, ass: Path, out: Path,
+                     cues: list[dict], seconds: float, meta: dict, crf: int):
+    from themes import get_renderer
+
+    renderer = get_renderer("stickman", meta, ROOT)
+    compose_frames(ffmpeg, renderer, audio, ass, out, cues, seconds, meta, crf)
+
+
 # ---------------------------------------------------------------- one video
 
 def make_one(ffmpeg: str, script_path: Path, args) -> Path:
@@ -370,10 +397,12 @@ def make_one(ffmpeg: str, script_path: Path, args) -> Path:
     words_estimate = len(text.split())
     print(f"· {name}: {words_estimate} words (~{words_estimate/2.6:.0f}s of speech)")
 
-    voice = VOICES.get(args.voice.lower(), args.voice)
+    voice = VOICES.get((args.voice or meta.get("voice") or "andrew").lower(),
+                       args.voice or meta.get("voice") or "andrew")
+    rate = args.rate or meta.get("rate") or "+8%"
     mp3 = work / "voice.mp3"
     print(f"· generating voiceover ({voice})")
-    words = asyncio.run(synth(text, voice, args.rate, mp3))
+    words = synth_with_retry(text, voice, rate, mp3)
 
     dur = audio_duration(ffmpeg, mp3)
     if dur <= 0 and words:
@@ -393,12 +422,19 @@ def make_one(ffmpeg: str, script_path: Path, args) -> Path:
     write_srt(cues, work / "captions.srt")
 
     out = OUT / f"{name}.mp4"
-    if args.style == "stickman":
-        compose_stickman(ffmpeg, mp3, ass, out, cues, dur, meta, args.crf)
-    else:
+    theme = (args.theme or meta.get("theme") or "").strip().lower()
+    if args.style == "gradient":
         bg_path = Path(args.bg) if args.bg else None
         bg, is_video = build_bg(ffmpeg, bg_path, dur, work)
         compose(ffmpeg, bg, is_video, mp3, ass, out, dur, args.crf)
+    elif theme in ("", "stickman", "classic", "whiteboard"):
+        compose_stickman(ffmpeg, mp3, ass, out, cues, dur, meta, args.crf)
+    else:
+        from themes import get_renderer
+
+        renderer = get_renderer(theme, meta, ROOT)
+        print(f"· theme: {theme}")
+        compose_frames(ffmpeg, renderer, mp3, ass, out, cues, dur, meta, args.crf)
     shutil.copy(work / "captions.srt", OUT / f"{name}.srt")
     print(f"✅ {out}  ({dur:.1f}s)")
     return out
@@ -411,9 +447,13 @@ def main():
     p.add_argument("script", nargs="?", help="path to a .txt script")
     p.add_argument("--all", action="store_true", help="process every .txt in scripts-text/")
     p.add_argument("--voices", action="store_true", help="list voice shortcuts")
-    p.add_argument("--voice", default="andrew")
-    p.add_argument("--rate", default="+8%", help="e.g. +8%%, -5%%")
+    p.add_argument("--voice", default=None,
+                   help="voice shortcut or full edge-tts name (script #voice: is used when omitted)")
+    p.add_argument("--rate", default=None, help="e.g. +8%%, -5%% (script #rate: is used when omitted)")
     p.add_argument("--style", default="stickman", choices=["stickman", "gradient"])
+    p.add_argument("--theme", default="",
+                   help="override the visual theme from the script's #theme: line "
+                        "(blueprint, magazine, scrapbook, terminal, neon)")
     p.add_argument("--bg", default="", help="background image or video (gradient style only)")
     p.add_argument("--font", default="Arial" if os.name == "nt" else "DejaVu Sans")
     p.add_argument("--size", type=int, default=92)
@@ -442,6 +482,7 @@ def main():
             die("No .txt files in scripts-text/")
         for f in files:
             make_one(ffmpeg, f, args)
+            time.sleep(1.5)  # gentle on the online TTS service during bulk renders
         return
 
     if not args.script:

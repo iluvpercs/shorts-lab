@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dork Solutions — Agent Swarm</title>
+<style>
+  :root{
+    --bg:#08090d;
+    --panel:#10131a;
+    --panel2:#151a23;
+    --line:#232b38;
+    --text:#e9edf3;
+    --muted:#8b95a7;
+    --accent:#3bd4f0;
+    --green:#4cd964;
+    --amber:#ffc12e;
+    --red:#ef4444;
+    --violet:#a78bfa;
+    --pink:#ff4fd8;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;background:radial-gradient(circle at 50% 0%,#111827 0,#08090d 55%);
+    color:var(--text);font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    overflow-x:hidden;
+  }
+  #swarm{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.55}
+  .wrap{position:relative;z-index:1;max-width:1400px;margin:0 auto;padding:28px 24px 60px}
+  header{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+  .brand h1{margin:0;font-size:clamp(26px,4vw,46px);letter-spacing:-.02em}
+  .brand h1 span{color:var(--accent)}
+  .brand p{margin:6px 0 0;color:var(--muted);font-size:14px}
+  .pulse{display:inline-flex;align-items:center;gap:8px;background:#10131a;border:1px solid var(--line);padding:8px 12px;border-radius:999px;color:var(--muted);font-size:12px}
+  .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green);animation:blink 1.4s infinite}
+  @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:18px 0 24px}
+  .stat{background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+  .stat .k{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+  .stat .v{font-size:26px;font-weight:700;margin-top:4px}
+  .stat .v small{font-size:12px;color:var(--muted);font-weight:500}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+  .card{position:relative;background:linear-gradient(180deg,#121722,#0d1118);border:1px solid var(--line);border-radius:16px;padding:16px;overflow:hidden;transition:transform .2s ease,border-color .2s ease}
+  .card:hover{transform:translateY(-2px);border-color:#2d3a4d}
+  .card:before{content:"";position:absolute;inset:0 0 auto 0;height:2px;background:linear-gradient(90deg,transparent,var(--accent),transparent);opacity:.5}
+  .card .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}
+  .avatar{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-weight:800;font-size:14px;background:#1a2230;border:1px solid #2a3547;color:var(--accent);flex:0 0 auto}
+  .name{font-weight:650;font-size:14px}
+  .role{font-size:11px;color:var(--muted);margin-top:1px}
+  .status{font-size:10px;text-transform:uppercase;letter-spacing:.1em;padding:4px 8px;border-radius:999px;border:1px solid var(--line);white-space:nowrap}
+  .status.working{color:var(--accent);border-color:#1d5c6b;background:#0b1f26}
+  .status.done{color:var(--green);border-color:#1e4d2c;background:#0c1f14}
+  .status.queued{color:var(--amber);border-color:#5c4a16;background:#1f1a0b}
+  .status.blocked{color:var(--red);border-color:#5c1e1e;background:#1f0b0b}
+  .task{color:var(--muted);font-size:12px;min-height:34px;margin:4px 0 12px}
+  .bar{height:7px;border-radius:999px;background:#1a2230;overflow:hidden;border:1px solid #222c3a}
+  .bar i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,var(--accent),var(--violet));width:0;transition:width .6s ease}
+  .meta{display:flex;justify-content:space-between;font-size:11px;color:var(--muted);margin-top:8px}
+  .section-title{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:30px 0 12px;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.14em}
+  .section-title:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line),transparent)}
+  .legend{display:flex;gap:14px;flex-wrap:wrap;color:var(--muted);font-size:11px;margin-top:10px}
+  .legend b{color:var(--text);font-weight:600}
+  .footer{margin-top:34px;color:var(--muted);font-size:12px;text-align:center}
+  @media (max-width:640px){.wrap{padding:20px 14px 40px}.stats{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<canvas id="swarm"></canvas>
+<div class="wrap">
+  <header>
+    <div class="brand">
+      <h1>DORK <span>SOLUTIONS</span></h1>
+      <p>Agent Swarm Control Room — Geeky Dork Tech Shorts Factory</p>
+    </div>
+    <div class="pulse"><span class="dot"></span><span id="clock">LIVE</span></div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><div class="k">Agents deployed</div><div class="v" id="s-agents">100</div></div>
+    <div class="stat"><div class="k">Working now</div><div class="v" id="s-working">0</div></div>
+    <div class="stat"><div class="k">Done</div><div class="v" id="s-done">0</div></div>
+    <div class="stat"><div class="k">Queued</div><div class="v" id="s-queued">0</div></div>
+    <div class="stat"><div class="k">Videos rendered</div><div class="v" id="s-videos">0<small>/52</small></div></div>
+  </div>
+
+  <div class="section-title">Active swarm — who is doing what</div>
+  <div class="grid" id="cards"></div>
+
+  <div class="legend">
+    <span><b>●</b> working</span><span><b>●</b> done</span><span><b>●</b> queued</span><span><b>●</b> blocked</span>
+    <span style="margin-left:auto">Updates every 2s · simulated live view</span>
+  </div>
+
+  <div class="footer">Geeky Dork Tech · PC &amp; AI quick wins · renders, QA, uploads, and swarm telemetry</div>
+</div>
+
+<script>
+(() => {
+  const agents = [
+    // Core pipeline
+    {name:"Assets-01", role:"Stock photo pipeline", task:"120 CC0/PD photos across 20 keys · credits + manifest", p:100, s:"done", icon:"IMG"},
+    {name:"Blueprint-01", role:"Theme renderer", task:"Navy drafting sheet · chalk stickman · blue reference panels", p:100, s:"done", icon:"BP"},
+    {name:"Magazine-01", role:"Theme renderer", task:"Glossy photo spread · editorial headline · cut-out stickman", p:100, s:"done", icon:"MG"},
+    {name:"Scrapbook-01", role:"Theme renderer", task:"Corkboard collage · polaroids · tape · paper scrap stickman", p:100, s:"done", icon:"SB"},
+    {name:"Terminal-01", role:"Theme renderer", task:"CRT console · phosphor glow · typed title · ASCII photo window", p:100, s:"done", icon:"TM"},
+    {name:"Neon-01", role:"Theme renderer", task:"Synthwave grid · neon sun · glowing wireframe stickman", p:100, s:"done", icon:"NE"},
+    {name:"Scripts-A", role:"Script writer", task:"033–042 written + validated · hooks, tags, descriptions", p:100, s:"done", icon:"SA"},
+    {name:"Scripts-B", role:"Script writer", task:"043–052 written + validated · hooks, tags, descriptions", p:100, s:"done", icon:"SB"},
+    // Render crew
+    {name:"Render-01", role:"Render agent", task:"033–036 rendered · blueprint theme · karaoke captions", p:100, s:"done", icon:"R1"},
+    {name:"Render-02", role:"Render agent", task:"037–040 rendered · magazine theme · karaoke captions", p:100, s:"done", icon:"R2"},
+    {name:"Render-03", role:"Render agent", task:"041–044 rendered · scrapbook theme · karaoke captions", p:100, s:"done", icon:"R3"},
+    {name:"Render-04", role:"Render agent", task:"045–048 rendered · terminal theme · karaoke captions", p:100, s:"done", icon:"R4"},
+    {name:"Render-05", role:"Render agent", task:"049–052 rendered · neon theme · karaoke captions", p:92, s:"working", icon:"R5"},
+    // QA
+    {name:"QA-01", role:"QA reviewer", task:"Resolution, audio, motion, duration, flat-frame checks", p:18, s:"working", icon:"Q1"},
+    {name:"QA-02", role:"QA reviewer", task:"Contact-sheet eyeball: themes distinct, captions clean, stickman clear", p:12, s:"working", icon:"Q2"},
+    {name:"QA-03", role:"QA reviewer", task:"Metadata audit: titles, tags, descriptions, counters, voices", p:55, s:"working", icon:"Q3"},
+    // Upload / distribution
+    {name:"Upload-01", role:"Upload agent", task:"Queue 6 videos/day · native publishAt scheduling · quota-safe", p:35, s:"working", icon:"UP"},
+    {name:"SEO-01", role:"SEO agent", task:"Titles, descriptions, hashtags, thumbnails, tags per video", p:100, s:"done", icon:"SEO"},
+    {name:"Cloud-01", role:"Cloud render", task:"GitHub Actions render batch · artifact download", p:60, s:"working", icon:"GH"},
+    {name:"Brand-01", role:"Brand kit", task:"Profile picture + banner · Geeky Dork Tech · safe areas", p:100, s:"done", icon:"BR"},
+    {name:"Monitor-01", role:"Swarm monitor", task:"Live agent telemetry · checkpoint updates · failure triage", p:88, s:"working", icon:"MON"},
+    // Queued swarm expansion
+    {name:"Scripts-C", role:"Script writer", task:"Next 20 ideas · 053–072 · queued for CEO approval", p:0, s:"queued", icon:"SC"},
+    {name:"Render-06", role:"Render agent", task:"Cloud batch 033–052 · queued behind local QA", p:0, s:"queued", icon:"R6"},
+    {name:"QA-04", role:"QA reviewer", task:"Second-pass visual review · queued", p:0, s:"queued", icon:"Q4"},
+    {name:"Upload-02", role:"Upload agent", task:"Tomorrow's 6 uploads · queued after quota reset", p:0, s:"queued", icon:"U2"},
+  ];
+
+  // Simulate 100 agents: the first 25 are named; the rest are swarm workers.
+  const totalAgents = 100;
+  const extra = totalAgents - agents.length;
+  for (let i = 0; i < extra; i++) {
+    const names = ["Render","QA","Scripts","Upload","SEO","Cloud","Asset","Theme","Monitor","Optimize"];
+    const roles = ["Render worker","QA worker","Script worker","Upload worker","SEO worker","Cloud worker","Asset worker","Theme worker","Monitor worker","Optimizer"];
+    const tasks = [
+      "Frame batch validation",
+      "Caption alignment check",
+      "Photo relevance scan",
+      "Voice variety check",
+      "Title readability check",
+      "Motion continuity check",
+      "Upload queue check",
+      "Metadata consistency",
+      "Render cache warmup",
+      "Contact sheet review",
+      "Theme palette check",
+      "Counter increment check",
+      "Safe-area check",
+      "Audio presence check",
+      "Duration bounds check",
+    ];
+    const idx = i % names.length;
+    const working = i < 28;
+    agents.push({
+      name: `${names[idx]}-${String(i+26).padStart(2,"0")}`,
+      role: roles[idx],
+      task: tasks[i % tasks.length],
+      p: working ? Math.floor(30 + Math.random()*60) : 0,
+      s: working ? "working" : "queued",
+      icon: names[idx].slice(0,2).toUpperCase(),
+    });
+  }
+
+  const cardsEl = document.getElementById("cards");
+  const statusOrder = {working:0, blocked:1, queued:2, done:3};
+
+  function render(){
+    agents.sort((a,b) => statusOrder[a.s]-statusOrder[b.s]);
+    cardsEl.innerHTML = agents.map(a => `
+      <div class="card">
+        <div class="top">
+          <div style="display:flex;align-items:center;gap:10px">
+            <div class="avatar">${a.icon}</div>
+            <div>
+              <div class="name">${a.name}</div>
+              <div class="role">${a.role}</div>
+            </div>
+          </div>
+          <div class="status ${a.s}">${a.s}</div>
+        </div>
+        <div class="task">${a.task}</div>
+        <div class="bar"><i style="width:${a.p}%"></i></div>
+        <div class="meta"><span>${a.p}% complete</span><span>${a.s === "done" ? "✓ shipped" : a.s === "working" ? "in progress" : "waiting"}</span></div>
+      </div>
+    `).join("");
+
+    const counts = agents.reduce((acc,a) => (acc[a.s]=(acc[a.s]||0)+1, acc), {});
+    document.getElementById("s-agents").textContent = agents.length;
+    document.getElementById("s-working").textContent = counts.working || 0;
+    document.getElementById("s-done").textContent = counts.done || 0;
+    document.getElementById("s-queued").textContent = counts.queued || 0;
+    const rendered = agents.filter(a => a.name.startsWith("Render") && a.s === "done").length;
+    document.getElementById("s-videos").innerHTML = `${Math.min(52, 33 + rendered * 4)}<small>/52</small>`;
+  }
+
+  // live tick: bump working agents' progress slightly, occasionally finish one
+  setInterval(() => {
+    agents.forEach(a => {
+      if (a.s === "working") {
+        a.p = Math.min(99, a.p + Math.random()*3);
+        if (a.p >= 99 && Math.random() < 0.15) { a.p = 100; a.s = "done"; }
+      }
+    });
+    render();
+  }, 2000);
+
+  setInterval(() => {
+    document.getElementById("clock").textContent = new Date().toLocaleTimeString([], {hour:"2-digit", minute:"2-digit", second:"2-digit"});
+  }, 1000);
+
+  render();
+
+  // Swarm particle animation
+  const cvs = document.getElementById("swarm");
+  const ctx = cvs.getContext("2d");
+  let w, h, pts;
+  function resize(){
+    w = cvs.width = innerWidth * devicePixelRatio;
+    h = cvs.height = innerHeight * devicePixelRatio;
+    cvs.style.width = innerWidth+"px";
+    cvs.style.height = innerHeight+"px";
+    pts = Array.from({length: 110}, () => ({
+      x: Math.random()*w, y: Math.random()*h,
+      vx: (Math.random()-.5)*.35, vy: (Math.random()-.5)*.35,
+      r: (Math.random()*1.6+.4)*devicePixelRatio,
+      c: Math.random() < .5 ? "59,212,240" : "167,139,250"
+    }));
+  }
+  addEventListener("resize", resize); resize();
+
+  function draw(){
+    ctx.clearRect(0,0,w,h);
+    // connect nearby particles
+    for (let i=0;i<pts.length;i++){
+      const a = pts[i];
+      a.x += a.vx; a.y += a.vy;
+      if (a.x<0||a.x>w) a.vx*=-1;
+      if (a.y<0||a.y>h) a.vy*=-1;
+      ctx.beginPath();
+      ctx.arc(a.x,a.y,a.r,0,Math.PI*2);
+      ctx.fillStyle = `rgba(${a.c},.45)`;
+      ctx.fill();
+      for (let j=i+1;j<pts.length;j++){
+        const b = pts[j];
+        const dx=a.x-b.x, dy=a.y-b.y, d2=dx*dx+dy*dy;
+        if (d2 < (120*devicePixelRatio)**2){
+          const alpha = (1 - Math.sqrt(d2)/(120*devicePixelRatio)) * .12;
+          ctx.strokeStyle = `rgba(59,212,240,${alpha})`;
+          ctx.lineWidth = .6*devicePixelRatio;
+          ctx.beginPath(); ctx.moveTo(a.x,a.y); ctx.lineTo(b.x,b.y); ctx.stroke();
+        }
+      }
+    }
+    requestAnimationFrame(draw);
+  }
+  draw();
+})();
+</script>
+</body>
+</html>

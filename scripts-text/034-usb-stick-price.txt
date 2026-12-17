@@ -1,0 +1,11 @@
+#title: Why a $15 USB Stick Isn't the Same as a $150 One
+#counter: SPEED 1/3
+#desc: Learn why two USB sticks can cost ten times apart, how cheap controllers and flash memory make write speeds collapse, and what to check before buying a flash drive. Follow for more hardware tips.
+#tags: usb drive, usb stick, flash drive, usb 3, write speed, storage, hardware, tech tips, pc tips, buying guide, tech explained, computer tips, flash memory
+#theme: blueprint
+#palette: amber
+#photos: usb, laptop, desk
+#voice: ava
+#rate: +6%
+#scene: 2
+Two USB sticks, same shape, ten times the price. The cheap one cuts corners on the controller and the flash memory inside. Big copies start fine, then the write speed drops off a cliff once its small cache fills up. That is why a tiny file copies fast while a full movie transfer crawls. Before buying, look for USB 3 and read real write speed tests, not just capacity. Follow for more hardware truths.

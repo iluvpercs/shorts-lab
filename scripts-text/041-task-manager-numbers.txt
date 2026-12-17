@@ -1,0 +1,11 @@
+#title: Task Manager Lies: Check These 3 Numbers Instead
+#counter: CHECK 1/3
+#desc: Learn why Task Manager can mislead you and which three numbers to watch instead: disk active time, memory usage, and startup impact, plus when to open Resource Monitor. Follow for more practical PC tips.
+#tags: task manager, resource monitor, pc slow, disk usage, ram usage, startup apps, windows 11, pc tips, windows tips, computer tips, pc optimization, tech tips, performance tips, cpu usage
+#theme: scrapbook
+#palette: coral
+#photos: monitor, cpu, keyboard
+#voice: brian
+#rate: +7%
+#scene: 3
+Task Manager said your PC was fine. It wasn't. One: look at disk active time. If it sits near one hundred percent, your slow drive is the bottleneck, not your processor. Two: watch memory. Living above ninety percent means too many tabs and apps, so close some. Three: open the startup tab and sort by startup impact. Anything marked high is quietly slowing every login. Then check Resource Monitor for the real detail. Follow for more honest PC diagnostics.

@@ -1,0 +1,11 @@
+#title: 3 Keyboard Shortcuts That Save You an Hour
+#counter: KEY 1/3
+#desc: Three keyboard shortcuts for plain-text pasting, moving windows between monitors, and switching virtual desktops. Follow for more shortcuts that save time.
+#tags: keyboard shortcuts, windows shortcuts, ctrl shift v, virtual desktop, dual monitor, productivity, pc tips, windows tips, tech tips, computer tips
+#theme: terminal
+#palette: amber
+#photos: keyboard, monitor, desk
+#voice: ava
+#rate: +8%
+#scene: 2
+Three shortcuts save me an hour every day. One, Ctrl+Shift+V pastes as plain text, stripping fonts and links, and it works in browsers, docs, and most editors. Two, Windows+Shift+Left or Right throws your window to the other monitor, no dragging. Three, Windows+Ctrl+D creates a fresh virtual desktop, and Windows+Ctrl+Left or Right slides between them, so work and games never share a screen. Not every app supports the first, but the rest work everywhere. Follow for more shortcuts.

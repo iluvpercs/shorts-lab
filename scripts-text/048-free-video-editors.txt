@@ -1,0 +1,11 @@
+#title: Free Video Editors That Don't Suck
+#counter: EDIT 1/3
+#desc: Three free video editors worth using in 2026: DaVinci Resolve for power, CapCut for speed, and Shotcut for old laptops. Follow for more free software.
+#tags: free video editors, davinci resolve, capcut, shotcut, openshot, video editing, free software, pc software, content creation, tech tips, youtube tools
+#theme: terminal
+#palette: red
+#photos: gpu, monitor, desk
+#voice: emma
+#rate: +5%
+#scene: 1
+Stop paying for video editing software. Three free editors actually deliver. One, DaVinci Resolve. The free version is genuinely professional, with color grading and audio tools, but it wants a decent graphics card. Two, CapCut. Fast and friendly for vertical videos, though some effects and exports carry limits or watermarks. Three, Shotcut or OpenShot. Open source, lightweight, and fine for simple cuts on old laptops. Start with Resolve for quality, CapCut for speed, Shotcut for weak hardware. Follow for more free software.

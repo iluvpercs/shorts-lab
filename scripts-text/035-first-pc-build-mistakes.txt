@@ -1,0 +1,11 @@
+#title: First PC Build: 3 Mistakes That Cost Me Money
+#counter: BUILD 1/3
+#desc: Avoid three expensive first-time PC build mistakes: forgetting the CPU power cable, buying parts with no returns, and overspending on a flashy case before checking your power supply. Follow for more PC build tips.
+#tags: pc build, first pc build, pc building, pc build mistakes, pc tips, beginner pc build, cpu power cable, power supply, gaming pc, budget pc, pc parts, tech tips, computer tips
+#theme: blueprint
+#palette: lime
+#photos: cpu, desktop, cable
+#voice: brian
+#rate: +5%
+#scene: 3
+Nobody warns first-time builders about these three mistakes. I wish they had. One: I forgot the CPU power cable, panicked when nothing turned on, and paid a shop to find the loose plug. Two: I bought parts with no returns to save a few bucks, then ate the cost of one wrong piece. Three: I blew too much on a shiny case and RGB fans before checking my power supply wattage. Follow so your first build stays boring and works.

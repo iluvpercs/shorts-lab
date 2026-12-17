@@ -1,0 +1,40 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Geeky Dork Tech — brand kit</title>
+<style>
+  body { background:#101014; color:#f0eee9; font:15px system-ui; margin:28px; }
+  h1 { font-size:22px; margin:0 0 4px; }
+  p.note { opacity:.7; margin:4px 0 20px; }
+  .grid { display:flex; flex-wrap:wrap; gap:22px; }
+  .card { background:#1b1b22; border-radius:16px; padding:14px; max-width:640px; }
+  .card h2 { font-size:14px; margin:0 0 4px; opacity:.9; }
+  .card .meta { font-size:12px; opacity:.65; margin-bottom:10px; }
+  img { max-width:100%; border-radius:10px; display:block; }
+  .pfp { display:flex; gap:22px; align-items:center; }
+  .pfp img { width:220px; height:220px; object-fit:cover; border-radius:50%; }
+  .pfp img.sq { border-radius:12px; width:180px; height:180px; opacity:.9; }
+  code { background:#2a2a34; padding:2px 6px; border-radius:6px; font-size:12px; }
+</style>
+<h1>Geeky Dork Tech — channel brand kit</h1>
+<p class="note">Ready to upload in YouTube Studio → Customization → Branding.</p>
+<div class="grid">
+  <div class="card">
+    <h2>Profile picture — <code>assets/brand/profile.png</code></h2>
+    <div class="meta">1024×1024 PNG · 419 KB (YouTube needs ≥98×98 PNG, ≤4 MB)</div>
+    <div class="pfp">
+      <img src="profile.png" alt="profile">
+      <img class="sq" src="profile.png" alt="profile square">
+      <div style="font-size:12px;opacity:.7">Left: how it looks as YouTube's circle crop.<br>Right: raw square file.</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Banner — <code>assets/brand/banner.png</code></h2>
+    <div class="meta">2560×1440 PNG · 2.3 MB (YouTube needs ≥2048×1152, ≤6 MB)</div>
+    <img src="banner.png" alt="banner">
+  </div>
+  <div class="card">
+    <h2>Banner — mobile / TV safe crop (1546×423)</h2>
+    <div class="meta">Every important element lives inside this zone, so nothing gets cut off on phones.</div>
+    <img src="banner_mobile_preview.jpg" alt="banner safe">
+  </div>
+</div>

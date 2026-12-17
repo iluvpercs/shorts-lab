@@ -1,0 +1,11 @@
+#title: You're Charging Your Phone Wrong - 3 Myths
+#counter: MYTH 1/3
+#desc: Three phone charging myths, from overnight charging to cheap chargers, plus what actually damages your battery. Follow for more phone myths.
+#tags: phone charging, battery myths, charging myths, battery health, phone tips, lithium ion, android tips, iphone tips, tech tips, battery life
+#theme: neon
+#palette: violet
+#photos: phone, cable, usb
+#voice: andrew
+#rate: +7%
+#scene: 1
+You're charging your phone wrong. Three myths. Myth one, leaving it plugged in overnight ruins the battery. Modern phones stop at full and only top up when needed, so overnight is fine. Myth two, you must stay between twenty and eighty percent. That habit helps long term, but it is not mandatory. Myth three, any charger works. Cheap unregulated bricks can overheat and damage cells. The real enemy is heat, so skip thick cases during fast charging. Follow for more phone myths.

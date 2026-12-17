@@ -1,0 +1,11 @@
+#title: Turn Off This Phone Setting Right Now
+#counter: AD 1/4
+#desc: Reset or delete your phone's advertising ID on Android and iPhone, and learn what that actually stops. Follow for more practical privacy tips.
+#tags: phone privacy, advertising id, android tips, iphone tips, ad tracking, privacy settings, phone tips, tech tips, security, data privacy, mobile tips
+#theme: terminal
+#palette: cyan
+#photos: phone, android, security
+#voice: brian
+#rate: +7%
+#scene: 3
+This phone setting sells your habits. Turn it off. Your phone has an advertising ID, a random number apps share with ad networks to profile you. On Android, open Settings, Google, Ads, and delete the advertising ID. On iPhone, open Settings, Privacy and Security, Tracking, turn off app tracking requests, then check Apple Advertising. This will not remove ads or make you anonymous. It just stops much of the personalization, so ads get generic instead of creepy. Follow for more privacy fixes.

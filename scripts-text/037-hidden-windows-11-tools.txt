@@ -1,0 +1,11 @@
+#title: 5 Hidden Windows 11 Powers You Already Own
+#counter: TRICKS 1/3
+#desc: Discover five built-in Windows 11 tools you already own: Voice Typing with Windows+H, Live Captions, Focus Sessions, Quick Assist, and Game Bar captures. Follow for more hidden Windows tips.
+#tags: windows 11, windows tips, hidden features, voice typing, live captions, quick assist, game bar, focus sessions, pc tips, microsoft windows, computer tips, tech tips, productivity, windows tricks
+#theme: magazine
+#palette: crimson
+#photos: windows, laptop, keyboard
+#voice: guy
+#rate: +8%
+#scene: 2
+Five powerful Windows tools are already installed. One: press Windows plus H and just talk, and your words land in any text box. Two: press Windows plus Control plus L for live captions, which subtitles any audio on your PC. Three: open the Clock app and start a focus session to block distractions. Four: use Quick Assist to control a family member's screen when they're stuck. Five: Windows plus G opens Game Bar for quick captures. Follow before you download another app.

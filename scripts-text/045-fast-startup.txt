@@ -1,0 +1,11 @@
+#title: Fast Startup Is Why Your PC Boots Wrong
+#counter: BOOT 1/4
+#desc: See what Windows Fast Startup really does, why it breaks dual boot and USB booting, and how to turn it off in Power Options. Follow for more Windows fixes.
+#tags: fast startup, windows 11, boot problems, dual boot, power options, pc tips, windows tips, tech tips, computer tips, troubleshooting, windows settings
+#theme: terminal
+#palette: green
+#photos: windows, desktop, terminal
+#voice: andrew
+#rate: +6%
+#scene: 1
+Your PC never really shuts down. Here's why. Windows Fast Startup saves part of the kernel to disk at shutdown, so the next boot is faster. But off is not fully off, and it can break dual boot, USB booting, and some driver or update installs. To disable it, open Control Panel, Power Options, Choose what the power buttons do. Click Change settings that are currently unavailable, untick Turn on fast startup, and save. It is not sleep. Follow for more Windows fixes.

@@ -1,0 +1,11 @@
+#title: Your Monitor Is Stuck at 60Hz - Change This
+#counter: HERTZ 1/3
+#desc: Learn how to fix a monitor stuck at 60Hz: open Settings > System > Display > Advanced display, pick the highest refresh rate, then check your cable, port, GPU driver, and monitor menu if it is missing. Follow for more display fixes.
+#tags: refresh rate, 60hz, 144hz, monitor settings, windows 11, display settings, gaming monitor, pc tips, windows tips, monitor tips, smooth motion, tech tips, computer tips, gpu driver
+#theme: magazine
+#palette: amber
+#photos: monitor, desk, cable
+#voice: ava
+#rate: +9%
+#scene: 2
+Your new monitor is probably stuck at sixty hertz. Windows often leaves it there until you tell it otherwise. Open Settings, System, Display, then Advanced display, and pick the highest refresh rate on the list. If your number isn't there, check the cable and port, because old HDMI cables and adapters can hold you back. Update your graphics driver too, then check the monitor's menu for an overclock setting. Higher hertz means smoother motion and less blur. Follow for more display fixes.

@@ -1,0 +1,11 @@
+#title: The Windows Setting That Stops Ransomware
+#counter: LOCK 1/3
+#desc: Turn on Controlled folder access in Windows Security to stop unknown apps from encrypting your files, and allow the programs you trust. Follow for more security tips.
+#tags: ransomware, windows security, controlled folder access, pc security, malware protection, windows 11, cybersecurity, pc tips, security tips, tech tips
+#theme: neon
+#palette: cyan
+#photos: security, windows, server
+#voice: jenny
+#rate: +6%
+#scene: 3
+This Windows switch blocks ransomware cold. It is called Controlled folder access, in Windows Security, under Virus and threat protection, then Ransomware protection. When it is on, only trusted apps can change your Documents, Pictures, and other protected folders. Unknown programs get blocked, exactly what you want when ransomware tries to encrypt everything. It can also block a legitimate game or backup tool, but you can allow those with one click. Turn it on, then test your usual apps. Follow for more security tips.

@@ -1,0 +1,11 @@
+#title: Your Laptop Battery Is Lying About 0%
+#counter: BATTERY 1/3
+#desc: Learn why your laptop hits 0% before it is truly empty, why heat and staying at 100% plugged in age a lithium battery, and how to check real battery health with powercfg /batteryreport. Follow for more laptop tips.
+#tags: laptop battery, battery health, laptop tips, battery report, lithium battery, powercfg, windows 11, pc tips, tech tips, laptop care, charging tips, computer tips, tech explained
+#theme: magazine
+#palette: teal
+#photos: laptop, desk, phone
+#voice: jenny
+#rate: +6%
+#scene: 3
+Your laptop battery is lying about zero percent. Modern lithium batteries don't need full discharge cycles, and zero is usually a hidden reserve so the system can shut down safely. What really ages the battery is heat and sitting at one hundred percent on the charger all day. Many laptops include a charge limit in their companion app, so use it if yours does. For real battery health, run a battery report from the command line. Follow for more laptop truths.
