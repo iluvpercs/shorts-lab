@@ -43,6 +43,8 @@
 - `qa_frames.py` prints Pillow deprecation warnings to stderr.
 - GitHub watchdog: workflow triggers on push (scripts/**.py, scripts-text/**.txt) and daily cron 08:30 UTC.
 - Quota allowed 6 uploads today (007-012); push-triggered upload step may hit quota and stop gracefully.
+- Note: 31 temporary `sample_*.jpg` were deleted by `fetch_assets.py --clean-samples`; no backup copy exists (not in git, temp, or Recycle Bin). The 120 credited CC0/PD photos now committed in git replace them fully. Future temp files: copy to a backup folder before deleting.
+- GitHub workflow concurrency group `shorts-render` (cancel-in-progress false): run `49995755440` (72 scripts) is queued behind `49995074442`; both have an upload step (limit 6) so post-08:00 UTC quota could be used by whichever upload step runs first.
 
 ## Exact Next Step
 1. Receive research reports (R1 YouTube, R2 Reddit, R3 hooks) in `ideas/research-*-dec17.md`; use top-fire topics to steer 073+ and tune titles/hooks of pending batch if needed.
