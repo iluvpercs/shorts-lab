@@ -1,0 +1,11 @@
+#title: Selling Your Old Phone? Do These 4 Things First
+#counter: PHONE 1/4
+#desc: Selling your old phone? Back up your files, sign out and turn off activation lock, remove the SIM, then factory reset so your data is unreadable.
+#tags: selling old phone, iphone, android, factory reset, activation lock, phone backup, find my, google account, phone tips, tech tips, security, phone security
+#theme: scrapbook
+#palette: rose
+#photos: phone, android, security
+#voice: jenny
+#rate: +5%
+#scene: 3
+Selling your old phone? Do these four things first. One: back up your photos, contacts, and files, and copy them somewhere you control. Two: sign out of your accounts, Apple or Google, and turn off activation lock or Find My so the buyer can activate it. Three: remove the SIM card and any memory card. Four: factory reset it, because modern phones encrypt storage, so a proper reset makes your data unreadable rather than just deleting apps. Follow before you sell your next phone.

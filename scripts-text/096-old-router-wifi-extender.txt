@@ -1,0 +1,11 @@
+#title: Turn an Old Router into a Free Wi-Fi Extender
+#counter: EXTEND 1/3
+#desc: Turn an old router into a free Wi-Fi extender: connect it to your main router with Ethernet, set access point mode or disable DHCP, and place it halfway.
+#tags: old router, wifi extender, access point mode, wi-fi extender, home wifi, router tips, ethernet, dhcp, wifi tips, free upgrades, old tech, tech tips
+#theme: blueprint
+#palette: amber
+#photos: router, ethernet, wifi
+#voice: ava
+#rate: +6%
+#scene: 2
+Your old router is a free Wi-Fi extender. One: cable it to the main router and set access point mode if it has one, or connect LAN to LAN and switch off DHCP on the old router. Two: reuse the same Wi-Fi name and password so devices roam toward it, or give it a separate name if you prefer. Three: put it halfway, where the signal is still strong, because an extender in a dead zone has nothing to repeat. Follow for more free upgrades.

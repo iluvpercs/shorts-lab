@@ -1,0 +1,11 @@
+#title: Don't Swipe Away Your Apps. Do This Instead.
+#counter: APPS 1/3
+#desc: Swiping apps away does not save battery on modern phones. Find the real background drainers in Settings and limit those instead.
+#tags: phone battery, battery drain, android battery, background apps, phone myths, battery tips, android tips, iphone tips, phone settings, tech myths, phone tips, tech tips
+#theme: neon
+#palette: violet
+#photos: phone, android, desk
+#voice: ava
+#rate: +6%
+#scene: 2
+Don't swipe away every app to save battery. Do this instead. Modern phones already freeze background apps, so reopening a swiped app from scratch burns more battery and CPU than leaving it suspended. The real hogs are background location, sync and refresh, so open Settings, then Battery, see which apps actually drain it, and limit background usage for those specific apps. Keep the swipe-close for an app that is genuinely frozen or misbehaving. Follow for more phone myths busted.

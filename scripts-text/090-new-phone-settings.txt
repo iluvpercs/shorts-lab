@@ -1,0 +1,11 @@
+#title: New Phone? Change These 4 Settings First
+#counter: PHONE 1/4
+#desc: Just got a new phone? Hide sensitive lock screen notifications, review location permissions, limit app updates to Wi-Fi, and turn on automatic backup. Follow for more phone tips.
+#tags: new phone, phone settings, phone tips, android tips, iphone tips, phone privacy, lock screen notifications, location permissions, phone backup, smartphone tips, tech tips, security tips
+#theme: neon
+#palette: cyan
+#photos: phone, android, security
+#voice: jenny
+#rate: +6%
+#scene: 3
+Got a new phone? Change these four settings first. One: hide sensitive notification content on your lock screen until it's unlocked. Two: set location permissions to While Using or Ask, not Always, for apps that don't need it in the background. Three: turn on automatic app updates, but only over Wi-Fi if you have a data cap. Four: turn on automatic backup for photos and contacts, again on Wi-Fi only. Follow for more phone tips.

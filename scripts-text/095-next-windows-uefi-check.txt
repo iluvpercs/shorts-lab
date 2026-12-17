@@ -1,0 +1,11 @@
+#title: Your PC Won't Boot the Next Windows - Check This
+#counter: UEFI 1/3
+#desc: Reports say the next major Windows version will require UEFI firmware and drop legacy BIOS boot. Check your BIOS Mode with msinfo32 before the upgrade arrives.
+#tags: windows 11, uefi, legacy bios, msinfo32, windows upgrade, bios settings, motherboard, pc tips, windows tips, tech tips, computer tips, boot settings
+#theme: blueprint
+#palette: sky
+#photos: desktop, cpu, windows
+#voice: andrew
+#rate: +8%
+#scene: 1
+Reports say the next Windows will need UEFI to boot. Check yours in one minute. One: press Windows and R, type msinfo32, hit Enter, and find BIOS Mode in the list. Two: if it says UEFI, you are already on the newer firmware. Three: if it says Legacy, look up your motherboard's support page for UEFI boot settings before the upgrade arrives, because reports say legacy BIOS boot is being dropped. Follow so you're ready before the next upgrade.

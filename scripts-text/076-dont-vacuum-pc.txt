@@ -1,0 +1,11 @@
+#title: Don't Vacuum Your PC. Do This Instead.
+#counter: CLEAN 1/3
+#desc: Vacuuming your PC builds static, can smack parts, and spins fans the wrong way. Shut down, unplug, hold the fans, and blow dust out with short bursts of compressed air instead.
+#tags: pc cleaning, clean pc, compressed air, pc maintenance, dust removal, static electricity, pc build, pc tips, computer maintenance, gaming pc, tech tips, diy
+#theme: blueprint
+#palette: lime
+#photos: desktop, cpu, tools
+#voice: emma
+#rate: +5%
+#scene: 1
+Don't vacuum your PC. Do this instead. A vacuum builds static electricity, its nozzle can smack parts, and spinning fans push dust deeper while stressing bearings. One, shut down and unplug, hold the fans still, and blow dust out with short bursts of compressed air or an electric duster, outdoors or well ventilated, keeping the can upright. Two, brush dust with a soft anti-static brush. Three, wipe filters and the outer case with a dry or barely damp microfibre cloth. Follow for more clean-PC tips.

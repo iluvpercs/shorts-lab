@@ -1,0 +1,11 @@
+#title: Word Line Tricks That Look Like Magic
+#counter: WORD 1/4
+#desc: Four Word tricks: three hyphens, underscores, equals signs or tildes on a new line, then Enter, and Word draws a solid, bold, double or wavy line.
+#tags: microsoft word, word tricks, word tips, keyboard tricks, office tips, word lines, pc tips, windows tips, productivity, tech tips, word shortcuts, typing tricks
+#theme: terminal
+#palette: magenta
+#photos: keyboard, desk, laptop
+#voice: guy
+#rate: +8%
+#scene: 2
+Word draws perfect lines if you know the trick. On a new line, type three hyphens and press Enter for a solid line. Three underscores and Enter give you a bold line. Three equals signs and Enter make a double line. Three tildes and Enter make a wavy line. No ribbon, no drawing tools, no mess. This works in Word on Windows, and mostly in Word for the web. Follow for more Word magic.

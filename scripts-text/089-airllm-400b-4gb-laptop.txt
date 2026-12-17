@@ -1,0 +1,11 @@
+#title: Run a 400B AI Model on a 4GB Laptop
+#counter: AI 1/3
+#desc: AirLLM streams a huge AI model layer by layer from your drive, so a 4GB laptop can load it offline. Honest catch: it's very slow and needs lots of free disk space.
+#tags: airllm, local ai, run ai locally, 400b model, free ai, offline ai, llm, ai on laptop, 4gb laptop, ai tools, open source, tech tips, pc tips
+#theme: neon
+#palette: magenta
+#photos: laptop, gpu, ssd
+#voice: guy
+#rate: +8%
+#scene: 2
+A 400B AI model on a 4GB laptop? With caveats. One: tools like AirLLM stream the model layer by layer from your drive, instead of loading it all into memory. Two: it's very slow and needs a lot of free disk space. Three: smaller quantised models are far more practical on a modest laptop. It runs free and offline, but treat it as an experiment, not a speed trick, and install from its project page at your own risk. Follow for more free AI.

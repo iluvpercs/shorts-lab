@@ -1,0 +1,11 @@
+#title: PC Build Mistake #1: Your RAM Is in the Wrong Slots
+#counter: MISTAKE 1/3
+#desc: Your RAM may be in the wrong slots, running single-channel instead of dual-channel. Use slots two and four for two sticks, the manual's slot for one, then enable XMP or EXPO.
+#tags: pc build, pc building, ram, dual channel, xmp, expo, motherboard, bios, pc upgrade, pc tips, computer hardware, build guide
+#theme: blueprint
+#palette: teal
+#photos: cpu, desktop, tools
+#voice: brian
+#rate: +7%
+#scene: 3
+Your new PC's RAM might be in the wrong slots. That quietly costs performance. One, on most four-slot motherboards with two sticks, use slots two and four, usually labelled A2 and B2; that enables dual-channel, while putting both next to the CPU often runs single-channel. Two, with one stick, check the manual and use its recommended slot, usually A2. Three, then turn on XMP or EXPO in BIOS, or your kit runs slower by default. Always check the manual. Follow for PC Build Mistake #2.

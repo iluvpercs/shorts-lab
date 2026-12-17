@@ -1,0 +1,11 @@
+#title: PC Build Mistake #3: Peel the Cooler Sticker
+#counter: MISTAKE 1/3
+#desc: Many new CPU coolers ship with a clear protective film on the cold plate. Leaving it on traps heat, so peel it off before mounting and add a pea-sized dot of paste if needed.
+#tags: pc build mistake, pc build mistakes, cpu cooler, thermal paste, pc building, pc build tips, cooler sticker, pc cooling, custom pc, pc building guide, pc tips, tech tips
+#theme: blueprint
+#palette: teal
+#photos: cpu, desktop, tools
+#voice: emma
+#rate: +5%
+#scene: 3
+Your new cooler has a plastic film you must remove. One: many coolers ship with a sticker on the cold plate, and leaving it on traps heat, so the CPU runs hot and throttles or shuts down. Two: peel it off before you mount the cooler. Three: if there is no pre-applied paste, add a small pea-sized dot of thermal paste in the centre, then tighten the screws evenly in a cross pattern, a little at a time. Follow for more PC build saves.

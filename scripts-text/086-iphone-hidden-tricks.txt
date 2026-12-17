@@ -1,0 +1,11 @@
+#title: 4 iPhone Tricks Hiding in Plain Sight
+#counter: IPHONE 1/4
+#desc: Four built-in iPhone tricks: Back Tap for screenshots, holding the space bar to move the cursor, double-tap space for a full stop, and shake to undo.
+#tags: iphone tricks, iphone tips, ios tips, back tap, iphone hacks, iphone settings, hidden features, phone tips, ios, apple tips, tech tips, smartphone tips
+#theme: terminal
+#palette: amber
+#photos: phone, desk, security
+#voice: ava
+#rate: +6%
+#scene: 2
+Your iPhone hides four tricks in plain sight. One: on Face ID iPhones, Back Tap. Open Settings, Accessibility, Touch, Back Tap, and set double-tap to Screenshot. Two: hold the space bar to slide the cursor anywhere in your text. Three: double-tap the space bar to drop in a full stop. Four: made a typo? Shake to undo, then shake again to redo, though it doesn't work in every app. Follow for more iPhone tips.

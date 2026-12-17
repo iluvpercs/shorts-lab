@@ -1,0 +1,11 @@
+#title: Why Is Wi-Fi Fast on Laptop but Slow on Phone?
+#counter: WIFI 1/3
+#desc: Same Wi-Fi, different speed? Check which band each device uses, how old the phone's Wi-Fi chip is, and what is running in the background.
+#tags: wifi speed, wifi bands, 5ghz, 2.4ghz, slow wifi, phone wifi, wifi tips, router tips, phone tips, tech explained, network tips, tech tips
+#theme: neon
+#palette: cyan
+#photos: phone, wifi, router
+#voice: emma
+#rate: +6%
+#scene: 3
+Why is Wi-Fi fast on laptops, slow on phones? Because the devices are not equal. One: bands. Your laptop may sit on 5GHz while the phone is stuck on crowded 2.4GHz, so connect the phone to the 5GHz band if it exists. Two: age. An older phone may have a slower Wi-Fi chip and fewer antennas. Three: phone drags like a VPN, private DNS, battery saver or background sync. Run a speed test on both, same band, near the router. Follow for more Wi-Fi truths.

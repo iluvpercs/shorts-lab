@@ -1,0 +1,11 @@
+#title: How NOT to Build a $4,000 Gaming PC
+#counter: BUILD 1/4
+#desc: A four thousand dollar gaming PC that still runs badly. Four classic build mistakes to avoid: a cheap power supply, RAM in the wrong slots, the monitor in the motherboard, and zero airflow.
+#tags: pc build, pc building mistakes, gaming pc, pc build mistakes, power supply, ram, dual channel, pc tips, pc hardware, computer tips, tech tips, gaming pc build
+#theme: terminal
+#palette: green
+#photos: gpu, cpu, desktop
+#voice: andrew
+#rate: +8%
+#scene: 1
+Here's how not to build a $4,000 gaming PC. One: spend big on the graphics card, then cheap out on an unbranded power supply, and enjoy random shutdowns. Two: put both RAM sticks in neighbouring slots, run single channel, and wonder why it crawls. Three: plug your monitor into the motherboard instead of the graphics card, for no signal or slow integrated graphics. Four: cram that huge card into a closed case with zero fans, then watch it overheat. Follow so your build works.

@@ -1,0 +1,11 @@
+#title: That Delivery Text Is a Scam - Check This
+#counter: SCAM 1/3
+#desc: A text about a held parcel with a link and a small redelivery fee is a phishing scam. Check tracking in the official app and never pay through a link.
+#tags: smishing, delivery scam, parcel scam, phishing text, phone security, scam text, bank fraud, android security, iphone security, phone tips, security tips, tech tips
+#theme: terminal
+#palette: red
+#photos: phone, security, android
+#voice: andrew
+#rate: +7%
+#scene: 2
+That text about a held parcel is a scam. A message saying a delivery failed, with a link and a small fee, is classic smishing, and the tiny fee is bait to harvest your card. Real couriers don't take payment through a text link, so check tracking in the official app or website you type yourself. Don't tap the link. Report it as spam and delete it. If you already entered card details, call your bank and freeze it. Follow so you don't get caught.

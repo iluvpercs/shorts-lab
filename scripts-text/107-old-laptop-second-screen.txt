@@ -1,0 +1,11 @@
+#title: Turn an Old Laptop into a Free Second Screen
+#counter: SCREEN 1/3
+#desc: Use free screen-sharing software like Spacedesk or Deskreen to turn a spare laptop into an extra display over your home Wi-Fi.
+#tags: old laptop, second screen, spacedesk, deskreen, dual monitor, extra monitor, laptop tips, free software, home office, pc tips, tech tips, diy tech
+#theme: terminal
+#palette: amber
+#photos: laptop, monitor, desk
+#voice: brian
+#rate: +5%
+#scene: 1
+That old laptop in your drawer is a free second screen. Install a free screen-sharing app like Spacedesk on both machines, or try Deskreen. Put both on the same Wi-Fi, open the app, and connect, then press Windows and P and choose Extend, and arrange the screens in Display settings. It's great for docs, chat, references or monitoring. There is slight lag over Wi-Fi, so don't use it for competitive gaming. Follow for free upgrades from old tech.

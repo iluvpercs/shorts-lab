@@ -1,0 +1,11 @@
+#title: Don't Use PC Cleaner Apps. Do This Instead.
+#counter: PC 1/3
+#desc: PC cleaner apps mostly remove harmless registry entries, rarely speed anything up, and often push upgrades. Use Storage Sense, Disk Cleanup, fewer startup apps, and Windows Update instead.
+#tags: pc cleanup, pc cleaner, storage sense, disk cleanup, windows tips, windows 11, startup apps, pc tips, slow pc, optimization, tech tips, computer tips
+#theme: scrapbook
+#palette: mint
+#photos: windows, desktop, tools
+#voice: brian
+#rate: +8%
+#scene: 3
+Don't install a PC cleaner app. Do this instead. Registry cleaners and optimizer apps mostly remove harmless entries, give little real speed gain, and can break software, while many push paid upgrades or bundled junk. One, turn on Storage Sense to auto-clear temp files, and use Disk Cleanup for leftovers. Two, uninstall apps you don't use. Three, disable startup apps in Task Manager, and keep Windows Update on. Follow for more no-nonsense tips.

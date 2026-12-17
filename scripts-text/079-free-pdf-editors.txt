@@ -1,0 +1,11 @@
+#title: It's Over For Paid PDF Editors
+#counter: PDF 1/3
+#desc: Paid PDF editors are not needed for everyday jobs: Microsoft Edge handles notes and signatures, LibreOffice Draw edits text, and Stirling PDF merges, splits, compresses, or runs OCR.
+#tags: pdf editor, free pdf tools, microsoft edge, libreoffice draw, stirling pdf, pdf tips, free software, open source, windows tips, office tips, productivity, tech tips
+#theme: magazine
+#palette: indigo
+#photos: laptop, desk, windows
+#voice: ava
+#rate: +5%
+#scene: 1
+Paid PDF editors are over for everyday editing tasks. One, Microsoft Edge is built into Windows and lets you highlight, draw, add text, and fill and sign for free. Two, LibreOffice Draw is free and open source; it edits text and shapes in a PDF, though layout may shift, so keep a copy. Three, Stirling PDF handles merging, splitting, compressing, and OCR, runs in your browser, and can be self-hosted. Follow for more free swaps.

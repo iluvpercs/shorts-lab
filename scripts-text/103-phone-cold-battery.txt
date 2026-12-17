@@ -1,0 +1,11 @@
+#title: Why Does Your Phone Die Faster in the Cold?
+#counter: COLD 1/3
+#desc: Cold weather slows the chemical reactions inside a lithium-ion battery, so the voltage sags and the phone shuts down early. Keep it warm, and never charge a freezing phone.
+#tags: cold weather phone, phone battery, lithium ion battery, battery drain, winter phone tips, phone tips, android tips, battery science, phone shutdown, cold battery, tech explained, tech tips
+#theme: scrapbook
+#palette: sky
+#photos: phone, android, cable
+#voice: guy
+#rate: +6%
+#scene: 2
+Why does your phone die faster in the cold? Because its lithium-ion battery runs on chemical reactions that slow when cold, so the voltage sags, the phone reads it as empty and shuts down. That shutdown is often temporary, and the charge returns once warm. One: keep it in an inside pocket near your body. Two: don't charge a freezing phone, let it reach room temperature first. Three: warm it in your hands, never on a radiator or microwave. Follow for more phone science.

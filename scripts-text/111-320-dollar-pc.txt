@@ -1,0 +1,11 @@
+#title: Don't Build a $320 PC Until You Watch This
+#counter: BUDGET 1/3
+#desc: A 320 dollar PC means used parts, not new high-end hardware. Start with an off-lease business desktop, add an SSD, and check the power supply before any GPU.
+#tags: budget pc, cheap pc build, used pc, off lease pc, budget gaming pc, pc build tips, ssd upgrade, used gpu, pc buying guide, budget tech, pc tips, tech tips
+#theme: neon
+#palette: magenta
+#photos: desktop, ssd, gpu
+#voice: brian
+#rate: +5%
+#scene: 1
+Don't build a 320 dollar PC until you watch this. New high-end parts are out at this price, so buy used. The smart play is an off-lease business desktop with a Windows licence. If it still has a hard drive, add an SSD, then 16GB of RAM if you need it. Before buying a used graphics card, check the power supply and case size, because these PCs often have weak PSUs and no room. Expect used, not modern AAA gaming. Follow for honest budget builds.

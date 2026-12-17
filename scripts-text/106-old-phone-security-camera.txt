@@ -1,0 +1,11 @@
+#title: Turn Your Old Phone into a Free Security Camera
+#counter: CAM 1/3
+#desc: Give an old phone a second life as a cheap security camera with free apps like IP Webcam or AlfredCamera, then lock it down on your own Wi-Fi.
+#tags: old phone, security camera, ip webcam, alfredcamera, home security, diy security camera, old tech, phone tips, wifi camera, smart home, tech tips, reuse old phone
+#theme: terminal
+#palette: lime
+#photos: phone, wifi, desk
+#voice: jenny
+#rate: +6%
+#scene: 3
+Your old phone can become a free security camera. Install a free app, IP Webcam on Android or AlfredCamera on Android and iPhone. Put it on a charger, connect it to your home Wi-Fi, and mount it facing the door, then open the stream on another phone or browser. Secure it: change any default password, keep it on your own Wi-Fi, and don't expose it to the open internet. Honest note: handy, but not a monitored alarm or professional service. Follow for more old-tech upgrades.

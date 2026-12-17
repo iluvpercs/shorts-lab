@@ -1,0 +1,11 @@
+#title: 5 Word & Excel Shortcuts That Save Hours
+#counter: OFFICE 1/4
+#desc: Five fast shortcuts for Microsoft Word and Excel, from AutoSum and today's date to filters, change case, and repeating your last action. Follow for more office shortcut saves.
+#tags: excel shortcuts, word shortcuts, keyboard shortcuts, microsoft excel, microsoft word, office tips, productivity, autosum, change case, filter shortcuts, office shortcuts, pc tips
+#theme: blueprint
+#palette: amber
+#photos: keyboard, desk, laptop
+#voice: ava
+#rate: +6%
+#scene: 2
+Five shortcuts make Word and Excel do the boring part. One, in Excel, Alt plus Equals inserts AutoSum for the numbers above, and Ctrl plus Semicolon drops today's date. Two, Ctrl plus Shift plus L toggles filters on or off. Three, in Word, Shift plus F3 cycles lowercase, UPPERCASE, and Title Case. Four, F4 repeats your last action, like a recent formatting change. Follow for more shortcut saves.

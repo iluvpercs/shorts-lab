@@ -1,0 +1,11 @@
+#title: New Laptop? Change These 4 Settings First
+#counter: LAPTOP 1/4
+#desc: Just unboxed a new Windows laptop? Set a sensible power mode, use a battery charge limit if your brand offers one, remove trial apps, and turn on Storage Sense.
+#tags: new laptop, laptop settings, laptop tips, windows laptop, battery charge limit, power mode, storage sense, startup apps, windows 11, pc tips, tech tips, computer tips
+#theme: scrapbook
+#palette: sky
+#photos: laptop, keyboard, monitor
+#voice: guy
+#rate: +7%
+#scene: 3
+New Windows laptop? Change these four settings first. One: open Settings, System, Power, and set the power mode to Balanced, not full performance on battery. Two: if your laptop maker's app offers a battery charge limit around eighty percent, turn it on for desk use. Three: uninstall preinstalled trial apps and disable extra startup apps in Task Manager. Four: turn on Storage Sense to clear temp files, and set your refresh rate to the highest your screen supports. Follow for more laptop tips.

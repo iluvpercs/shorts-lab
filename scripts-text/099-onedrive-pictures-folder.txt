@@ -1,0 +1,11 @@
+#title: OneDrive Took Over Your Pictures Folder
+#counter: FOLDER 1/3
+#desc: OneDrive backup can move your Desktop, Documents, and Pictures inside OneDrive, and uninstalling the app often does not undo it. Here is how to move Pictures back.
+#tags: onedrive, pictures folder, windows 11, file explorer, known folder, backup, folder location, windows tips, pc tips, tech tips, microsoft onedrive, windows settings
+#theme: magazine
+#palette: sky
+#photos: windows, laptop, desk
+#voice: andrew
+#rate: +5%
+#scene: 1
+OneDrive took over your Pictures folder. Here is how to get it back. One: OneDrive's backup folders option moves Desktop, Documents, and Pictures inside OneDrive, and uninstalling the app often leaves them there. Two: open OneDrive settings, go to Sync and backup, then Manage backup, and stop backing up the folders you want back. Three: right-click Pictures in File Explorer, open Properties, the Location tab, and move it where you want, then check where new screenshots save. Follow for the Windows fixes Microsoft buries.

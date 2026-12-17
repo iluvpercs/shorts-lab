@@ -1,0 +1,11 @@
+#title: PC Build Mistake #2: Reusing Old PSU Cables
+#counter: MISTAKE 1/3
+#desc: Modular power supply cables are not universal. An old cable from another PSU can send the wrong voltage down the wrong wire and kill drives, a graphics card, or the motherboard.
+#tags: pc build mistake, pc build mistakes, psu cables, modular power supply, pc building, pc build tips, psu, custom pc, pc building guide, computer build, pc tips, tech tips
+#theme: blueprint
+#palette: teal
+#photos: gpu, desktop, tools
+#voice: brian
+#rate: +7%
+#scene: 2
+Your old power supply cables can kill your new build. Modular cables are not universal. One: the power supply end can have a different pinout between brands, and even between models of the same brand, so the wrong cable can send the wrong voltage down the wrong wire. Two: that can kill drives, a graphics card, or the board. Three: use only the cables from that power supply's box, and if you must mix, check the pinout first. Follow for PC Build Mistake #3.

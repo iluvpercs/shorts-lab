@@ -1,0 +1,11 @@
+#title: Copy Any Color's Hex Code With Win+Shift+S
+#counter: COLOR 1/3
+#desc: The Snipping Tool in Windows 11 includes a color picker. Press Windows+Shift+S, choose the dropper, click any pixel, and copy the hex code.
+#tags: color picker, hex code, snipping tool, windows 11, keyboard shortcuts, design tools, windows tips, screenshot tool, web design, pc tips, tech tips, color hex
+#theme: scrapbook
+#palette: coral
+#photos: monitor, laptop, desk
+#voice: emma
+#rate: +8%
+#scene: 3
+You can copy any color on your screen in seconds. Press Windows, Shift and S to open the Snipping Tool capture overlay. In the toolbar, pick the dropper icon, the color picker. Click any pixel you like, a website, a logo, a photo, and Snipping Tool shows that color with its hex code. Copy it with the copy button or Ctrl and C, then paste it into your design or code. Works in any app. Follow for shortcuts that save you every week.

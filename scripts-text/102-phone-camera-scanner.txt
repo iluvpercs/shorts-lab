@@ -1,0 +1,11 @@
+#title: Your Phone Camera Is Also a Scanner
+#counter: SCAN 1/3
+#desc: Your phone camera can scan documents, copy text, and read QR codes without a scanner app or extra purchase. Here are the built-in tools.
+#tags: phone scanner, live text, google lens, scan documents, qr code, iphone tips, android tips, phone camera, free phone tools, phone tips, tech tips, google drive
+#theme: scrapbook
+#palette: mint
+#photos: phone, desk, android
+#voice: brian
+#rate: +7%
+#scene: 1
+Your phone camera is also a free scanner. One: for text, point the camera at it, then on iPhone use Live Text in the Camera or Photos app, and on Android use Google Lens. Two: for documents, iPhone Notes has Scan Documents, which auto-crops and saves a PDF, and Google Drive has the same scan button on Android. Three: for QR codes, just point the camera. No extra app or purchase needed. Follow for more free phone tools.

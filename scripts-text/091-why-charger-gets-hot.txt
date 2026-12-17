@@ -1,0 +1,11 @@
+#title: Why Does Your Charger Get Hot?
+#counter: HEAT 1/3
+#desc: Why does your charger get hot? Because turning AC wall power into DC wastes some energy as heat. Warm is normal; scalding, buzzing, a bad smell, or a swollen case is not.
+#tags: phone charger, charger heat, fast charging, phone charging, charger safety, usb-c charger, phone tips, charging tips, tech explained, tech tips, phone accessories, battery
+#theme: neon
+#palette: violet
+#photos: cable, phone, usb
+#voice: andrew
+#rate: +7%
+#scene: 1
+Why does your charger get hot? Because it converts AC wall power into DC for your phone, and that conversion isn't perfectly efficient, so some energy becomes heat. Fast chargers push more power, so more heat. One: warm is normal, but scalding, buzzing, a bad smell, or a swollen case means stop. Two: keep it on a hard, ventilated surface, never under a pillow, blanket, or mattress. Three: use certified chargers and skip thick cases during fast charging. Follow for more tech truths.

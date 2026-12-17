@@ -1,0 +1,11 @@
+#title: Don't Shut Down Your PC. Do This Instead.
+#counter: POWER 1/3
+#desc: Do not shut down your PC every time you leave. Use Sleep for short breaks, Restart when it acts weird, and only fully shut down for upgrades, storms, or long breaks.
+#tags: windows 11, fast startup, sleep mode, restart vs shutdown, pc habits, windows tips, power settings, shut down pc, pc tips, tech tips, computer tips, windows tricks
+#theme: magazine
+#palette: violet
+#photos: desktop, keyboard, monitor
+#voice: ava
+#rate: +6%
+#scene: 2
+Don't shut down your PC every time you walk away. Do this instead. One: for a short break, use Sleep, because it resumes instantly and sips power. Two: if the PC is acting weird, use Restart rather than shut down, because Fast Startup saves part of the kernel state, while Restart does a full clean reload. Three: only shut down fully for storage, upgrades, storms, or when you will not use it for days. Follow for more Windows habits.

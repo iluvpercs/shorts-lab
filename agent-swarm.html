@@ -120,7 +120,7 @@
     // Upload / distribution
     {name:"Upload-01", role:"Upload agent", task:"007-012 uploaded + scheduled today · next 6 via 08:30 UTC cron", p:100, s:"done", icon:"UP"},
     {name:"SEO-01", role:"SEO agent", task:"Titles, descriptions, hashtags, thumbnails, tags per video", p:100, s:"done", icon:"SEO"},
-    {name:"Cloud-01", role:"Cloud render", task:"GitHub Actions run 49995074442 · rendering 52 scripts on runner", p:72, s:"working", icon:"GH"},
+    {name:"Cloud-01", role:"Cloud render", task:"Run 49995074442 done: 52 scripts rendered, 013–018 uploaded; state-save push fixed with pull --rebase", p:100, s:"done", icon:"GH"},
     {name:"Brand-01", role:"Brand kit", task:"Profile picture + banner · Geeky Dork Tech · safe areas", p:100, s:"done", icon:"BR"},
     {name:"Monitor-01", role:"Swarm monitor", task:"Live agent telemetry · checkpoint updates · failure triage", p:88, s:"working", icon:"MON"},
     // Research wave
@@ -130,14 +130,14 @@
     // Script wave 053–072
     {name:"Scripts-C", role:"Script writer", task:"053–062 written + validated · 10/10 metadata PASS", p:100, s:"done", icon:"SC"},
     {name:"Scripts-D", role:"Script writer", task:"063–072 written + validated · 10/10 metadata PASS", p:100, s:"done", icon:"SD"},
-    {name:"Scripts-E", role:"Script writer", task:"073–082 · research-driven wave · antennas, Word/Excel, PC Build Mistake #1, Incognito", p:35, s:"working", icon:"SE"},
+    {name:"Scripts-E", role:"Script writer", task:"073–082 written + validated · antennas, Word/Excel, PC Build Mistake #1, PDF editors", p:100, s:"done", icon:"SE"},
     {name:"Scripts-F", role:"Script writer", task:"083–092 written + validated · Incognito, $4k PC fail, USB-C inside, 400B AI, charger heat", p:100, s:"done", icon:"SF"},
-    {name:"Scripts-G", role:"Script writer", task:"093–102 · PSU cable mistake, UEFI, SSD fake deals, OneDrive Pictures, phone scanning", p:30, s:"working", icon:"SG"},
-    {name:"Scripts-H", role:"Script writer", task:"103–112 · cold battery, delivery scams, old phone security cam, offline Maps, app swiping", p:25, s:"working", icon:"SH"},
-    {name:"Render-06", role:"Render agent", task:"Cloud batch 033–052 · running now on GitHub Actions", p:15, s:"working", icon:"R6"},
-    {name:"Render-07", role:"Render agent", task:"053–072 · next cloud batch · queued on push", p:0, s:"queued", icon:"R7"},
-    {name:"QA-04", role:"QA reviewer", task:"Second-pass visual review · 053–072 · queued", p:0, s:"queued", icon:"Q4"},
-    {name:"Upload-02", role:"Upload agent", task:"Tomorrow's 6 uploads · queued after quota reset", p:0, s:"queued", icon:"U2"},
+    {name:"Scripts-G", role:"Script writer", task:"093–102 written + validated · PSU cable mistake #2, cooler sticker #3, UEFI, RAM prices, OneDrive", p:100, s:"done", icon:"SG"},
+    {name:"Scripts-H", role:"Script writer", task:"103–112 written + validated · cold battery, delivery scams, old phone cam, offline Maps, app swiping", p:100, s:"done", icon:"SH"},
+    {name:"Render-06", role:"Render agent", task:"Cloud batch 033–052 rendered on GitHub Actions + 013–018 uploaded (1 live, 5 scheduled)", p:100, s:"done", icon:"R6"},
+    {name:"Render-07", role:"Render agent", task:"112-script cloud batch (053–112) · started by push of 073–112", p:20, s:"working", icon:"R7"},
+    {name:"QA-04", role:"QA reviewer", task:"Caption-fix re-renders: 033/037/053–072/083–092 · eyeballing contact sheets locally", p:55, s:"working", icon:"Q4"},
+    {name:"Upload-02", role:"Upload agent", task:"013–018 uploaded + state synced; next 6 (019–024) after 08:00 UTC quota reset", p:40, s:"working", icon:"U2"},
   ];
 
   // Simulate 100 agents: the first 25 are named; the rest are swarm workers.
@@ -204,8 +204,8 @@
     document.getElementById("s-done").textContent = counts.done || 0;
     document.getElementById("s-queued").textContent = counts.queued || 0;
     const r7 = agents.find(a => a.name === "Render-07");
-    const nVid = 52 + (r7 && r7.s === "done" ? 20 : 0);
-    document.getElementById("s-videos").innerHTML = `${nVid}<small>/72</small>`;
+    const nVid = r7 && r7.s === "done" ? 112 : 72;
+    document.getElementById("s-videos").innerHTML = `${nVid}<small>/112</small>`;
   }
 
   // live tick: bump working agents' progress slightly, occasionally finish one

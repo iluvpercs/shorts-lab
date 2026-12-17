@@ -1,0 +1,11 @@
+#title: Point Your Router Antennas Like This
+#counter: ANTENNA 1/3
+#desc: Your router antennas do not aim a beam at your phone; they radiate in a donut shape around each stick. Point them straight up on one floor, mix angles across floors, and check the manual.
+#tags: router antennas, wifi signal, router tips, wifi tips, home network, router setup, wireless router, internet tips, pc tips, tech tips, networking, signal strength
+#theme: blueprint
+#palette: cyan
+#photos: router, wifi, desk
+#voice: andrew
+#rate: +8%
+#scene: 1
+Router antennas don't shoot a beam at your phone. Each stick radiates a donut-shaped ring outward around itself. One, don't aim them at your device; straight up is usually fine on one floor. Two, across floors, mix angles, some vertical and some tilted, so those rings reach more directions; antennas are omnidirectional, not flashlights. Three, check the manual, since some routers need one antenna vertical for a band or backhaul, then place it high and central. Follow for more signal fixes.

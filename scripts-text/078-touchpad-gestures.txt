@@ -1,0 +1,11 @@
+#title: Your Laptop Touchpad Has 7 Hidden Gestures
+#counter: TOUCHPAD 1/4
+#desc: Seven standard Windows 11 touchpad gestures for Task View, showing the desktop, switching apps, search, notifications, zoom, and scrolling. Most work by default and can be adjusted in Settings.
+#tags: touchpad gestures, laptop touchpad, windows 11, windows gestures, laptop tips, windows tips, task view, productivity, pc tips, tech tips, computer tips, gestures
+#theme: magazine
+#palette: sky
+#photos: laptop, keyboard, desk
+#voice: jenny
+#rate: +6%
+#scene: 3
+Your laptop touchpad hides seven gestures you aren't using. One, swipe up with three fingers for Task View, or down to show the desktop. Two, swipe left or right with three fingers to switch apps, and tap with three fingers for search. Three, tap with four fingers for notifications. Four, pinch to zoom, or scroll with two fingers. Most are on by default in Windows 11, and you can adjust them in Settings, Bluetooth and devices, Touchpad. Follow for more laptop tricks.

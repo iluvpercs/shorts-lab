@@ -1,0 +1,11 @@
+#title: That SSD 'Discount' Is Probably Not Real
+#counter: DEAL 1/3
+#desc: A big percent-off badge does not mean an SSD is cheap. Learn the cost-per-terabyte method and check price history before you buy storage.
+#tags: ssd deals, fake discount, cost per terabyte, ssd buying guide, price history, storage deals, ssd, pc parts, pc buying guide, ssd tips, tech tips, pc tips
+#theme: magazine
+#palette: crimson
+#photos: ssd, laptop, desk
+#voice: jenny
+#rate: +7%
+#scene: 2
+That SSD discount is probably not a real one. Here is how to check. One: ignore the percent off and the was price, because some list prices get inflated before a sale. Two: divide the price by the capacity to get cost per terabyte, then compare that number across a few retailers. Three: check price history, with a browser extension or a parts tracker, and only buy when the per-terabyte price is genuinely good. Follow so you never fall for fake discounts.

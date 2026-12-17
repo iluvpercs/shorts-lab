@@ -1,0 +1,11 @@
+#title: Incognito Mode Isn't Private - Here's Why
+#counter: INCOGNITO 1/3
+#desc: Incognito and InPrivate only keep your browsing out of your own history. Here is what your employer, school, internet provider, and websites can still see.
+#tags: incognito mode, private browsing, internet privacy, inprivate, browser privacy, online privacy, privacy tips, chrome tips, wifi, cybersecurity, tech tips, security tips
+#theme: scrapbook
+#palette: gold
+#photos: laptop, security, wifi
+#voice: jenny
+#rate: +5%
+#scene: 2
+Incognito mode isn't private, and here's why. Yes, it skips saving history and cookies on your device once you close the window. One: it does not hide your activity from your employer or school's network, your internet provider, or the websites you visit. Two: websites can still fingerprint your browser, and logging into an account tracks you anyway. Three: downloads you open in Incognito stay in your Downloads folder, and bookmarks you add stay too. Follow for more privacy truths.

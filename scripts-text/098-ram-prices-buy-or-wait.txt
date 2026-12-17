@@ -1,0 +1,11 @@
+#title: RAM Prices Are Wild. Buy Now or Wait?
+#counter: RAM 1/3
+#desc: Reports say RAM prices jumped this year and recent reports say they are easing. Check cost per gigabyte, buy only what you need, and do not panic-buy.
+#tags: ram prices, ddr5, ddr4, pc build tips, ram buying guide, pc parts, memory prices, pc building, pc tips, tech tips, computer tips, budget pc
+#theme: magazine
+#palette: orange
+#photos: desktop, laptop, cpu
+#voice: guy
+#rate: +8%
+#scene: 3
+RAM prices are wild, so should you buy now? Reports say memory prices jumped this year on AI data-centre demand, and recent reports say prices have started to ease. One: check the cost per gigabyte before you order. Two: ask if you need it now, and if your PC is fine, wait. Three: if you are building today, buy only the capacity you need, and a used kit with a return policy beats panic-buying the biggest one. Follow before you order your next part.

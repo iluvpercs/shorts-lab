@@ -1,0 +1,11 @@
+#title: Type the Clinking Glasses Symbol in Word
+#counter: SYMBOL 1/3
+#desc: Type 1F942 in Microsoft Word, press Alt+X, and it becomes the clinking glasses symbol; select it and press Alt+X again to turn it back into the code. Follow for more Word magic.
+#tags: word tips, microsoft word, alt x, unicode, emoji shortcut, symbol shortcut, word tricks, keyboard shortcuts, office tips, pc tips, tech tips, productivity
+#theme: magazine
+#palette: crimson
+#photos: keyboard, desk, laptop
+#voice: guy
+#rate: +8%
+#scene: 2
+Type 1F942, press Alt+X, and Word does magic. One, that code becomes the clinking glasses symbol. Two, select it and press Alt+X again to turn it back into the hex code. Three, every emoji and symbol has a code on unicode.org, so try another hex code, then Alt+X. This works in Word on Windows, not Google Docs, and newer versions can show emoji in colour. Follow for more Word magic.

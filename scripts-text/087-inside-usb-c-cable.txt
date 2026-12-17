@@ -1,0 +1,11 @@
+#title: What's Inside an Expensive USB-C Cable?
+#counter: CABLE 1/3
+#desc: A drawn teardown of a USB-C plug: thicker copper power wires, shielded twisted pairs for data, and an E-Marker chip. Price buys rating and build quality, not magic speed.
+#tags: usb-c, usb c cable, usb cable, teardown, e-marker, usb 3, charging cable, thunderbolt, usb4, hardware, tech explained, tech tips, pc tips
+#theme: terminal
+#palette: cyan
+#photos: usb, cable, tools
+#voice: brian
+#rate: +7%
+#scene: 3
+What's inside an expensive USB-C cable? One: copper power wires, thicker copper carries more current for fast charging. Two: shielded twisted pairs for data. Most USB-C cables are only USB 2.0, 480 megabits, while better ones carry faster USB 3 lanes. Three: chips, like an E-Marker in the plug for high-power charging and Thunderbolt or USB4 cables, plus better shielding and braided sleeves. Price buys rating and build quality, not magic speed, so check the rating on the plug. Follow for more cable truths.

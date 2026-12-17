@@ -1,0 +1,11 @@
+#title: 4 WhatsApp Text Tricks You Must Try
+#counter: CHAT 1/4
+#desc: Format WhatsApp messages with bold, italic, strikethrough, and monospace; wrap each word tightly in asterisks, underscores, tildes, or three backticks. Works on Android and iPhone.
+#tags: whatsapp tips, whatsapp tricks, whatsapp formatting, bold text, italic text, strikethrough, monospace, android tips, iphone tips, phone tips, texting tricks, tech tips
+#theme: scrapbook
+#palette: coral
+#photos: phone, android, desk
+#voice: emma
+#rate: +6%
+#scene: 1
+Four WhatsApp formatting tricks make your chats stand out. One, wrap a word in asterisks for bold. Two, wrap it in underscores for italic. Three, wrap it in tildes for strikethrough. Four, wrap it in three backticks for monospace. Keep the symbols tight against the word, with no spaces. These work in WhatsApp chats on Android and iPhone; if you are unsure about monospace on another platform, stick to bold, italic, and strikethrough. Follow for more phone tricks.

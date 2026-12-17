@@ -1,0 +1,11 @@
+#title: 4 Shortcuts That Look Illegal at Work
+#counter: WORK 1/4
+#desc: Four workplace shortcuts for showing the desktop, switching windows, closing a tab, and reopening it by mistake. They only hide windows, so keep it honest.
+#tags: keyboard shortcuts, windows shortcuts, work tips, office tips, alt tab, ctrl shift t, productivity, windows 11, pc tips, tech tips, computer tips, workplace
+#theme: magazine
+#palette: violet
+#photos: desk, keyboard, monitor
+#voice: andrew
+#rate: +7%
+#scene: 2
+Four shortcuts look illegal, but they only rearrange your screen. One, Windows plus D shows the desktop instantly. Two, Alt plus Tab flips to your last window; hold Alt and tap Tab to cycle through them. Three, Ctrl plus W closes the current tab. Four, Ctrl plus Shift plus T reopens the tab you just closed, the panic undo. These only hide windows; they will not fool someone watching your screen, so don't use them for anything shady. Follow for more shortcut saves.
