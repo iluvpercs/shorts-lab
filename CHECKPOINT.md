@@ -19,6 +19,7 @@
 - ✅ Git commit `671b7b3` pushed to origin/master (164 files: themes, photos, scripts 033-052, brand, QA tools, dashboard).
 - ⏳ Cloud workflow `49995074442` running (push trigger); monitor agent watching.
 - ⏳ Scripts 053-062 (agent C) and 063-072 (agent D) being written in background.
+- ⏳ Research wave (3 agents): R1 YouTube viral/outlier research → `ideas/research-youtube-dec17.md`; R2 Reddit/forum pain points → `ideas/research-reddit-dec17.md`; R3 hooks/formats → `ideas/research-hooks-dec17.md`.
 
 ## Changed Files
 - `CHECKPOINT.md`
