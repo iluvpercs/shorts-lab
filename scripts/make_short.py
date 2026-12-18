@@ -22,6 +22,7 @@ Output lands in output/<name>.mp4 plus a matching .srt.
 
 import argparse
 import asyncio
+import json
 import math
 import os
 import re
@@ -340,6 +341,97 @@ def compose(ffmpeg: str, bg: Path, is_video: bool, audio: Path, ass: Path,
         die("ffmpeg failed:\n" + (r.stderr or "")[-2500:])
 
 
+# ---------------------------------------------------------------- music bed
+
+def _lib_bed(ffmpeg: str, work: Path, seconds: float, seed: int) -> tuple[Path, dict] | None:
+    """Cut the highest-energy window of the script's library track and peak-normalise it."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import music_lib
+    except Exception as exc:
+        print(f"  · music library unavailable: {exc}")
+        return None
+    entry = music_lib.pick(seed)
+    if not entry:
+        return None
+    track = Path(music_lib.MUSIC_DIR) / entry["file"]
+    if not track.is_file():
+        return None
+    dur = seconds + 0.15
+    start = music_lib.peak_start(ffmpeg, track, dur)
+    bed = work / "bed.wav"
+    fade_out = max(0.0, dur - 0.3)
+    af = (
+        f"atrim=start={start:.3f}:duration={dur:.3f},asetpts=PTS-STARTPTS,"
+        "aresample=48000,highpass=f=45,"
+        "acompressor=threshold=-20dB:ratio=2.5:attack=15:release=250,"
+        "loudnorm=I=-20:TP=-1.5:LRA=8,aresample=48000,"
+        f"afade=t=in:st=0:d=0.15,afade=t=out:st={fade_out:.3f}:d=0.3"
+    )
+    r = subprocess.run(
+        [ffmpeg, "-hide_banner", "-loglevel", "error", "-y", "-i", str(track),
+         "-af", af, "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", str(bed)],
+        capture_output=True, text=True,
+    )
+    if r.returncode != 0 or not bed.exists() or bed.stat().st_size < 2000:
+        print("  · library track bed failed:", (r.stderr or "")[-300:])
+        return None
+    return bed, entry
+
+
+def mix_music(ffmpeg: str, voice: Path, work: Path, seconds: float, seed: int,
+              volume: float = 1.0, mode: str = "auto") -> tuple[Path | None, dict]:
+    """Build an audible music bed and duck-mix it under the voiceover.
+
+    mode: auto = library track if available, else procedural synth;
+          track = library track only (falls back to synth if missing);
+          synth = built-in procedural beat.
+    Returns (mixed WAV or None, info dict). Any failure falls back to a quieter
+    music bed or voice-only so a music problem can never break a render.
+    """
+    bed, info = None, {}
+    if mode in ("auto", "track", "library"):
+        res = _lib_bed(ffmpeg, work, seconds, seed)
+        if res:
+            bed, entry = res
+            info = {"mode": "library", **entry}
+    if bed is None:
+        try:
+            sys.path.insert(0, str(Path(__file__).resolve().parent))
+            import music_gen
+            bed = work / "bed.wav"
+            music_gen.generate_bed(bed, seconds + 0.4, seed=seed, gain=1.0)
+            info = {"mode": "synth", "title": f"synth beat #{seed}"}
+        except Exception as exc:
+            print(f"  · music skipped: {exc}")
+            return None, info
+    try:
+        mix = work / "mix.wav"
+        mvol = max(0.0, float(volume))
+        # Bed sits around -20 LUFS before ducking; sidechaincompress pulls it
+        # down ~6-8 dB while the narrator speaks (threshold 0.03 = -30 dBFS,
+        # ratio 6) so speech stays clear but the beat is clearly audible in gaps.
+        fc = (
+            "[0:a]aresample=48000,volume=0.95,asplit=2[v1][vsc];"
+            f"[1:a]aresample=48000,volume={mvol:.3f}[bed];"
+            "[bed][vsc]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[duck];"
+            "[v1][duck]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.97:level=false[a]"
+        )
+        cmd = [ffmpeg, "-hide_banner", "-loglevel", "error", "-y",
+               "-i", str(voice), "-i", str(bed),
+               "-filter_complex", fc, "-map", "[a]",
+               "-t", f"{seconds + 0.25:.3f}", "-ar", "48000", "-ac", "2",
+               "-c:a", "pcm_s16le", str(mix)]
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if r.returncode != 0 or not mix.exists() or mix.stat().st_size < 2000:
+            print("  · music mix failed, using voice only:", (r.stderr or "")[-300:])
+            return None, info
+        return mix, info
+    except Exception as exc:  # pragma: no cover
+        print(f"  · music skipped: {exc}")
+        return None, info
+
+
 # ---------------------------------------------------------------- frame compose
 
 def compose_frames(ffmpeg: str, renderer, audio: Path, ass: Path, out: Path,
@@ -430,20 +522,44 @@ def make_one(ffmpeg: str, script_path: Path, args) -> Path:
               caps=args.caps, highlight=args.highlight)
     write_srt(cues, work / "captions.srt")
 
+    music = (getattr(args, "music", "auto") or "auto").lower()
+    seed = int(name[:3]) if name[:3].isdigit() else sum(map(ord, name)) % 97
+    track = mp3
+    sidecar = OUT / f"{name}.music.json"
+    if music == "off":
+        try:
+            sidecar.write_text(json.dumps({"mode": "off"}) + "\n", encoding="utf-8")
+        except Exception:
+            pass
+    else:
+        vol = float(getattr(args, "music_volume", 1.0))
+        mixed, info = mix_music(ffmpeg, mp3, work, dur, seed, volume=vol, mode=music)
+        try:
+            sidecar.write_text(json.dumps(info, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        except Exception:
+            pass
+        if mixed is not None:
+            track = mixed
+            if info.get("mode") == "library":
+                print(f"· music bed: {info.get('title')} by {info.get('creator', 'Kevin MacLeod')} "
+                      "(audible background, ducked under voice)")
+            else:
+                print(f"· music bed: synth #{seed} (ducked under voice)")
+
     out = OUT / f"{name}.mp4"
     theme = (args.theme or meta.get("theme") or "").strip().lower()
     if args.style == "gradient":
         bg_path = Path(args.bg) if args.bg else None
         bg, is_video = build_bg(ffmpeg, bg_path, dur, work)
-        compose(ffmpeg, bg, is_video, mp3, ass, out, dur, args.crf)
+        compose(ffmpeg, bg, is_video, track, ass, out, dur, args.crf)
     elif theme in ("", "stickman", "classic", "whiteboard"):
-        compose_stickman(ffmpeg, mp3, ass, out, cues, dur, meta, args.crf)
+        compose_stickman(ffmpeg, track, ass, out, cues, dur, meta, args.crf)
     else:
         from themes import get_renderer
 
         renderer = get_renderer(theme, meta, ROOT)
         print(f"· theme: {theme}")
-        compose_frames(ffmpeg, renderer, mp3, ass, out, cues, dur, meta, args.crf)
+        compose_frames(ffmpeg, renderer, track, ass, out, cues, dur, meta, args.crf)
     shutil.copy(work / "captions.srt", OUT / f"{name}.srt")
     print(f"✅ {out}  ({dur:.1f}s)")
     return out
@@ -474,6 +590,11 @@ def main():
                    help="active-word colour for --caps karaoke, ASS BGR hex (default yellow &H0000E5FF)")
     p.add_argument("--margin-v", type=int, default=430)
     p.add_argument("--crf", type=int, default=21)
+    p.add_argument("--music", default="auto", choices=["auto", "track", "synth", "off"],
+                   help="background music: auto = licensed library track if present else synth (default), "
+                        "track = library only, synth = procedural beat, off = voice only")
+    p.add_argument("--music-volume", type=float, default=1.0,
+                   help="music bed gain multiplier (default 1.0)")
     p.add_argument("--max-seconds", type=float, default=59)
     args = p.parse_args()
 

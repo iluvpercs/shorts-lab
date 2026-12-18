@@ -3,7 +3,7 @@ name: render-shorts
 on:
   workflow_dispatch:
   schedule:
-    - cron: "30 8 * * *"   # daily 08:30 UTC, just after midnight-Pacific quota reset
+    - cron: "0 14 * * *"   # daily 14:00 UTC = 19:30 IST, evening Shorts peak + after midnight-Pacific quota reset
   push:
     paths:
       - "scripts-text/**.txt"
@@ -20,12 +20,15 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     env:
       YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
       YT_PRIVACY: ${{ vars.YT_PRIVACY }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_GRAPH_HOST: ${{ vars.IG_GRAPH_HOST }}
     steps:
       - uses: actions/checkout@v4
 
@@ -51,9 +54,35 @@ jobs:
             output/*.srt
           if-no-files-found: error
 
+      - name: Refresh upload state from master
+        if: env.YOUTUBE_CLIENT_ID != '' && env.YOUTUBE_REFRESH_TOKEN != ''
+        run: |
+          # A run checks out the commit that triggered it; by the time the render
+          # finishes, another run may already have uploaded and recorded videos.
+          # Pull the newest state so we never upload or post the same script twice.
+          BRANCH="${GITHUB_REF_NAME:-master}"
+          if git fetch origin "$BRANCH"; then
+            for f in data/uploaded.json data/instagram.json; do
+              if git show "origin/$BRANCH:$f" > /tmp/refresh_state.json 2>/dev/null; then
+                mkdir -p "$(dirname "$f")"
+                cp /tmp/refresh_state.json "$f"
+                echo "refreshed $f from origin/$BRANCH"
+              fi
+            done
+          else
+            echo "could not refresh state, continuing with checkout copy"
+          fi
+
       - name: Upload to YouTube
         if: env.YOUTUBE_CLIENT_ID != '' && env.YOUTUBE_REFRESH_TOKEN != ''
-        run: python scripts/upload.py --all --schedule --intervals 2,3,4,6 --limit 6
+        run: python scripts/upload.py --all --schedule --peak-windows --limit 6
+
+      - name: Post to Instagram
+        if: env.IG_USER_ID != '' && env.IG_ACCESS_TOKEN != '' && env.YOUTUBE_CLIENT_ID != ''
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/post_instagram.py --limit 50
 
       - name: Save upload state
         if: env.YOUTUBE_CLIENT_ID != '' && env.YOUTUBE_REFRESH_TOKEN != ''
@@ -61,6 +90,35 @@ jobs:
           if [ -f data/uploaded.json ]; then
             git config user.name "shorts-bot"
             git config user.email "actions@users.noreply.github.com"
-            git add data/uploaded.json
-            git diff --cached --quiet || (git commit -m "chore: record uploaded shorts" && git pull --rebase origin "${GITHUB_REF_NAME:-master}" && git push origin "HEAD:${GITHUB_REF_NAME:-master}")
+            BRANCH="${GITHUB_REF_NAME:-master}"
+            cp data/uploaded.json /tmp/local_uploaded.json
+            if [ -f data/instagram.json ]; then cp data/instagram.json /tmp/local_instagram.json; fi
+            for i in 1 2 3; do
+              git fetch origin "$BRANCH"
+              git checkout -q -B botstate "origin/$BRANCH"
+              cp /tmp/local_uploaded.json data/uploaded.json
+              if [ -f /tmp/local_instagram.json ]; then cp /tmp/local_instagram.json data/instagram.json; fi
+              python - <<'PY'
+          import json, pathlib
+          for name, localname in (("uploaded.json", "local_uploaded.json"), ("instagram.json", "local_instagram.json")):
+              lp = pathlib.Path("/tmp") / localname
+              rp = pathlib.Path("data") / name
+              if not lp.exists():
+                  continue
+              remote = json.loads(rp.read_text(encoding="utf-8") or "{}") if rp.exists() else {}
+              local = json.loads(lp.read_text(encoding="utf-8") or "{}")
+              merged = dict(remote)
+              merged.update(local)
+              rp.write_text(
+                  json.dumps(dict(sorted(merged.items())), indent=2, ensure_ascii=False) + "\n",
+                  encoding="utf-8",
+              )
+          PY
+              git add -A data/uploaded.json data/instagram.json 2>/dev/null || git add -A data/uploaded.json
+              if git diff --cached --quiet; then echo "state unchanged"; break; fi
+              git commit -q -m "chore: record uploaded shorts"
+              if git push origin "HEAD:$BRANCH"; then echo "state pushed"; break; fi
+              echo "push rejected, retrying ($i)"
+              sleep 3
+            done
           fi

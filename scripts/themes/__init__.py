@@ -229,11 +229,12 @@ def _photo_pool(photos_str: str, root_str: str) -> tuple[Path, ...]:
     for key in keys:
         kd = base / key
         if kd.is_dir():
-            hits = sorted(p for p in kd.iterdir() if p.suffix.lower() in _IMG_EXT and p.is_file())
+            hits = sorted(p for p in kd.iterdir()
+                          if p.suffix.lower() in _IMG_EXT and p.is_file()
+                          and not p.name.startswith("_"))
             if hits:
-                picked.append(hits[0])
-                if len(hits) > 1:
-                    picked.append(hits[1])
+                # Up to 4 photos per key so videos don't reuse the same two shots.
+                picked.extend(hits[:4])
                 continue
         # explicit filename anywhere under assets/photos
         for p in all_photos:

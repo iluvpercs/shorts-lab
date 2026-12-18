@@ -99,7 +99,10 @@
 (() => {
   const agents = [
     // Core pipeline
-    {name:"Assets-01", role:"Stock photo pipeline", task:"120 CC0/PD photos across 20 keys · credits + manifest", p:100, s:"done", icon:"IMG"},
+    {name:"Assets-01", role:"Stock photo pipeline", task:"Curated library: 125 photos / 20 keys (86 junk photos replaced) · credits + manifest + auto description credits", p:100, s:"done", icon:"IMG"},
+    {name:"Music-01", role:"Audio designer", task:"Audible background music: energy-peak segment picker + peak-normalised bed + moderate sidechain duck; 085 mix -20.2 LUFS, bed -19.9 LUFS, peak -7.2 dBFS", p:100, s:"done", icon:"MU"},
+    {name:"Music-02", role:"Music curator", task:"16 Kevin MacLeod tracks (incompetech.com, CC BY 4.0), 128 kbps, cover art stripped · manifest + README + credits.md · auto CC BY line in descriptions", p:100, s:"done", icon:"M2"},
+    {name:"IG-01", role:"Distribution", task:"Instagram Reels mirror ready: secrets set, live API verified (geekydorktech, quota 0/100), graph.facebook.com v27.0, quota-aware catch-up --limit 50; first real posts run on cloud push", p:88, s:"working", icon:"IG"},
     {name:"Blueprint-01", role:"Theme renderer", task:"Navy drafting sheet · chalk stickman · blue reference panels", p:100, s:"done", icon:"BP"},
     {name:"Magazine-01", role:"Theme renderer", task:"Glossy photo spread · editorial headline · cut-out stickman", p:100, s:"done", icon:"MG"},
     {name:"Scrapbook-01", role:"Theme renderer", task:"Corkboard collage · polaroids · tape · paper scrap stickman", p:100, s:"done", icon:"SB"},
@@ -120,7 +123,7 @@
     // Upload / distribution
     {name:"Upload-01", role:"Upload agent", task:"007-012 uploaded + scheduled today · next 6 via 08:30 UTC cron", p:100, s:"done", icon:"UP"},
     {name:"SEO-01", role:"SEO agent", task:"Titles, descriptions, hashtags, thumbnails, tags per video", p:100, s:"done", icon:"SEO"},
-    {name:"Cloud-01", role:"Cloud render", task:"Run 49995074442 done: 52 scripts rendered, 013–018 uploaded; state-save push fixed with pull --rebase", p:100, s:"done", icon:"GH"},
+    {name:"Cloud-01", role:"Cloud render", task:"Workflow: state refresh from master + botstate state-merge retry, IG catch-up step, peak-window upload, 14:00 UTC cron, 180 min timeout; duplicate-upload fix awaits cloud verification in next push", p:95, s:"working", icon:"GH"},
     {name:"Brand-01", role:"Brand kit", task:"Profile picture + banner · Geeky Dork Tech · safe areas", p:100, s:"done", icon:"BR"},
     {name:"Monitor-01", role:"Swarm monitor", task:"Live agent telemetry · checkpoint updates · failure triage", p:88, s:"working", icon:"MON"},
     // Research wave
@@ -138,9 +141,11 @@
     {name:"Scripts-I", role:"Script writer", task:"113–122 written + validated · no-signal, build order, 931GB SSD, old-GPU 35B, Gmail, Flash Fill, Weather RAM", p:100, s:"done", icon:"SI"},
     {name:"Scripts-J", role:"Script writer", task:"123–132 written + validated · Guided Access, Secure Folder, screen recorders, update restarts, leaked passwords, pop-ups", p:100, s:"done", icon:"SJ"},
     {name:"Render-06", role:"Render agent", task:"Cloud batch 033–052 rendered on GitHub Actions + 013–018 uploaded (1 live, 5 scheduled)", p:100, s:"done", icon:"R6"},
-    {name:"Render-07", role:"Render agent", task:"112-script cloud batch (053-112) rendering on GitHub Actions · upload 019-024 after 08:00 UTC quota reset", p:70, s:"working", icon:"R7"},
-    {name:"QA-04", role:"QA reviewer", task:"All 132 local renders QA'd + eyeballed clean · full sweep 132/132 OK, 0 flagged", p:100, s:"done", icon:"Q4"},
-    {name:"Upload-02", role:"Upload agent", task:"013–018 uploaded + state synced; next 6 (019–024) after 08:00 UTC quota reset", p:40, s:"working", icon:"U2"},
+    {name:"Render-07", role:"Render agent", task:"Local re-render 033–132 done (2 queues, 100/100 OK) with curated photos + licensed tracks; cloud run next after push", p:100, s:"done", icon:"R7"},
+    {name:"QA-04", role:"QA reviewer", task:"Full QA 132 videos, 0 flagged; sheets + _overview rebuilt; themes/photos/captions/audio eyeballed", p:100, s:"done", icon:"Q4"},
+    {name:"Upload-02", role:"Upload agent", task:"001–030 uploaded & recorded (029 → 06:48 UTC, 030 → 08:48 UTC) · 6 duplicate Shorts 019–024 flagged for manual Studio delete", p:100, s:"done", icon:"U2"},
+    {name:"Upload-03", role:"Upload agent", task:"031–036 queued for next cloud run with peak windows (Fri 12:25/13:30/20:35/22:15 IST; Sat 07:35/09:15) + state-refresh fix; waiting on push", p:60, s:"working", icon:"U3"},
+    {name:"Upload-04", role:"Scheduler", task:"Shorts peak windows (IST): Mon–Thu 6–9/12–14/19–22, Fri 6–9/12–14/20–23, Sat–Sun 7–10/12–15/20–23; 2 per window, 6/day", p:100, s:"done", icon:"U4"},
   ];
 
   // Simulate 100 agents: the first 25 are named; the rest are swarm workers.

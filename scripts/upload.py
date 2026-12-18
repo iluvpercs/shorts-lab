@@ -60,6 +60,68 @@ def access_token():
             "Re-run scripts/youtube_auth.py to get a fresh refresh token.")
 
 
+def photo_credits(photos_str):
+    """Attribution block for CC BY / CC BY-SA photos used by this script."""
+    keys = [k.strip().lower() for k in re.split(r"[,\s;]+", photos_str or "") if k.strip()]
+    mf = ROOT / "assets" / "photos" / "manifest.json"
+    if not keys or not mf.exists():
+        return ""
+    try:
+        manifest = json.loads(mf.read_text(encoding="utf-8"))
+    except Exception:
+        return ""
+    lines, seen = [], set()
+    for key in keys:
+        entries = manifest.get(key)
+        if not entries:
+            for v in manifest.values():
+                entries = [e for e in v if Path(e.get("file", "")).name == key]
+                if entries:
+                    break
+        for e in entries or []:
+            if e.get("license_bucket") in ("cc0", "pdm", ""):
+                continue
+            rel = e.get("file", "")
+            if not rel or rel in seen or not (ROOT / rel).exists():
+                continue
+            seen.add(rel)
+            who = e.get("creator") or "Unknown"
+            lic = e.get("license") or ""
+            title = (e.get("title") or "").replace("\n", " ")[:60]
+            link = e.get("landing_url") or ""
+            lines.append(f"- {title} - {who} ({lic}) {link}".strip())
+    if not lines:
+        return ""
+    return "Photo credits:\n" + "\n".join(lines[:12])
+
+
+def music_credit(mp4_name):
+    """Attribution line for the background track used by this render.
+
+    Output sidecars (output/<stem>.music.json, written by make_short.py) are
+    authoritative. For older renders without a sidecar, new scripts (033+)
+    fall back to the deterministic library pick.
+    """
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        import music_lib
+    except Exception:
+        return ""
+    side = OUT / f"{mp4_name}.music.json"
+    if side.exists():
+        try:
+            info = json.loads(side.read_text(encoding="utf-8"))
+        except Exception:
+            info = {}
+        if info.get("mode") == "library":
+            return music_lib.credit(info)
+        return ""
+    head = (mp4_name or "")[:3]
+    if head.isdigit() and int(head) >= 33:
+        return music_lib.credit(music_lib.pick(int(head)))
+    return ""
+
+
 def script_meta(mp4_name):
     txt = TXT / (mp4_name + ".txt")
     meta, body = {}, []
@@ -75,7 +137,11 @@ def script_meta(mp4_name):
     title = meta.get("title") or re.sub(r"^\d+-", "", mp4_name).replace("-", " ").title()
     title = title[:95]
     desc = meta.get("desc") or " ".join(body)
-    desc = (desc[:3800] + "\n\n#shorts #tech #pc #stickman #animation").strip()
+    blocks = [b for b in (photo_credits(meta.get("photos", "")), music_credit(mp4_name)) if b]
+    foot = "\n\n#shorts #tech #pc #stickman #animation"
+    if blocks:
+        foot = "\n\n" + "\n".join(blocks) + foot
+    desc = (desc[:3500] + foot).strip()[:4900]
     tags = [t.strip() for t in meta.get("tags", "shorts,tech,pc,stickman,animation").split(",") if t.strip()]
     return title, desc, tags[:15]
 
@@ -107,6 +173,51 @@ def parse_start(text: str) -> datetime:
     else:
         die("Use ISO like 2026-12-16T18:00 or 2026-12-16T18:00:00Z")
     return dt.astimezone(timezone.utc).replace(microsecond=0)
+
+
+# Best-time-to-upload windows from the channel's Shorts schedule (local time):
+# Mon-Thu 6-9, 12-14, 19-22 · Fri 6-9, 12-14, 20-23 · Sat/Sun 7-10, 12-15, 20-23.
+PEAK_WINDOWS = {
+    0: [(6, 9), (12, 14), (19, 22)],
+    1: [(6, 9), (12, 14), (19, 22)],
+    2: [(6, 9), (12, 14), (19, 22)],
+    3: [(6, 9), (12, 14), (19, 22)],
+    4: [(6, 9), (12, 14), (20, 23)],
+    5: [(7, 10), (12, 15), (20, 23)],
+    6: [(7, 10), (12, 15), (20, 23)],
+}
+
+
+def get_tz(name: str = "Asia/Kolkata"):
+    name = (name or "Asia/Kolkata").strip()
+    try:
+        from zoneinfo import ZoneInfo
+        return ZoneInfo(name)
+    except Exception:
+        if name in ("Asia/Kolkata", "Asia/Calcutta", "IST"):
+            return timezone(timedelta(hours=5, minutes=30))
+        return timezone.utc
+
+
+def peak_slots(start_utc: datetime, count: int, tz_name: str = "Asia/Kolkata") -> list[datetime]:
+    """Next `count` upload times inside the channel's Shorts peak windows (2 per window, 6/day)."""
+    tz = get_tz(tz_name)
+    earliest = start_utc + timedelta(minutes=15)
+    out = []
+    day = start_utc.astimezone(tz).date()
+    for _ in range(60):
+        for h0, h1 in PEAK_WINDOWS[day.weekday()]:
+            span = (h1 - h0) * 60
+            for frac in (0.20, 0.75):
+                mins = h0 * 60 + int(round(span * frac / 5.0)) * 5
+                local = datetime(day.year, day.month, day.day, mins // 60, mins % 60, tzinfo=tz)
+                utc = local.astimezone(timezone.utc)
+                if utc >= earliest:
+                    out.append(utc)
+                    if len(out) >= count:
+                        return out
+        day = day + timedelta(days=1)
+    return out
 
 
 def upload_one(path: Path, token: str, privacy: str, category: str = "28",
@@ -169,6 +280,11 @@ def main():
                    help="ISO start, e.g. 2026-12-16T18:00 (local) or ...Z. Default: now")
     p.add_argument("--intervals", default="2,3,4,6",
                    help="hours between publish slots, cycled (default 2,3,4,6)")
+    p.add_argument("--peak-windows", action="store_true",
+                   help="schedule slots inside the Shorts best-time windows (6-9, 12-14, 19-22 local; "
+                        "weekend/Friday evening variants) instead of --intervals")
+    p.add_argument("--schedule-tz", default=env("SCHEDULE_TZ") or "Asia/Kolkata",
+                   help="timezone for --peak-windows (default Asia/Kolkata)")
     p.add_argument("--limit", type=int, default=0, help="max uploads this run (quota is ~6/day)")
     p.add_argument("--dir", default="", help="folder of mp4s (default output/)")
     p.add_argument("--dry-run", action="store_true")
@@ -188,9 +304,14 @@ def main():
         todo = todo[:args.limit]
 
     intervals = [float(x) for x in args.intervals.split(",") if x.strip()] or [2, 3, 4, 6]
-    if args.schedule or args.schedule_start:
+    if args.peak_windows or args.schedule or args.schedule_start:
         start = parse_start(args.schedule_start)
-        slots = next_slots(start, len(todo), intervals)
+        if args.peak_windows:
+            slots = peak_slots(start, len(todo), args.schedule_tz)
+        else:
+            slots = next_slots(start, len(todo), intervals)
+        if len(slots) < len(todo):
+            slots += [None] * (len(todo) - len(slots))
     else:
         slots = [None] * len(todo)
 
