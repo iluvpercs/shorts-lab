@@ -33,13 +33,13 @@ _Updated 2026-12-19 ~08:00 UTC (13:30 IST Sat)._
   - State bot commit **`f1bb4c1`** (`chore: record uploaded shorts`): `data/uploaded.json` = **45 entries**, `data/instagram.json` = **39 entries**.
 - ✅ Earlier: cloud run `50232170089` uploaded 031–036 & mirrored 001–028; local IG catch-up posted 029–036; failed schedule run `50363266728` had uploaded 037–039 (recovered into state, IDs `dZsrLMNWkO8`, `SvKjW1wy9ZQ`, `qbrUBXdPExE`).
 - ✅ **Bug fixes live**: `>`/`<` → arrows in descriptions (040 `invalidDescription` root cause); `on.push.branches: [master]` in workflow (tags no longer trigger runs); `post_instagram.py delete_release()` deletes the git tag; 36 stale `ig-*` tags deleted; stale tag run `50456192167` and pending run `50457713349` cancelled.
-- ⚠️ **6 duplicate YouTube Shorts still live** (stale-state incident 17 Dec): `_DuuPJfVCrU`, `Q-YC0fjpC0A`, `b1LcB90SEDA`, `mx4GYg8aDrs`, `Omq_y9ZViuk`, `D1mWwA4_ang` — upload-only token cannot delete; **user must delete in YouTube Studio**.
+- ✅ **6 duplicate YouTube Shorts deleted by user 2026-12-19** (stale-state incident 17 Dec): `_DuuPJfVCrU` (019), `Q-YC0fjpC0A` (020), `b1LcB90SEDA` (021), `mx4GYg8aDrs` (022), `Omq_y9ZViuk` (023), `D1mWwA4_ang` (024) removed in YouTube Studio. Originals kept: `q23lrYEbKzM`, `h17ICK2yf4E`, `0hSGUCfyVT0`, `OfVWeWhsPIg`, `O4e9DO2xVTg`, `_EX5d3_gFI4`.
 - ⚠️ 037–039 on YouTube were uploaded by the old-code schedule run before the music/credits swap (old jolly track + credit blocks in their descriptions); they are live and mirrored on IG. 001–036 descriptions also retain old credit blocks (cannot edit via upload-only token).
 
 ### In progress / pending
 - ⏳ Remaining uploads: **046–132** (87 scripts) at 6/day. Next scheduled cloud cron: **14:00 UTC daily** (19:30 IST) → will re-render 132, upload next 6 (**046–051**) in peak windows, and post any newly published Shorts to IG.
 - ⏳ IG lag: cloud runs only post Shorts whose YouTube `publishAt` has already passed; e.g. 040 (08:45Z today) will post on the next run/day; 041–045 follow once live. 39/39 currently published are mirrored.
-- ⏳ User actions: delete 6 duplicate Shorts (019–024) in YouTube Studio; optionally delete 037–039 if wanting them redone with new music (not required).
+- ⏳ User action (optional): delete 037–039 if wanting them redone with new music (not required; they're live and mirrored).
 
 ## Changed Files
 - Committed & pushed: `efdcafa` (modern music swap, credits removed, IG 029–036), `1ba3c5d` (desc sanitizer, 037–039 state recovery, tag trigger fix, music/credits), bot state `f1bb4c1` (uploaded 45, IG 39).
@@ -70,4 +70,4 @@ _Updated 2026-12-19 ~08:00 UTC (13:30 IST Sat)._
 ## Exact Next Step
 1. Commit + push this checkpoint/swarm doc update only (safe paths, no workflow trigger).
 2. Optionally wait for the **14:00 UTC cron** (or push another intended cloud run) and verify it uploads 046–051, posts 040+ to IG when published, and saves state; pull `master` and update checkpoint.
-3. Report to user: 45/132 uploaded, 39/39 published mirrored on IG, new modern music live, credits removed for 040+, 6 duplicate Shorts still need manual Studio deletion.
+3. Report to user: 45/132 uploaded, 39/39 published mirrored on IG, new modern music live, credits removed for 040+, duplicate Shorts 019–024 deleted (confirmed 19 Dec).
