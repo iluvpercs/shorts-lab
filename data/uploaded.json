@@ -193,5 +193,35 @@
     "id": "qbrUBXdPExE",
     "publishAt": "2026-12-19T07:05:00Z",
     "uploadedAt": "2026-12-18T19:21:28Z"
+  },
+  "040-monitor-60hz-fix.mp4": {
+    "id": "B2WHfJyOzeg",
+    "publishAt": "2026-12-19T08:45:00Z",
+    "uploadedAt": "2026-12-19T07:51:46.747976Z"
+  },
+  "041-task-manager-numbers.mp4": {
+    "id": "R-6zZK_UW6I",
+    "publishAt": "2026-12-19T15:05:00Z",
+    "uploadedAt": "2026-12-19T07:51:49.189879Z"
+  },
+  "042-wifi-vs-router-password.mp4": {
+    "id": "hLpbtyotU9U",
+    "publishAt": "2026-12-19T16:45:00Z",
+    "uploadedAt": "2026-12-19T07:51:51.832745Z"
+  },
+  "043-ssd-vs-hdd.mp4": {
+    "id": "tVFd5fpHMds",
+    "publishAt": "2026-12-20T02:05:00Z",
+    "uploadedAt": "2026-12-19T07:51:55.109378Z"
+  },
+  "044-command-prompt-fixes.mp4": {
+    "id": "625F5qQyxN8",
+    "publishAt": "2026-12-20T03:45:00Z",
+    "uploadedAt": "2026-12-19T07:51:57.217565Z"
+  },
+  "045-fast-startup.mp4": {
+    "id": "EWH7ib3laV4",
+    "publishAt": "2026-12-20T07:05:00Z",
+    "uploadedAt": "2026-12-19T07:51:59.173114Z"
   }
 }
