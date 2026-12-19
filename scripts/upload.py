@@ -137,6 +137,8 @@ def script_meta(mp4_name):
     title = meta.get("title") or re.sub(r"^\d+-", "", mp4_name).replace("-", " ").title()
     title = title[:95]
     desc = meta.get("desc") or " ".join(body)
+    # YouTube rejects `<` and `>` in descriptions (invalidDescription); use arrows instead.
+    desc = desc.replace(">", "→").replace("<", "←")
     foot = "\n\n#shorts #tech #pc #stickman #animation"
     desc = (desc[:3500] + foot).strip()[:4900]
     tags = [t.strip() for t in meta.get("tags", "shorts,tech,pc,stickman,animation").split(",") if t.strip()]

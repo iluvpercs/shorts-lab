@@ -143,6 +143,8 @@ def delete_release(slug: str, tag: str, token: str):
     code, rel = gh_request(f"{GH_API}/repos/{slug}/releases/tags/{tag}", token)
     if code == 200 and rel.get("id"):
         gh_request(f"{GH_API}/repos/{slug}/releases/{rel['id']}", token, method="DELETE")
+    # Deleting a release keeps its git tag; remove it so tag pushes never pile up / trigger runs.
+    gh_request(f"{GH_API}/repos/{slug}/git/refs/tags/{urllib.parse.quote(tag)}", token, method="DELETE")
 
 
 def upload_to_release(mp4: Path, tag: str, slug: str, token: str) -> str | None:
