@@ -102,7 +102,7 @@
     {name:"Assets-01", role:"Stock photo pipeline", task:"Curated library: 125 photos / 20 keys (86 junk photos replaced) · credits + manifest + auto description credits", p:100, s:"done", icon:"IMG"},
     {name:"Music-01", role:"Audio designer", task:"Audible background music: energy-peak segment picker + peak-normalised bed + sidechain duck; new library track Cut and Run tested on 085 (-20.3 LUFS, peak -2.9 dBFS)", p:100, s:"done", icon:"MU"},
     {name:"Music-02", role:"Music curator", task:"Swapped out jolly/bouncy tracks for 16 modern driving/dark CC BY 4.0 tracks (Basement Floor, Blue Scorpion, Brain Dance, Cut and Run, The Way Out, Shiny Tech II, Rocket, …); real trending songs not usable (copyright)", p:100, s:"done", icon:"M2"},
-    {name:"IG-01", role:"Distribution", task:"36/36 published Shorts mirrored to Instagram Reels @geekydorktech (001–028 cloud run, 029–036 local catch-up); cron + runs auto-mirror new uploads once publishAt passes", p:100, s:"done", icon:"IG"},
+    {name:"IG-01", role:"Distribution", task:"39/39 published Shorts mirrored to Instagram Reels @geekydorktech (037–039 posted by cloud run 50458048649; quota 8/100 used); future runs auto-mirror once publishAt passes", p:100, s:"done", icon:"IG"},
     {name:"Blueprint-01", role:"Theme renderer", task:"Navy drafting sheet · chalk stickman · blue reference panels", p:100, s:"done", icon:"BP"},
     {name:"Magazine-01", role:"Theme renderer", task:"Glossy photo spread · editorial headline · cut-out stickman", p:100, s:"done", icon:"MG"},
     {name:"Scrapbook-01", role:"Theme renderer", task:"Corkboard collage · polaroids · tape · paper scrap stickman", p:100, s:"done", icon:"SB"},
@@ -123,7 +123,7 @@
     // Upload / distribution
     {name:"Upload-01", role:"Upload agent", task:"007-012 uploaded + scheduled today · next 6 via 08:30 UTC cron", p:100, s:"done", icon:"UP"},
     {name:"SEO-01", role:"SEO agent", task:"Titles, descriptions, hashtags, thumbnails, tags per video", p:100, s:"done", icon:"SEO"},
-    {name:"Cloud-01", role:"Cloud render", task:"Run 50232170089 success; bugfix: push trigger limited to master (IG release tags fired runs), stale ig-* tags deleted (36); next cloud run renders 132 with new music + clean descriptions and uploads 040–045", p:100, s:"done", icon:"GH"},
+    {name:"Cloud-01", role:"Cloud render", task:"Run 50458048649 success (47m): 132 rendered with new modern music + clean descriptions; 040–045 uploaded in peak windows; 037–039 mirrored to IG; state bot commit f1bb4c1 (45 uploaded, 39 IG)", p:100, s:"done", icon:"GH"},
     {name:"Fix-01", role:"Recovery", task:"Recovered 037–039 uploads into state from failed run log (39 entries); fixed 040 invalidDescription by mapping >/< to arrows; cancelled stale tag run + pending run before duplicates", p:100, s:"done", icon:"FX"},
     {name:"Credits-01", role:"Metadata cleanup", task:"Per user request: removed photo-credit & music-credit blocks from descriptions and IG captions (license records stay in assets/credits.md); tested 085/033 desc clean", p:100, s:"done", icon:"CR"},
     {name:"Brand-01", role:"Brand kit", task:"Profile picture + banner · Geeky Dork Tech · safe areas", p:100, s:"done", icon:"BR"},
@@ -146,7 +146,8 @@
     {name:"Render-07", role:"Render agent", task:"Local re-render 033–132 done (2 queues, 100/100 OK); 085 re-tested with new Cut and Run track; cloud run next after push", p:100, s:"done", icon:"R7"},
     {name:"QA-04", role:"QA reviewer", task:"Full QA 132 videos, 0 flagged; sheets + _overview rebuilt; themes/photos/captions/audio eyeballed", p:100, s:"done", icon:"Q4"},
     {name:"Upload-02", role:"Upload agent", task:"001–036 uploaded & recorded (031–036 scheduled in peak windows Dec 18–19, all published); 6 duplicate Shorts 019–024 still flagged for manual Studio delete", p:100, s:"done", icon:"U2"},
-    {name:"Upload-03", role:"Upload agent", task:"001–039 uploaded & recorded (037–039 recovered from failed schedule run; state fixed); next cloud run uploads 040–045 with peak windows + clean descriptions", p:95, s:"working", icon:"U3"},
+    {name:"Upload-03", role:"Upload agent", task:"001–045 uploaded & recorded (40–45 scheduled in peak windows Dec 19–20: 08:45, 15:05, 16:45, Sun 02:05/03:45/07:05 UTC); next run 046–051", p:100, s:"done", icon:"U3"},
+    {name:"Upload-05", role:"Scheduler", task:"Next daily cron 14:00 UTC (19:30 IST) renders 132 + uploads next 6 (046–051) + mirrors newly published to Instagram", p:0, s:"queued", icon:"U5"},
     {name:"Upload-04", role:"Scheduler", task:"Shorts peak windows (IST): Mon–Thu 6–9/12–14/19–22, Fri 6–9/12–14/20–23, Sat–Sun 7–10/12–15/20–23; 2 per window, 6/day", p:100, s:"done", icon:"U4"},
   ];
 
