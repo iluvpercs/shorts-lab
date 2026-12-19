@@ -137,10 +137,7 @@ def script_meta(mp4_name):
     title = meta.get("title") or re.sub(r"^\d+-", "", mp4_name).replace("-", " ").title()
     title = title[:95]
     desc = meta.get("desc") or " ".join(body)
-    blocks = [b for b in (photo_credits(meta.get("photos", "")), music_credit(mp4_name)) if b]
     foot = "\n\n#shorts #tech #pc #stickman #animation"
-    if blocks:
-        foot = "\n\n" + "\n".join(blocks) + foot
     desc = (desc[:3500] + foot).strip()[:4900]
     tags = [t.strip() for t in meta.get("tags", "shorts,tech,pc,stickman,animation").split(",") if t.strip()]
     return title, desc, tags[:15]

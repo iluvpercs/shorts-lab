@@ -196,27 +196,25 @@ Machine-readable copy: `assets/photos/manifest.json`.
 16 tracks in `assets/music/` (128 kbps MP3, cover art stripped). Manifest: `assets/music/manifest.json`.
 
 All tracks are by **Kevin MacLeod** (<https://incompetech.com>) and licensed **CC BY 4.0**
-(<https://creativecommons.org/licenses/by/4.0/>). CC BY requires attribution: each rendered
-video picks one track deterministically (script number % track count, see `scripts/music_lib.py`),
-uses the highest-energy segment of that track as a ducked background bed, and `scripts/upload.py`
-(`music_credit()`) appends the matching credit line to the video description automatically.
+(<https://creativecommons.org/licenses/by/4.0/>). Each rendered video picks one track deterministically
+(script number % track count, see `scripts/music_lib.py`), uses the highest-energy segment as a ducked
+background bed, and `scripts/upload.py` (`music_credit()`) can add the credit line.
 
 | File | Title | Length | BPM | Feel | License |
 |---|---|---|---|---|---|
-| `Blipotron.mp3` | Blipotron | 00:02:29 | 124 | Bouncy, Driving, Grooving | CC BY 4.0 |
-| `Laser Groove.mp3` | Laser Groove | 00:02:48 | 140 | Grooving, Bright, Relaxed | CC BY 4.0 |
-| `Laserpack.mp3` | Laserpack | 00:03:06 | 128 | Bouncy, Driving, Grooving | CC BY 4.0 |
-| `Cyborg Ninja.mp3` | Cyborg Ninja | 00:03:00 | 160 | Action, Bouncy, Driving | CC BY 4.0 |
-| `Cruising for Goblins.mp3` | Cruising for Goblins | 00:02:29 | 155 | Bouncy, Driving, Grooving | CC BY 4.0 |
-| `Delightful D.mp3` | Delightful D | 00:03:04 | 120 | Bright, Driving, Grooving | CC BY 4.0 |
-| `Digital Lemonade.mp3` | Digital Lemonade | 00:03:00 | 120 | Bouncy, Bright, Relaxed | CC BY 4.0 |
-| `Electrodoodle.mp3` | Electrodoodle | 00:02:46 | 120 | Bouncy, Uplifting | CC BY 4.0 |
-| `How it Begins.mp3` | How it Begins | 00:03:10 | 96 | Bouncy, Bright, Uplifting | CC BY 4.0 |
-| `Itty Bitty 8 Bit.mp3` | Itty Bitty 8 Bit | 00:03:14 | 108 | Bouncy, Bright | CC BY 4.0 |
-| `Werq.mp3` | Werq | 00:02:42 | 125 | Bright, Grooving, Relaxed | CC BY 4.0 |
-| `Aitech.mp3` | Aitech | 00:02:31 | 105 | Grooving, Bright | CC BY 4.0 |
-| `rock hybrid.mp3` | Rock Hybrid | 00:02:10 | 116 | Intense, Driving, Aggressive | CC BY 4.0 |
-| `MTA.mp3` | MTA | 00:02:57 | 95 | Aggressive, Dark, Driving, Grooving, Intense | CC BY 4.0 |
-| `Basic Implosion.mp3` | Basic Implosion | 00:03:10 | 95 | Aggressive, Dark, Grooving | CC BY 4.0 |
-| `Loopster.mp3` | Loopster | 00:03:02 | 108 | Bright, Grooving, Driving | CC BY 4.0 |
-
+| `Basement Floor.mp3` | Basement Floor | 00:01:46 | 98 | Dark, Grooving, Suspenseful, Unnerving | CC BY 4.0 |
+| `Blue Scorpion.mp3` | Blue Scorpion | 00:03:18 | 130 | Aggressive, Dark, Intense | CC BY 4.0 |
+| `Brain Dance.mp3` | Brain Dance | 00:03:35 | 124 | Grooving, Driving | CC BY 4.0 |
+| `Club Diver.mp3` | Club Diver | 00:02:26 | 140 | Aggressive, Dark, Driving, Grooving, Intense, Unnerving | CC BY 4.0 |
+| `Cut and Dry.mp3` | Cut and Dry | 00:03:42 | 122 | Aggressive, Driving, Grooving | CC BY 4.0 |
+| `Cut and Run.mp3` | Cut and Run | 00:03:35 | 109 | Action, Aggressive, Driving, Intense | CC BY 4.0 |
+| `Go Cart - Drop Mix.mp3` | Go Cart - Drop Mix | 00:02:12 | 115 | Aggressive, Bright, Driving, Intense | CC BY 4.0 |
+| `In a Heartbeat.mp3` | In a Heartbeat | 00:03:38 | 130 | Aggressive, Unnerving, Action, Driving, Dark, Intense | CC BY 4.0 |
+| `Latin Industries.mp3` | Latin Industries | 00:03:21 | 122 | Aggressive, Driving, Grooving, Intense | CC BY 4.0 |
+| `Shiny Tech2.mp3` | Shiny Tech II | 00:03:43 | 138 | Driving, Action, Intense, Dark | CC BY 4.0 |
+| `The Way Out.mp3` | The Way Out | 00:02:53 | 128 | Driving, Action, Eerie, Dark | CC BY 4.0 |
+| `Rocket.mp3` | Rocket | 00:02:27 | 116 | Aggressive, Dark, Driving, Intense | CC BY 4.0 |
+| `Overriding Concern.mp3` | Overriding Concern | 00:03:03 | 120 | Driving, Action, Unnerving, Dark, Mysterious, Suspenseful | CC BY 4.0 |
+| `Pyro Flow.mp3` | Pyro Flow | 00:03:54 | 84 | Grooving, Driving | CC BY 4.0 |
+| `Galactic Rap.mp3` | Galactic Rap | 00:02:22 | 120 | Grooving, Mysterious, Relaxed | CC BY 4.0 |
+| `Jerry Five.mp3` | Jerry Five | 00:02:40 | 90 | Driving, Grooving, Relaxed | CC BY 4.0 |
