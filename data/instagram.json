@@ -262,5 +262,29 @@
   "066-monitor-colors-fix": {
     "media_id": "18004099161052189",
     "postedAt": "2026-12-22T07:16:45Z"
+  },
+  "067-free-local-ai-hardware-check": {
+    "media_id": "18362738536169409",
+    "postedAt": "2026-12-22T20:52:25Z"
+  },
+  "068-gaming-keyboards-truth": {
+    "media_id": "18124139579517173",
+    "postedAt": "2026-12-22T20:54:03Z"
+  },
+  "069-test-internet-throttling": {
+    "media_id": "17922907053501217",
+    "postedAt": "2026-12-22T20:55:41Z"
+  },
+  "070-windows-backup-truth": {
+    "media_id": "17973178698212443",
+    "postedAt": "2026-12-22T20:53:15Z"
+  },
+  "071-new-router-settings": {
+    "media_id": "18294067273288293",
+    "postedAt": "2026-12-22T20:54:52Z"
+  },
+  "072-phone-battery-health": {
+    "media_id": "18108289661418106",
+    "postedAt": "2026-12-22T20:56:30Z"
   }
 }
