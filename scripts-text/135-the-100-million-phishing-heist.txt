@@ -1,0 +1,37 @@
+#title: The $100 Million Phishing Heist
+#counter: STORY 1/5
+#desc: How one fake invoice email tricked Google and Facebook out of $100 million. What we can learn from a conman.
+#tags: cybersecurity, phishing, scam, business email compromise, tech story, security, hack
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (dark ambient)
+Between 2013 and 2015, one man pulled off a $100 million email heist.
+
+No malware. No password cracking. Just fake invoices.
+
+The setup:
+Evaldas Rimasauskas posed as Quanta Computer, a real hardware vendor.
+Google and Facebook both paid bills from Quanta.
+He sent invoices from a lookalike domain.
+The paperwork looked routine.
+
+The take:
+About $100 million went to bank accounts he controlled.
+No hacked server. Just the accounts payable inbox.
+
+The fall:
+He was arrested in 2017, extradited, and in 2019 pleaded guilty.
+Five years in prison. Forfeit nearly $50 million.
+
+The lesson:
+Verify vendor bank details by phone.
+Check the sender's domain.
+One fake invoice can beat any hack.
+
+Follow for more cyber stories.
+
+#shorts #tech #security #story

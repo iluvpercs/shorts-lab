@@ -1,0 +1,31 @@
+#title: The 2015 GitHub DDoS - When a Search Engine Got Weaponized
+#counter: STORY 5/5
+#desc: In 2015, GitHub was hit by a DDoS from ordinary Chinese browsers. How did injected JavaScript take down the site?
+#tags: cybersecurity, ddos, github, baidu, javascript, tech story, internet history
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (tense synth)
+March 2015. GitHub is under attack for days.
+The largest DDoS it had ever seen.
+
+But the source was not a hacker's data center.
+It was ordinary people browsing the web in China.
+
+Malicious JavaScript was being injected into pages on Baidu, China's biggest search engine.
+And into sites using Baidu analytics.
+That code told visitors' browsers to send requests to two GitHub pages that helped users bypass censorship.
+
+Traffic overwhelmed GitHub. Then the attack adapted when GitHub responded.
+The leaks stopped after GitHub briefly blocked the pages from visitors on Chinese IPs.
+
+The lesson:
+A search engine's traffic can be turned against anyone.
+Any site that injects scripts controls what visitors' browsers do.
+
+Follow for more cyber stories.
+
+#shorts #tech #ddos #github #cybersecurity

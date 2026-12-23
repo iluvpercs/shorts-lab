@@ -1,0 +1,33 @@
+#title: The 300 Gbps Attack That Almost Broke the Internet
+#counter: STORY 4/5
+#desc: In 2013, an attack on Spamhaus grew so large it strained internet exchanges. How Cloudflare kept the internet online.
+#tags: cybersecurity, ddos, cloudflare, spamhaus, tech story, internet history, attack
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (tense synth)
+March 2013. Spamhaus blocks spam and marks millions of bad IP addresses.
+Spammers lost customers. So someone hired a teen hacker to fight back.
+
+The attack hit Spamhaus at 300 gigabits per second.
+Spamhaus called Cloudflare for protection.
+
+So the attackers went bigger.
+They targeted the internet exchanges and bandwidth providers that connected Cloudflare to the world.
+Even the London Internet Exchange, one of the largest, came under strain.
+Collateral damage could have taken down parts of the internet itself.
+
+The culprit: a British teenage hacker for hire.
+He was arrested and later sentenced to community service.
+
+The lesson:
+Attackers don't always hit you directly.
+They hit the roads leading to you.
+That's why DDoS defense has to be distributed.
+
+Follow for more cyber stories.
+
+#shorts #tech #ddos #cloudflare #internet

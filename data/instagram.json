@@ -286,5 +286,41 @@
   "072-phone-battery-health": {
     "media_id": "18108289661418106",
     "postedAt": "2026-12-22T20:56:30Z"
+  },
+  "073-router-antennas": {
+    "media_id": "18163241218589232",
+    "postedAt": "2026-12-23T17:33:22Z"
+  },
+  "074-word-excel-shortcuts": {
+    "media_id": "17950325088085606",
+    "postedAt": "2026-12-23T17:35:43Z"
+  },
+  "075-pc-build-ram-slots": {
+    "media_id": "18124549085321940",
+    "postedAt": "2026-12-23T17:37:26Z"
+  },
+  "076-dont-vacuum-pc": {
+    "media_id": "18044199887844961",
+    "postedAt": "2026-12-23T17:34:20Z"
+  },
+  "077-word-glasses-symbol": {
+    "media_id": "18121439981027298",
+    "postedAt": "2026-12-23T17:36:40Z"
+  },
+  "078-touchpad-gestures": {
+    "media_id": "17919579417482457",
+    "postedAt": "2026-12-23T17:39:04Z"
+  },
+  "079-free-pdf-editors": {
+    "media_id": "18101993972134711",
+    "postedAt": "2026-12-23T17:40:01Z"
+  },
+  "080-work-shortcuts": {
+    "media_id": "18125044150978721",
+    "postedAt": "2026-12-23T17:40:55Z"
+  },
+  "081-pc-cleaner-apps": {
+    "media_id": "18235666789331541",
+    "postedAt": "2026-12-23T17:41:49Z"
   }
 }

@@ -1,0 +1,31 @@
+#title: The 3.47 Tbps Attack on Azure
+#counter: STORY 4/5
+#desc: In November 2021, Microsoft fought off a 3.47 Tbps DDoS attack on Azure. It remains one of the largest in history.
+#tags: cybersecurity, ddos, azure, microsoft, tech story, security, attack
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (dark electronic)
+November 2021. Microsoft reveals the largest DDoS it has ever faced.
+3.47 terabits per second, aimed at one Azure customer.
+
+Where did the traffic come from?
+About 10,000 different sources, from at least ten countries.
+That included hijacked servers that could amplify small requests into big replies.
+
+The attacker didn't even pick one type of flood.
+They mixed UDP, TCP, and DNS reflection attacks to find a weakness.
+Three other attacks that year also passed 2.5 terabits per second.
+Yet the customer stayed online.
+
+The lesson:
+Volumetric attacks keep growing.
+Modern protection doesn't rely on one device.
+Microsoft already had its defenses running before the flood arrived.
+
+Follow for more cyber stories.
+
+#shorts #tech #ddos #azure #cybersecurity

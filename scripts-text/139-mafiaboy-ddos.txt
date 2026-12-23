@@ -1,0 +1,34 @@
+#title: The 15-Year-Old Who Shut Down Yahoo
+#counter: STORY 1/5
+#desc: In 2000, a teenager took down Yahoo, eBay, CNN and Amazon. The attacks changed internet law forever.
+#tags: cybersecurity, ddos, mafiaboy, hacker, tech story, internet history, yahoo
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (dark ambient)
+February 2000. The world's biggest websites suddenly go down.
+Yahoo, eBay, Amazon, CNN, Dell. One after another.
+
+The attacker called himself Mafiaboy.
+Nobody knew he was a 15-year-old schoolboy from Montreal.
+
+He broke into university networks and used their servers as a botnet.
+The attacks flooded target sites with junk traffic.
+Yahoo was the first. One of the most popular sites on Earth, offline.
+
+It was one of the first times the public saw how fragile the internet could be.
+It even rattled the stock market.
+
+In 2001, Michael Calce pleaded guilty.
+Because he was a minor, he got eight months of open custody and a fine.
+
+The lesson:
+The law was not ready. His case pushed countries to create cybercrime laws.
+Security became a boardroom topic.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #ddos #history

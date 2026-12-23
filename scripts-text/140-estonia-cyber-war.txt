@@ -1,0 +1,32 @@
+#title: The First Cyber War - Estonia 2007
+#counter: STORY 2/5
+#desc: In 2007, Estonia was hit by a massive cyber attack. Many call it the first cyber war. What happened?
+#tags: cybersecurity, ddos, estonia, cyberwar, tech story, internet history, attack
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (tense pulse)
+April 2007. Estonia is hit by a wave of cyber attacks.
+Banks, government websites, media, and online services go down.
+Because Estonia was one of the most digital countries on Earth.
+Even national elections ran online.
+
+The trigger: a political dispute over moving a Soviet war memorial.
+Nobody has proven who was behind it.
+Suspicion fell on the Kremlin. One Estonian national was arrested in Russia.
+Russia never handed him over.
+
+The attack flooded government services and financial institutions.
+It lasted for weeks.
+Many call it the first act of cyber warfare.
+
+The lesson:
+Cyber attacks can target a whole country, not just a server.
+Estonia rebuilt, and NATO created a cyber defense center in Tallinn.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #ddos #history

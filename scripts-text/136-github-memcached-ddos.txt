@@ -1,0 +1,33 @@
+#title: The 1.3 Tbps DDoS on GitHub
+#counter: STORY 3/5
+#desc: In 20 minutes, GitHub faced the largest DDoS ever seen. And it wasn't even a botnet.
+#tags: cybersecurity, ddos, github, memcached, tech story, security, internet history
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (dark synth)
+February 28, 2018. GitHub starts receiving 126.9 million packets per second.
+
+The attack hit 1.3 terabits per second. A record at the time.
+
+But this wasn't a botnet of infected cameras. It was memcached.
+
+Memcached is a caching database. 50,000 servers were exposed online.
+Attackers sent them small spoofed requests.
+Each server answered with a huge response, aimed at GitHub.
+One small ping became a flood. Amplified up to 50,000 times.
+
+GitHub's protection service detected it in under ten minutes.
+The attack lasted about 20 minutes.
+
+The lesson:
+Never expose memory caches to the open internet.
+Patch your servers. Block spoofed packets.
+One misconfigured database can take down a giant.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #ddos #github

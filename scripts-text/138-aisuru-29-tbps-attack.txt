@@ -1,0 +1,35 @@
+#title: The 29.7 Tbps Attack - Largest DDoS Ever Recorded
+#counter: STORY 5/5
+#desc: In 2025, Cloudflare stopped a 29.7 Tbps attack from the Aisuru botnet. Here is how big it really was.
+#tags: cybersecurity, ddos, aisuru, botnet, cloudflare, iot, tech story
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (dark pulse)
+Third quarter of 2025.
+Cloudflare blocks the largest DDoS ever reported: 29.7 terabits per second.
+
+The attack came from a botnet called Aisuru.
+An estimated one to four million infected hosts worldwide.
+Mostly cheap smart devices: cameras, routers, TVs.
+
+For years, DDoS records sat around one to two terabits per second.
+Aisuru was more than ten times bigger.
+
+What does 29.7 terabits per second look like?
+Like sending thousands of high-definition movies every second at one target.
+
+Yet Cloudflare's network absorbed it automatically.
+No human needed to flip a switch.
+
+The lesson:
+IoT devices are botnet fuel.
+Change default passwords. Update firmware.
+The next record attack is probably already being built.
+
+Follow for more cyber stories.
+
+#shorts #tech #ddos #cybersecurity #botnet

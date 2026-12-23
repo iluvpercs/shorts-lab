@@ -145,6 +145,17 @@ def script_meta(mp4_name):
     return title, desc, tags[:15]
 
 
+def is_story(mp4_name: str) -> bool:
+    """Story pieces carry '#counter: STORY x/y' and jump the upload queue."""
+    txt = TXT / (mp4_name + ".txt")
+    if not txt.exists():
+        return False
+    try:
+        return "#counter: story" in txt.read_text(encoding="utf-8").lower()
+    except Exception:
+        return False
+
+
 def next_slots(start: datetime, count: int, intervals: list[float]) -> list[datetime]:
     """Slot 1 = start, then each next slot adds intervals[i % len] (hours)."""
     out, t = [], start
@@ -299,6 +310,8 @@ def main():
         files = [f for f in files if f.stem in wanted or f.name in wanted]
 
     todo = [f for f in files if f.name not in state]
+    # Story series go out before the next numbered quick-tip batch.
+    todo.sort(key=lambda f: (0 if is_story(f.stem) else 1, f.name))
     if args.limit:
         todo = todo[:args.limit]
 

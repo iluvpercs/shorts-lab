@@ -1,0 +1,33 @@
+#title: 398 Million Requests per Second - HTTP/2 Rapid Reset
+#counter: STORY 3/5
+#desc: In October 2023, Google stopped the largest HTTP attack ever: HTTP/2 Rapid Reset at 398 million requests per second.
+#tags: cybersecurity, ddos, google, http2, rapid reset, tech story, cloudflare
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (glitchy synth)
+October 2023. Google fights off the largest DDoS of its kind.
+Peak: 398 million requests per second.
+
+The attack used a new trick: HTTP/2 Rapid Reset.
+Every browser uses HTTP/2 to load websites.
+Here's how the trick works:
+The attacker sends a request. Then immediately cancels it.
+And repeats. Millions of times per second.
+Each cancel costs the server work, even though no data was sent.
+Servers drowned in work they never asked for.
+
+Google, Cloudflare, and AWS found it in August 2023 and coordinated the disclosure.
+Within hours, they patched their systems and warned the industry.
+
+The lesson:
+Attackers don't break encryption.
+They abuse normal features at scale.
+Rapid Reset was fixed fast, because defenders shared it fast.
+
+Follow for more cyber stories.
+
+#shorts #tech #ddos #cybersecurity #http

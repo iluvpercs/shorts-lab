@@ -1,0 +1,35 @@
+#title: The Day the Internet Broke - The Dyn DNS Attack
+#counter: STORY 2/5
+#desc: How a teen's botnet took down Twitter, Netflix, and Reddit. The largest DDoS in history. What happened in 12 hours that changed the internet forever.
+#tags: cybersecurity, ddos, dns, mirai, botnet, internet history, tech story, attack
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (tense synth)
+It started as a regular Friday. October 21, 2016.
+By evening, the internet was breaking.
+Twitter wouldn't load. Netflix was stuck buffering. Reddit was offline.
+Even the New York Times was unreachable.
+
+What happened:
+A botnet called Mirai had infected over 100,000 cheap IoT devices.
+Cameras, routers, DVRs. All marching to one command.
+Someone aimed them at Dyn, a DNS provider that translates domain names into IP addresses.
+The flood hit 1.2 terabits per second.
+DNS queries piled up. Real visitors couldn't get through.
+
+The aftermath:
+Mirai's code went public, and the botnet spread.
+Three men later pleaded guilty for creating Mirai.
+IoT security became a household topic.
+
+The lesson:
+Change default passwords. Update your smart devices.
+The internet's weakest link is the things we forget about.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #ddos #internet
