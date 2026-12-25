@@ -1,6 +1,6 @@
 # CHECKPOINT.md
 
-_Updated 2026-12-23 ~18:00 UTC (23:30 IST Wed)._
+_Updated 2026-12-25 ~05:55 UTC (11:25 IST Fri)._
 
 ## Goal
 - Faceless YouTube Shorts channel **Geeky Dork Tech** (PC / Windows / phone / AI quick wins + narrative tech-story Shorts; chalk stickman + curated stock photos + neural TTS + yellow karaoke captions; themes: blueprint, magazine, scrapbook, terminal, neon).
@@ -29,7 +29,12 @@ _Updated 2026-12-23 ~18:00 UTC (23:30 IST Wed)._
 - ✅ Music library = 16 modern CC BY 4.0 Kevin MacLeod tracks (`assets/music/manifest.json`, `assets/credits.md`); test 085 "Cut and Run" −20.3 LUFS, peak −2.9 dBFS.
 - ✅ Credits removed from descriptions/captions (new uploads clean; existing 001–039 keep old credits/music, upload-only token cannot edit).
 - ✅ Cloud runs `50458048649` (040–045), `50477739932` (046–051), `50521756028` (052–057), `50661453753`, `50908971850`, `50990742625` (070–075; state recovered `813c08f`), **`51159622687` (success 22 Dec 20:17Z, 39m15s): uploaded 076–081** (`GF3IHgGToO8` 076, `OiiHoGhpYic` 077, `dhMp_59m-ow` 078, `3OLpW0KAaFg` 079, `SlU3FCdpcXs` 080, 081 = `pc-cleaner-apps`).
-- ✅ State verified from origin at `07f50ea`: **81 uploaded (001–081), 72 IG**. Local IG catch-up on 23 Dec posted 11 items (133, 134, 073–081; full log in shell output), then broken 133 + truncated 134 were removed from state → **81 uploaded, 81 IG, every uploaded Short is mirrored (001–081)**. Commit/push pending (see Next).
+- ✅ State verified at origin `12a2648`: **99 uploaded (001–089 + 134–143), 93 IG (001–083 + 134–143)**. Story batch landed:
+  - Cloud run `51404889731` (dispatch 23 Dec 18:18Z, success 49m) uploaded **134–139**.
+  - Cloud run `51423532887` (schedule 23 Dec 19:50Z, success 45m) uploaded **140–143 + 082–083**.
+  - Cloud run `51656332347` (schedule 24 Dec 19:51Z, success 59m50s) uploaded **084–089** and mirrored **134–143** to Instagram (~20:40Z); origin `12a2648` = 99 uploaded, 93 IG.
+  - Story IDs: 134 `OKHpuhTLbPk`, 135 `5e4QKrsxLjs`, 136 `rHtyytXCVLI`, 137 `E8qTQt-MeoE`, 138 `Z-VBFdiGFfw`, 139 `PToWtcKRQwI`, 140 `6pBLsIWmYis`, 141 `SzFUxGLwb8M`, 142 `t9xt_HU-knY`, 143 `o2OMnAHpQpU` (all publishAt 24 Dec, live).
+- ✅ OAuth fixed 23 Dec: new YouTube refresh token verified, written to `.env` + GitHub secret `YOUTUBE_REFRESH_TOKEN`; OAuth app published to production with GitHub Pages homepage/privacy (`docs/index.html`, `docs/privacy.html`, `d015857`, Pages live `https://iluvpercs.github.io/shorts-lab/`). Local `upload.py` works again.
 - ✅ **Story swarm created**: read Cloudflare "Famous DDoS attacks" page and wrote scripts **134–143** (terminal theme, Ava, +0%, ≤132 spoken words each):
   - 134 The Day the Internet Broke - The Dyn DNS Attack (STORY 2/5) — rewritten from 230 → 132 words (old render was cut at 59 s)
   - 135 The $100 Million Phishing Heist (STORY 1/5) — rewritten from 181 → 116 words
@@ -44,11 +49,11 @@ _Updated 2026-12-23 ~18:00 UTC (23:30 IST Wed)._
 - ✅ `upload.py`: added `is_story()` + todo sort so `#counter: STORY` scripts jump the upload queue ahead of the 082+ quick-tip batch (selection verified: next 6 = 134–139; then 140–143 + 082–083).
 - ✅ Garbled duplicate `133-the-100-million-phishing-heist.txt` deleted from scripts-text (its broken YT Short `d3hNuwES-yg` and IG post `17880926106587701` were live from 22 Dec).
 
-### In progress / pending (after the push in Next Step)
-- ⏳ Push (pending) of `scripts-text/134–143`, `scripts/upload.py`, `data/uploaded.json` (81), `data/instagram.json` (81), `CHECKPOINT.md`, `agent-swarm.html` → triggers cloud run ~40 min rendering 142 scripts and uploading **134–139** to YouTube (peak windows); IG step then mirrors any whose publishAt passed.
-- ⏳ Next daily cron (14:00 UTC) should upload **140–143 + 082–083** (story priority), then normal 6/day batch. 082–132 remain at 6/day.
-- ⏳ Manual cleanup by user (API tokens lack delete permission): old broken **133** YT Short `d3hNuwES-yg` + IG post `17880926106587701`; old truncated **134** YT Short `WwbPlxYI2Ms` + IG post `18100323569691856` (clean 134 re-upload is in this batch).
+### In progress / pending
+- ⏳ Quick-tip batch: **090–132** remain at 6/day. 084–089 are uploaded/scheduled for 25 Dec (084 `Uo1RSW6QJoU` 01:05Z, 085 `2_OdTbGWs2k` 02:45Z, 086 `K6uawb3IgOo` 06:55Z, 087 `GekI2_R1uHM` 08:00Z, 088 `3bVNePeihOI` 15:05Z, 089 `bOKm11sbqGs` 16:45Z) and not yet on IG — next daily cloud run (~14:00 UTC, delayed ~19:50Z) should mirror them and upload **090–095** in peak windows.
+- ⏳ Manual cleanup by user (API tokens lack delete permission): old broken **133** YT Short `d3hNuwES-yg` + IG post `17880926106587701`; old truncated **134** YT Short `WwbPlxYI2Ms` + IG post `18100323569691856` (clean 134 is now live `OKHpuhTLbPk` / IG `18446629348197319`).
 - ⏳ Pending user asks not yet done: trending audios (blocked by copyright), hyperframes motion graphics, Blender models from online (free-only until 24th; not started).
+- ⏳ This CHECKPOINT/agent-swarm update (safe paths, no workflow trigger) not yet committed/pushed.
 
 ## Changed Files
 - Local modified: `scripts/upload.py` (story queue priority), `data/uploaded.json` (81), `data/instagram.json` (81), `CHECKPOINT.md`, `agent-swarm.html`.
@@ -77,6 +82,6 @@ _Updated 2026-12-23 ~18:00 UTC (23:30 IST Wed)._
 - `data/uploaded.json` + `data/instagram.json` at origin `07f50ea` had 81/72; local worktree now has 81/81 (073–081 + 134 posted then 134 removed for clean re-upload).
 
 ## Exact Next Step
-1. `git add` + commit + push to master: `scripts-text/134–143`, `scripts/upload.py`, `data/uploaded.json`, `data/instagram.json`, `CHECKPOINT.md`, `agent-swarm.html` (this triggers a cloud run by design).
-2. Watch `gh run list --limit 5`; when push run finishes, verify upload log shows **134–139** uploaded to YouTube and state commit updated `uploaded.json` (~87 entries); `git fetch` + check origin state; `gh run view <id> --log` for any TTS/render error.
-3. Verify 135–139 speech not truncated (log durations ≤59 s), then update CHECKPOINT/agent-swarm (safe paths) and report to user: 10-script DDoS story swarm, 6 going live via cloud run, 4 queued for next run, manual deletion links for old broken 133/134.
+1. Commit + push this CHECKPOINT/agent-swarm update only (safe paths, no cloud-run trigger).
+2. Wait for the next daily cloud run (~14:00 UTC, typically starts ~19:50Z): verify it uploads **090–095**, mirrors **084–089** to IG once their publishAt passes, and pushes state; `git fetch` + update checkpoint.
+3. Remind user once more about deleting the 4 old broken posts (YT `d3hNuwES-yg`, YT `WwbPlxYI2Ms`, IG `17880926106587701`, IG `18100323569691856`).
