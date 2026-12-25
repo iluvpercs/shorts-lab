@@ -193,28 +193,31 @@ Machine-readable copy: `assets/photos/manifest.json`.
 
 # Music credits
 
-16 tracks in `assets/music/` (128 kbps MP3, cover art stripped). Manifest: `assets/music/manifest.json`.
+18 tracks in `assets/music/` (128 kbps MP3, metadata stripped). Manifest: `assets/music/manifest.json`.
 
-All tracks are by **Kevin MacLeod** (<https://incompetech.com>) and licensed **CC BY 4.0**
-(<https://creativecommons.org/licenses/by/4.0/>). Each rendered video picks one track deterministically
-(script number % track count, see `scripts/music_lib.py`), uses the highest-energy segment as a ducked
-background bed, and `scripts/upload.py` (`music_credit()`) can add the credit line.
+All tracks are from **Mixkit** (<https://mixkit.co/free-stock-music/>) and licensed under the
+**Mixkit Stock Music Free License** (<https://mixkit.co/license/#musicFree>): free for commercial and
+non-commercial use in YouTube videos and social-media video posts, no attribution required. Each rendered
+video picks one track deterministically (script number % track count, see `scripts/music_lib.py`) and uses
+the highest-energy segment as a ducked background bed.
 
-| File | Title | Length | BPM | Feel | License |
-|---|---|---|---|---|---|
-| `Basement Floor.mp3` | Basement Floor | 00:01:46 | 98 | Dark, Grooving, Suspenseful, Unnerving | CC BY 4.0 |
-| `Blue Scorpion.mp3` | Blue Scorpion | 00:03:18 | 130 | Aggressive, Dark, Intense | CC BY 4.0 |
-| `Brain Dance.mp3` | Brain Dance | 00:03:35 | 124 | Grooving, Driving | CC BY 4.0 |
-| `Club Diver.mp3` | Club Diver | 00:02:26 | 140 | Aggressive, Dark, Driving, Grooving, Intense, Unnerving | CC BY 4.0 |
-| `Cut and Dry.mp3` | Cut and Dry | 00:03:42 | 122 | Aggressive, Driving, Grooving | CC BY 4.0 |
-| `Cut and Run.mp3` | Cut and Run | 00:03:35 | 109 | Action, Aggressive, Driving, Intense | CC BY 4.0 |
-| `Go Cart - Drop Mix.mp3` | Go Cart - Drop Mix | 00:02:12 | 115 | Aggressive, Bright, Driving, Intense | CC BY 4.0 |
-| `In a Heartbeat.mp3` | In a Heartbeat | 00:03:38 | 130 | Aggressive, Unnerving, Action, Driving, Dark, Intense | CC BY 4.0 |
-| `Latin Industries.mp3` | Latin Industries | 00:03:21 | 122 | Aggressive, Driving, Grooving, Intense | CC BY 4.0 |
-| `Shiny Tech2.mp3` | Shiny Tech II | 00:03:43 | 138 | Driving, Action, Intense, Dark | CC BY 4.0 |
-| `The Way Out.mp3` | The Way Out | 00:02:53 | 128 | Driving, Action, Eerie, Dark | CC BY 4.0 |
-| `Rocket.mp3` | Rocket | 00:02:27 | 116 | Aggressive, Dark, Driving, Intense | CC BY 4.0 |
-| `Overriding Concern.mp3` | Overriding Concern | 00:03:03 | 120 | Driving, Action, Unnerving, Dark, Mysterious, Suspenseful | CC BY 4.0 |
-| `Pyro Flow.mp3` | Pyro Flow | 00:03:54 | 84 | Grooving, Driving | CC BY 4.0 |
-| `Galactic Rap.mp3` | Galactic Rap | 00:02:22 | 120 | Grooving, Mysterious, Relaxed | CC BY 4.0 |
-| `Jerry Five.mp3` | Jerry Five | 00:02:40 | 90 | Driving, Grooving, Relaxed | CC BY 4.0 |
+| File | Title | Artist | Length | BPM | Genre | Feel | License |
+|---|---|---|---|---|---|---|---|
+| `Head Bang.mp3` | Head Bang | Arulo | 01:37 | 98 | Trap | Hard, Aggressive, Driving trap | Mixkit Stock Music Free License |
+| `Need for speed.mp3` | Need for speed | Arulo | 01:37 | 94 | Trap | Fast, Driving, Energetic trap | Mixkit Stock Music Free License |
+| `Praise the Lord.mp3` | Praise the Lord | Arulo | 01:39 | 94 | Trap | Dark, Bouncy, Confident trap | Mixkit Stock Music Free License |
+| `Sparta.mp3` | Sparta | Arulo | 01:44 | 160 | Trap | Epic, Dark, Intense trap | Mixkit Stock Music Free License |
+| `Trap Hamza.mp3` | Trap Hamza | Arulo | 01:44 | 109 | Trap | Dark, Grooving, Modern trap | Mixkit Stock Music Free License |
+| `Greed.mp3` | Greed | Arulo | 01:36 | 109 | Trap | Dark, Moody, Driving trap | Mixkit Stock Music Free License |
+| `Waka Floka Type.mp3` | Waka Floka Type | Arulo | 01:43 | 87 | Trap | Hard, Bouncy, Modern trap | Mixkit Stock Music Free License |
+| `Acid Party.mp3` | Acid Party | Arulo | 01:40 | 162 | Trap | Dark, Acid, Driving trap | Mixkit Stock Music Free License |
+| `UK.mp3` | UK | Arulo | 01:42 | 140 | Trap | Dark UK grime/trap, Intense | Mixkit Stock Music Free License |
+| `Party.mp3` | Party | Arulo | 01:36 | 91 | Trap | Dark, Bouncy, Club trap | Mixkit Stock Music Free License |
+| `C.B.P.D.mp3` | C.B.P.D | Arulo | 01:39 | 97 | Hip Hop | Modern hip-hop beat, Confident | Mixkit Stock Music Free License |
+| `Thunder.mp3` | Thunder | Arulo | 01:41 | 95 | Hip Hop | Hard, Driving hip-hop/trap | Mixkit Stock Music Free License |
+| `Trapanomics.mp3` | Trapanomics | Arulo | 01:36 | 158 | Hip Hop | Dark, Moody, Driving trap | Mixkit Stock Music Free License |
+| `G Eazy NBA type.mp3` | G Eazy NBA type | Arulo | 01:44 | 130 | Hip Hop | Modern trap beat, Confident | Mixkit Stock Music Free License |
+| `Trap Electro Vibes.mp3` | Trap Electro Vibes | Alejandro Magaña (A. M.) | 01:55 | 92 | Electronic | Dark electro trap, Driving | Mixkit Stock Music Free License |
+| `Infected Mushroom Vibes.mp3` | Infected Mushroom Vibes | Alejandro Magaña (A. M.) | 01:30 | 145 | EDM | EDM, Dark, Aggressive | Mixkit Stock Music Free License |
+| `Techno Fest Vibes.mp3` | Techno Fest Vibes | Alejandro Magaña (A. M.) | 02:13 | 125 | EDM | EDM, Driving, Festival energy | Mixkit Stock Music Free License |
+| `Flopper.mp3` | Flopper | Michael Ramir C. | 01:52 | 167 | EDM | Dubstep/EDM, Heavy, Driving | Mixkit Stock Music Free License |

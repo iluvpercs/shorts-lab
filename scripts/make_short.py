@@ -365,7 +365,7 @@ def _lib_bed(ffmpeg: str, work: Path, seconds: float, seed: int) -> tuple[Path, 
         f"atrim=start={start:.3f}:duration={dur:.3f},asetpts=PTS-STARTPTS,"
         "aresample=48000,highpass=f=45,"
         "acompressor=threshold=-20dB:ratio=2.5:attack=15:release=250,"
-        "loudnorm=I=-20:TP=-1.5:LRA=8,aresample=48000,"
+        "loudnorm=I=-17:TP=-1.5:LRA=8,aresample=48000,"
         f"afade=t=in:st=0:d=0.15,afade=t=out:st={fade_out:.3f}:d=0.3"
     )
     r = subprocess.run(
@@ -408,13 +408,13 @@ def mix_music(ffmpeg: str, voice: Path, work: Path, seconds: float, seed: int,
     try:
         mix = work / "mix.wav"
         mvol = max(0.0, float(volume))
-        # Bed sits around -20 LUFS before ducking; sidechaincompress pulls it
-        # down ~6-8 dB while the narrator speaks (threshold 0.03 = -30 dBFS,
-        # ratio 6) so speech stays clear but the beat is clearly audible in gaps.
+        # Bed sits around -17 LUFS before ducking; sidechaincompress pulls it
+        # down ~5-7 dB while the narrator speaks (threshold 0.03 = -30 dBFS,
+        # ratio 5) so speech stays clear but the beat hits in the gaps.
         fc = (
             "[0:a]aresample=48000,volume=0.95,asplit=2[v1][vsc];"
             f"[1:a]aresample=48000,volume={mvol:.3f}[bed];"
-            "[bed][vsc]sidechaincompress=threshold=0.03:ratio=6:attack=15:release=350[duck];"
+            "[bed][vsc]sidechaincompress=threshold=0.03:ratio=5:attack=15:release=320[duck];"
             "[v1][duck]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.97:level=false[a]"
         )
         cmd = [ffmpeg, "-hide_banner", "-loglevel", "error", "-y",
@@ -541,7 +541,7 @@ def make_one(ffmpeg: str, script_path: Path, args) -> Path:
         if mixed is not None:
             track = mixed
             if info.get("mode") == "library":
-                print(f"· music bed: {info.get('title')} by {info.get('creator', 'Kevin MacLeod')} "
+                print(f"· music bed: {info.get('title')} by {info.get('creator', 'Mixkit')} "
                       "(audible background, ducked under voice)")
             else:
                 print(f"· music bed: synth #{seed} (ducked under voice)")

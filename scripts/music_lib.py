@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Curated background-music library + energy-peak segment picker.
 
-Tracks in assets/music/ are by Kevin MacLeod (incompetech.com), licensed
-CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Every rendered
-video records the pick in output/<stem>.music.json so upload.py can add the
-required credit line to the description automatically.
+Tracks in assets/music/ are modern trap / hip-hop / EDM beats from Mixkit
+(mixkit.co) under the Mixkit Stock Music Free License, which allows free
+commercial use in social-media videos and YouTube with no attribution
+required. Every rendered video records the pick in output/<stem>.music.json.
 """
 from __future__ import annotations
 
@@ -17,10 +17,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MUSIC_DIR = ROOT / "assets" / "music"
 MANIFEST = MUSIC_DIR / "manifest.json"
-DEFAULT_CREATOR = "Kevin MacLeod"
-DEFAULT_SOURCE = "incompetech.com"
-DEFAULT_LICENSE = "CC BY 4.0"
-DEFAULT_LICENSE_URL = "https://creativecommons.org/licenses/by/4.0/"
+DEFAULT_CREATOR = "Mixkit"
+DEFAULT_SOURCE = "mixkit.co"
+DEFAULT_LICENSE = "Mixkit Stock Music Free License"
+DEFAULT_LICENSE_URL = "https://mixkit.co/license/#musicFree"
 
 
 def load_library() -> list[dict]:

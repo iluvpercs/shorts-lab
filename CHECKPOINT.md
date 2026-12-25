@@ -1,11 +1,11 @@
 # CHECKPOINT.md
 
-_Updated 2026-12-25 ~05:55 UTC (11:25 IST Fri)._
+_Updated 2026-12-25 ~06:15 UTC (11:45 IST Fri)._
 
 ## Goal
 - Faceless YouTube Shorts channel **Geeky Dork Tech** (PC / Windows / phone / AI quick wins + narrative tech-story Shorts; chalk stickman + curated stock photos + neural TTS + yellow karaoke captions; themes: blueprint, magazine, scrapbook, terminal, neon).
 - 6 uploads/day inside the Shorts best-time windows (IST) via YouTube native `publishAt` scheduling, rendered in the cloud (GitHub Actions public repo `iluvpercs/shorts-lab`, master) with the local PC as second renderer.
-- Background music: licence-clean modern driving/dark tracks (Kevin MacLeod, CC BY 4.0), highest-energy segment, audible ducked background mix.
+- Background music: modern trap / hip-hop / EDM beats from Mixkit (Stock Music Free License, commercial use on YouTube/social OK, no attribution required), highest-energy segment, audible ducked background mix.
 - Every published YouTube Short mirrored automatically to Instagram Reels (`@geekydorktech`, `graph.facebook.com` v27.0, quota-aware).
 - New expansion: **narrative story Shorts "swarm"** based on famous cyber attacks (Cloudflare "Famous DDoS attacks" page) — scripts 134–143.
 - Swarm dashboard `agent-swarm.html` kept honest.
@@ -15,7 +15,7 @@ _Updated 2026-12-25 ~05:55 UTC (11:25 IST Fri)._
 - Never touch existing renders/uploads for 001–032; 033+ use new themes. Visuals: chalk stickman, blue reference photo panels, yellow karaoke captions fully inside margins (programmatic QA does NOT catch clipping → always eyeball contact sheets).
 - Photos: 20 keys, 125 curated photos; licence records in `assets/credits.md` + `assets/photos/manifest.json`.
 - **User request 19 Dec: do NOT append photo/music credit blocks to video descriptions or IG captions.** `upload.py script_meta()` writes only script description + hashtag line. Licence records remain in `assets/credits.md`.
-- Music: user wants cool/"popular" audio; copyrighted trending songs cannot be embedded (Content ID claims, IG mutes, public repo) → 16 licence-clean modern tracks in `assets/music/`.
+- Music (user 25 Dec: old Kevin MacLeod tracks are "slop", wants trending sound): copyrighted trending songs are NOT embedded (Content ID claims/blocks, IG mutes, strikes, public repo) → replaced library with 18 modern trap/hip-hop/EDM beats from Mixkit (free licence, no attribution). Real trending songs can only be attached legally in YouTube Studio Shorts audio picker / IG Reels in-app by hand.
 - Upload timing (IST): Mon–Thu 6–9, 12–14, 19–22; Fri 6–9, 12–14, 20–23; Sat–Sun 7–10, 12–15, 20–23; 2 per window = 6/day (`upload.py --peak-windows`).
 - Instagram: Unified Login token in `.env` (`IG_ACCESS_TOKEN`, `IG_USER_ID=17841442856126225`); quota 100/24h. Temp release upload needs `GITHUB_TOKEN`.
 - `CHECKPOINT.md` must exist with goal, requirements, task status, changed files, working commands, errors, exact next step; update after every stage.
@@ -26,7 +26,7 @@ _Updated 2026-12-25 ~05:55 UTC (11:25 IST Fri)._
 ## Task Status
 ### Done
 - ✅ Scripts **001–132** exist/validated; curated photo library; QA 132 videos 0 flagged.
-- ✅ Music library = 16 modern CC BY 4.0 Kevin MacLeod tracks (`assets/music/manifest.json`, `assets/credits.md`); test 085 "Cut and Run" −20.3 LUFS, peak −2.9 dBFS.
+- ✅ Music library replaced 25 Dec (user hated Kevin MacLeod "slop"): **18 modern trap/hip-hop/EDM beats** from Mixkit (`assets/music/`, 128 kbps, ~28 MB, manifest + README + `assets/credits.md` rebuilt). Tracks: Head Bang, Need for speed, Praise the Lord, Sparta, Trap Hamza, Greed, Waka Floka Type, Acid Party, UK, Party, C.B.P.D, Thunder, Trapanomics, G Eazy NBA type, Trap Electro Vibes, Infected Mushroom Vibes, Techno Fest Vibes, Flopper. Licence: Mixkit Stock Music Free License (free commercial/social/YouTube, no attribution). `music_lib.py` defaults + `make_short.py` bed loudness raised −20 → −17 LUFS, sidechain ratio 6 → 5, release 320 ms. Local test 090 with "Head Bang" (Arulo, trap): rendered 29.3 s, sidecar OK, mix mean −21.3 dB / peak −1.5 dBFS.
 - ✅ Credits removed from descriptions/captions (new uploads clean; existing 001–039 keep old credits/music, upload-only token cannot edit).
 - ✅ Cloud runs `50458048649` (040–045), `50477739932` (046–051), `50521756028` (052–057), `50661453753`, `50908971850`, `50990742625` (070–075; state recovered `813c08f`), **`51159622687` (success 22 Dec 20:17Z, 39m15s): uploaded 076–081** (`GF3IHgGToO8` 076, `OiiHoGhpYic` 077, `dhMp_59m-ow` 078, `3OLpW0KAaFg` 079, `SlU3FCdpcXs` 080, 081 = `pc-cleaner-apps`).
 - ✅ State verified at origin `12a2648`: **99 uploaded (001–089 + 134–143), 93 IG (001–083 + 134–143)**. Story batch landed:
@@ -50,16 +50,16 @@ _Updated 2026-12-25 ~05:55 UTC (11:25 IST Fri)._
 - ✅ Garbled duplicate `133-the-100-million-phishing-heist.txt` deleted from scripts-text (its broken YT Short `d3hNuwES-yg` and IG post `17880926106587701` were live from 22 Dec).
 
 ### In progress / pending
-- ⏳ Quick-tip batch: **090–132** remain at 6/day. 084–089 are uploaded/scheduled for 25 Dec (084 `Uo1RSW6QJoU` 01:05Z, 085 `2_OdTbGWs2k` 02:45Z, 086 `K6uawb3IgOo` 06:55Z, 087 `GekI2_R1uHM` 08:00Z, 088 `3bVNePeihOI` 15:05Z, 089 `bOKm11sbqGs` 16:45Z) and not yet on IG — next daily cloud run (~14:00 UTC, delayed ~19:50Z) should mirror them and upload **090–095** in peak windows.
-- ⏳ Manual cleanup by user (API tokens lack delete permission): old broken **133** YT Short `d3hNuwES-yg` + IG post `17880926106587701`; old truncated **134** YT Short `WwbPlxYI2Ms` + IG post `18100323569691856` (clean 134 is now live `OKHpuhTLbPk` / IG `18446629348197319`).
-- ⏳ Pending user asks not yet done: trending audios (blocked by copyright), hyperframes motion graphics, Blender models from online (free-only until 24th; not started).
-- ⏳ This CHECKPOINT/agent-swarm update (safe paths, no workflow trigger) not yet committed/pushed.
+- ⏳ Quick-tip batch: **090–132** remain at 6/day. 084–089 uploaded/scheduled for 25 Dec (084 `Uo1RSW6QJoU` 01:05Z, 085 `2_OdTbGWs2k` 02:45Z, 086 `K6uawb3IgOo` 06:55Z, 087 `GekI2_R1uHM` 08:00Z, 088 `3bVNePeihOI` 15:05Z, 089 `bOKm11sbqGs` 16:45Z); 084–089 not yet on IG.
+- ⏳ **Music-library push pending** (`scripts/music_lib.py`, `scripts/make_short.py`, `assets/music/**`, `assets/credits.md`, `CHECKPOINT.md`, `agent-swarm.html`): pushing `scripts/**.py` triggers a cloud run → renders all scripts with the new Mixkit trap/EDM library and uploads **090–095** in peak windows; daily cron (~14:00 UTC, usually starts ~19:50Z) then uploads **096–101** and mirrors **084–089** (plus 090–095 if their publishAt passed) to IG. Old 134–143 stay on the old Kevin MacLeod bed (already live; cannot audio-swap via API).
+- ⏳ Manual cleanup by user (API tokens lack delete permission): old broken **133** YT Short `d3hNuwES-yg` (still live) + IG post `17880926106587701`; old truncated **134** IG post `18100323569691856`. Old YT `WwbPlxYI2Ms` confirmed deleted (oEmbed 404).
+- ⏳ Known blemish: clean Dyn 134 `OKHpuhTLbPk` is 59.0 s and cuts the final footer ("forget about" + "Follow for more"); story content complete. Optional re-do if user asks.
+- ⏳ Pending user asks not yet done: real trending songs (refused — copyright; in-app Studio/IG audio attach only), hyperframes motion graphics, Blender models from online (free-only; not started).
 
 ## Changed Files
-- Local modified: `scripts/upload.py` (story queue priority), `data/uploaded.json` (81), `data/instagram.json` (81), `CHECKPOINT.md`, `agent-swarm.html`.
-- New scripts: `scripts-text/134-the-dyn-ddos-attack.txt` (rewritten), `135-the-100-million-phishing-heist.txt` (rewritten), `136-github-memcached-ddos.txt`, `137-spamhaus-ddos.txt`, `138-aisuru-29-tbps-attack.txt`, `139-mafiaboy-ddos.txt`, `140-estonia-cyber-war.txt`, `141-google-398m-rps-rapid-reset.txt`, `142-azure-3-47-tbps-attack.txt`, `143-github-2015-ddos.txt`.
-- Deleted: `scripts-text/133-the-100-million-phishing-heist.txt` (broken word-escape duplicate; never committed).
-- Temp helpers (not in repo): `%TEMP%\opencode\ig_runner.py`, `ig_delete_old.py`, `count_words.py`, `fix_states_134.py`, `clean_133.py`, `check_133_134.py`, `inspect_ig.py`.
+- Modified (this push): `scripts/music_lib.py` (Mixkit defaults/docstring), `scripts/make_short.py` (−17 LUFS bed, duck ratio 5, release 320 ms, Mixkit fallback label), `assets/music/manifest.json`, `assets/music/README.md`, `assets/credits.md` (music section), `CHECKPOINT.md`, `agent-swarm.html`.
+- Music files: deleted 16 old Kevin MacLeod MP3s; added 18 Mixkit MP3s (`Head Bang.mp3`, `Need for speed.mp3`, `Praise the Lord.mp3`, `Sparta.mp3`, `Trap Hamza.mp3`, `Greed.mp3`, `Waka Floka Type.mp3`, `Acid Party.mp3`, `UK.mp3`, `Party.mp3`, `C.B.P.D.mp3`, `Thunder.mp3`, `Trapanomics.mp3`, `G Eazy NBA type.mp3`, `Trap Electro Vibes.mp3`, `Infected Mushroom Vibes.mp3`, `Techno Fest Vibes.mp3`, `Flopper.mp3`).
+- Temp helpers (not in repo): `%TEMP%\opencode\mixkit_download.py`, `build_music_lib.py`, `update_music_credits.py`, `mixkit_license3.py`, `mixkit_candidates\` (raw 256k downloads + items.json), `ig_runner.py`, `count_words.py`, `yt_live.py`.
 
 ## Working Commands (tested)
 - Render one: `python scripts/make_short.py scripts-text/<file>.txt --caps karaoke` (check printed duration ≤59.0s; verify SRT end time vs mp4 duration)
@@ -71,7 +71,8 @@ _Updated 2026-12-25 ~05:55 UTC (11:25 IST Fri)._
 - YouTube API delete attempt: blocked (token scope/permission); IG DELETE media returned `(#10) Insufficient permissions`.
 
 ## Errors / Notes
-- **Local YouTube refresh token is dead**: `Token refresh failed (400): invalid_grant — Token has been expired or revoked`. Local `upload.py` cannot upload; cloud run still uploads (secrets in GitHub Actions worked 22 Dec 20:51Z). If cloud later fails too, re-run `scripts/youtube_auth.py` (interactive browser) and update `.env` + GitHub secret `YOUTUBE_REFRESH_TOKEN`.
+- YouTube OAuth fixed 23 Dec (new refresh token in `.env` + GitHub secret; OAuth app now In production → tokens no longer expire after 7 days). Do not print `.env`.
+- Music licence verified from Mixkit modal endpoint `https://mixkit.co/license/modal/musicFree/`: allowed in YouTube videos / social video posts / podcasts / ads, commercial + non-commercial, no attribution; not allowed in CDs/DVDs, TV/radio, video games, standalone redistribution/remix, or Content ID registration. Photos with CC BY 4.0 in `assets/photos/manifest.json` are photos only, unrelated.
 - **59 s truncation bug**: `make_short.py` line 518 `dur = min(dur, args.max_seconds)` cuts audio but not SRT; 230-word 134 had SRT ending 01:36 vs mp4 59.0 s; 181-word 135 ended 01:21. Keep stories ≤ ~132 spoken words.
 - Broken 133 came from PowerShell double-quoted heredoc eating `$100` and writing `\`; never write `$`-containing scripts via shell strings — use the write tool.
 - 133/134 old broken YT/IG posts cannot be deleted by current tokens; user must delete manually (links above).
@@ -82,6 +83,7 @@ _Updated 2026-12-25 ~05:55 UTC (11:25 IST Fri)._
 - `data/uploaded.json` + `data/instagram.json` at origin `07f50ea` had 81/72; local worktree now has 81/81 (073–081 + 134 posted then 134 removed for clean re-upload).
 
 ## Exact Next Step
-1. Commit + push this CHECKPOINT/agent-swarm update only (safe paths, no cloud-run trigger).
-2. Wait for the next daily cloud run (~14:00 UTC, typically starts ~19:50Z): verify it uploads **090–095**, mirrors **084–089** to IG once their publishAt passes, and pushes state; `git fetch` + update checkpoint.
-3. Remind user once more about deleting the 4 old broken posts (YT `d3hNuwES-yg`, YT `WwbPlxYI2Ms`, IG `17880926106587701`, IG `18100323569691856`).
+1. `git add -A` + commit + push to master the new music library + `scripts/music_lib.py` + `scripts/make_short.py` + `assets/credits.md` + CHECKPOINT + agent-swarm (push of `scripts/**.py` intentionally triggers a cloud run).
+2. Watch `gh run list --limit 5`: confirm the push run renders with Mixkit tracks (log lines `music bed: <title> by <artist>`) and uploads **090–095**; verify state commit; then wait for the ~14:00 UTC cron run to upload **096–101** and mirror **084–089** (+ 090–095 if published) to IG. Update CHECKPOINT.
+3. Tell user: copyrighted trending songs are not embedded (claims/blocks/strikes); new library = 18 modern trap/hip-hop/EDM beats, live from 090–095; real trending sound can only be added by hand in YouTube Studio Shorts audio picker / IG Reels in-app; old 134–143 still carry the old bed unless re-uploaded.
+4. Still pending user asks: hyperframes motion graphics, Blender models (free-only).
