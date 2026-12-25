@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
 """Curated background-music library + energy-peak segment picker.
 
-Tracks in assets/music/ are soothing modern mellow pop / dream pop / indie-pop
-/ lo-fi / chillout tracks from Mixkit (mixkit.co) under the Mixkit Stock Music
-Free License, which allows free commercial use in social-media videos and
-YouTube with no attribution required. Every rendered video records the pick in
-output/<stem>.music.json.
+Tracks in assets/music/ are mellow melodic-house / dance-pop / future-bass
+tracks by well-known NCS artists (Alan Walker, Cartoon, Tobu, Elektronomia,
+Unknown Brain, Diviners, Culture Code, Janji, JJD, 32Stitches) from ncs.io.
+NCS music is free for independent creators to use in their videos (AI voices
+allowed, monetisation allowed) as long as the track is credited and, on Shorts
+/ Instagram, @nocopyrightsounds and #ncs are tagged. Every rendered video
+records the pick in output/<stem>.music.json and upload.py appends the credit
+line to the description/caption automatically.
 """
 from __future__ import annotations
 
@@ -18,10 +21,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MUSIC_DIR = ROOT / "assets" / "music"
 MANIFEST = MUSIC_DIR / "manifest.json"
-DEFAULT_CREATOR = "Mixkit"
-DEFAULT_SOURCE = "mixkit.co"
-DEFAULT_LICENSE = "Mixkit Stock Music Free License"
-DEFAULT_LICENSE_URL = "https://mixkit.co/license/#musicFree"
+DEFAULT_CREATOR = "NCS"
+DEFAULT_SOURCE = "ncs.io"
+DEFAULT_LICENSE = "NCS Usage Policy"
+DEFAULT_LICENSE_URL = "https://ncs.io/usage-policy"
 
 
 def load_library() -> list[dict]:
@@ -52,6 +55,10 @@ def pick(seed: int) -> dict | None:
 def credit(entry: dict | None) -> str:
     if not entry:
         return ""
+    line = entry.get("credit")
+    if line:
+        # NCS Shorts / Instagram credit requirement: artist + track + tag + hashtag
+        return f"Music: {line} @nocopyrightsounds #ncs"
     return (
         f'Music: "{entry.get("title", "")}" by {entry.get("creator", DEFAULT_CREATOR)} '
         f'({entry.get("source", DEFAULT_SOURCE)}) - {entry.get("license", DEFAULT_LICENSE)} '

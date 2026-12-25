@@ -193,31 +193,32 @@ Machine-readable copy: `assets/photos/manifest.json`.
 
 # Music credits
 
-18 tracks in `assets/music/` (128 kbps MP3, metadata stripped). Manifest: `assets/music/manifest.json`.
+18 tracks in `assets/music/` (128 kbps MP3, metadata + cover art stripped). Manifest: `assets/music/manifest.json`.
 
-All tracks are from **Mixkit** (<https://mixkit.co/free-stock-music/>) and licensed under the
-**Mixkit Stock Music Free License** (<https://mixkit.co/license/#musicFree>): free for commercial and
-non-commercial use in YouTube videos and social-media video posts, no attribution required. Each rendered
-video picks one track deterministically (script number % track count, see `scripts/music_lib.py`) and uses
-the highest-energy segment as a ducked background bed.
+All tracks are from **NCS (NoCopyrightSounds)** (<https://ncs.io>) and used under the **NCS Usage Policy**
+(<https://ncs.io/usage-policy>): free for independent creators to use in their videos (AI voices and ad
+revenue allowed) provided the artist and track are credited and Shorts / Instagram posts tag `@nocopyrightsounds`
+and `#ncs`. `scripts/upload.py` appends that credit line automatically to descriptions and captions.
+Each rendered video picks one track deterministically (script number % track count, see `scripts/music_lib.py`)
+and uses the highest-energy segment as a soft ducked background bed.
 
-| File | Title | Artist | Length | BPM | Genre | Feel | License |
-|---|---|---|---|---|---|---|---|
-| `Slow Pop.mp3` | Slow Pop | Arulo | 01:37 | 98 | Dream Pop | Mellow dream-pop, Soft, Soothing | Mixkit Stock Music Free License |
-| `Lo-Fi 02.mp3` | Lo-Fi 02 | Lily J | 01:38 | 82 | Chillout | Chill lo-fi beat, Warm, Relaxed | Mixkit Stock Music Free License |
-| `Sleepy Cat.mp3` | Sleepy Cat | Alejandro Magaña (A. M.) | 01:59 | 133 | Chillout | Chillout, Soft, Dreamy | Mixkit Stock Music Free License |
-| `Serene View.mp3` | Serene View | Arulo | 01:53 | 78 | Chillout | Chillout, Serene, Warm | Mixkit Stock Music Free License |
-| `Digital Clouds.mp3` | Digital Clouds | Alejandro Magaña (A. M.) | 01:41 | 128 | Chillout | Chillout, Airy, Calm | Mixkit Stock Music Free License |
-| `Hazy After Hours.mp3` | Hazy After Hours | Alejandro Magaña (A. M.) | 02:07 | 122 | Electronica | Mellow electronica, Smooth, Late-night | Mixkit Stock Music Free License |
-| `Lo-Fi 01.mp3` | Lo-Fi 01 | Lily J | 01:42 | 100 | Electronica | Lo-fi, Soft, Grooving | Mixkit Stock Music Free License |
-| `Lo-Fi 03.mp3` | Lo-Fi 03 | Lily J | 01:53 | 94 | Lounge | Chill lo-fi lounge, Smooth, Relaxed | Mixkit Stock Music Free License |
-| `Sweet September.mp3` | Sweet September | Arulo | 01:38 | 77 | Hip Hop | Mellow lo-fi hip-hop, Warm, Easy | Mixkit Stock Music Free License |
-| `Thinking About You.mp3` | Thinking About You | Arulo | 01:58 | 140 | Chillout | Chillout, Soft, Romantic | Mixkit Stock Music Free License |
-| `Day Dreamin' with U.mp3` | Day Dreamin' with U | Michael Ramir C. | 01:58 | 80 | Chillout | Chillout, Dreamy, Gentle | Mixkit Stock Music Free License |
-| `Slow Walk.mp3` | Slow Walk | Michael Ramir C. | 01:42 | 120 | Chillout | Chillout, Smooth, Easy | Mixkit Stock Music Free License |
-| `These Nights.mp3` | These Nights | Ahjay Stelino | 01:40 | 133 | Chillout | Downtempo chillout, Warm, Soft | Mixkit Stock Music Free License |
-| `Coffee or Tea.mp3` | Coffee or Tea | Michael Ramir C. | 02:04 | 105 | Electronica | Mellow electronica, Calm, Smooth | Mixkit Stock Music Free License |
-| `Loving You Is Easy.mp3` | Loving You Is Easy | Michael Ramir C. | 01:55 | 111 | Dream Pop | Dream pop, Soft, Warm | Mixkit Stock Music Free License |
-| `Angel on Earth.mp3` | Angel on Earth | Michael Ramir C. | 01:49 | 97 | Dream Pop | Dream pop, Gentle, Soothing | Mixkit Stock Music Free License |
-| `Delayed Flight.mp3` | Delayed Flight | Michael Ramir C. | 01:39 | 113 | Indie Pop | Mellow indie-pop, Smooth, Laid-back | Mixkit Stock Music Free License |
-| `Reaching Out.mp3` | Reaching Out | Michael Ramir C. | 01:44 | 76 | Indie Pop | Mellow indie-pop, Warm, Uplifting-soft | Mixkit Stock Music Free License |
+| File | Title | Artist | Version | Length | BPM | Genre | Feel | Credit line | Track page |
+|---|---|---|---|---|---|---|---|---|---|
+| `Dreamer.mp3` | Dreamer | Alan Walker | original | 02:35 | 122 | House | Dreamy, Happy, Floating, Sentimental | Alan Walker - Dreamer [NCS Release] | <https://ncs.io/dreamer> |
+| `On & On.mp3` | On & On (feat. Daniel Levi) | Cartoon, Jéja, Daniel Levi | original | 03:27 | 88 | Dance-Pop | Floating, Romantic, Dreamy | Cartoon, Jéja - On & On (feat. Daniel Levi) [NCS Release] | <https://ncs.io/onandon> |
+| `Back To You.mp3` | Back To You (Instrumental) | Tobu | instrumental | 03:27 | 101 | Melodic House | Sentimental, Happy, Epic, Elegant | Tobu - Back To You [NCS Release] | <https://ncs.io/backtoyou> |
+| `Lost.mp3` | Lost | Tobu | original | 03:01 | 129 | House | Happy, Epic, Melodic | Tobu - Lost [NCS10 Release] | <https://ncs.io/tlost> |
+| `Memory Lane.mp3` | Memory Lane | Tobu | original | 04:02 | 116 | Progressive House | Glamorous, Happy, Sentimental | Tobu - Memory Lane [NCS Release] | <https://ncs.io/memorylane> |
+| `Live Your Life.mp3` | Live Your Life | Tobu | original | 03:02 | 106 | Futurepop | Dreamy, Romantic, Floating | Tobu - Live Your Life [NCS Release] | <https://ncs.io/liveyourlife> |
+| `If I Disappear.mp3` | If I Disappear (Instrumental) | Tobu, Tom Mårtensson | instrumental | 03:28 | 121 | Melodic House | Happy, Hopeful, Euphoric, Glamorous | Tobu - If I Disappear (ft. Tom Mårtensson) [NCS Release] | <https://ncs.io/ifidisappear> |
+| `Elektronomia Memory.mp3` | Memory | Elektronomia, RUD | original | 04:15 | 108 | House | Hopeful, Mysterious, Dreamy | Elektronomia & RUD - Memory [NCS Release] | <https://ncs.io/memory> |
+| `Summersong 2018.mp3` | Summersong 2018 | Elektronomia | original | 03:46 | 101 | Melodic House | Floating, Happy, Dreamy, Epic | Elektronomia - Summersong 2018 [NCS Release] | <https://ncs.io/summersong> |
+| `Sky High.mp3` | Sky High | Elektronomia | original | 03:56 | 129 | Melodic House | Suspense, Mysterious, Happy, Dreamy | Elektronomia - Sky High [NCS Release] | <https://ncs.io/skyhigh> |
+| `Dancing On The Moon.mp3` | Dancing On The Moon (ft. Luke Burr) | Unknown Brain, Luke Burr | original | 03:40 | 92 | Future Bass | Sentimental, Glamorous, Romantic | Unknown Brain - Dancing On The Moon (ft. Luke Burr) [NCS Release] | <https://ncs.io/dotm> |
+| `Say Goodbye.mp3` | Say Goodbye (Instrumental) | Unknown Brain, Marvin Divine | instrumental | 03:50 | 86 | Future Trap | Elegant, Melodic, Sad | Unknown Brain - Say Goodbye (ft. Marvin Divine) [NCS Release] | <https://ncs.io/saygoodbye> |
+| `Slow.mp3` | Slow | Diviners, RIELL | original | 03:08 | 94 | Tropical House | Romantic, Happy, Floating, Smooth | Diviners X Riell - Slow [NCS Release] | <https://ncs.io/slow> |
+| `Savannah.mp3` | Savannah (Instrumental) | Diviners, Philly K | instrumental | 03:27 | 106 | Tropical House | Floating, Happy, Relaxing, Hopeful | Diviners - Savannah (feat. Philly K) [NCS Release] | <https://ncs.io/savannah> |
+| `Make Me Move.mp3` | Make Me Move (Instrumental) | Culture Code, KARRA | instrumental | 03:17 | 95 | Future Bass | Elegant, Epic, Glamorous, Romantic | Culture Code - Make Me Move (feat. Karra) [NCS Release] | <https://ncs.io/makememove> |
+| `A New Adventure.mp3` | A New Adventure (Instrumental) | JJD, Molly Ann | instrumental | 03:22 | 90 | Future Bass | Elegant, Mysterious, Soft-heavy | JJD - A New Adventure (feat. Molly Ann) [NCS10 Release] | <https://ncs.io/anewadventure> |
+| `Call My Name.mp3` | Call My Name (Instrumental) | Janji, Robbie Hutton | instrumental | 02:53 | 123 | Dance-Pop | Euphoric, Epic, Hopeful, Sentimental | Janji, Robbie Hutton - Call My Name [NCS Release] | <https://ncs.io/callmyname> |
+| `Freedom.mp3` | Freedom (Instrumental) | 32Stitches, CHENDA, Harley Bird | instrumental | 03:44 | 86 | Trap | Dreamy, Happy, Soft-dark | 32Stitches & CHENDA, Harley Bird - Freedom [NCS Release] | <https://ncs.io/32sfreedom> |
