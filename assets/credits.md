@@ -203,21 +203,21 @@ the highest-energy segment as a ducked background bed.
 
 | File | Title | Artist | Length | BPM | Genre | Feel | License |
 |---|---|---|---|---|---|---|---|
-| `Head Bang.mp3` | Head Bang | Arulo | 01:37 | 98 | Trap | Hard, Aggressive, Driving trap | Mixkit Stock Music Free License |
-| `Need for speed.mp3` | Need for speed | Arulo | 01:37 | 94 | Trap | Fast, Driving, Energetic trap | Mixkit Stock Music Free License |
-| `Praise the Lord.mp3` | Praise the Lord | Arulo | 01:39 | 94 | Trap | Dark, Bouncy, Confident trap | Mixkit Stock Music Free License |
-| `Sparta.mp3` | Sparta | Arulo | 01:44 | 160 | Trap | Epic, Dark, Intense trap | Mixkit Stock Music Free License |
-| `Trap Hamza.mp3` | Trap Hamza | Arulo | 01:44 | 109 | Trap | Dark, Grooving, Modern trap | Mixkit Stock Music Free License |
-| `Greed.mp3` | Greed | Arulo | 01:36 | 109 | Trap | Dark, Moody, Driving trap | Mixkit Stock Music Free License |
-| `Waka Floka Type.mp3` | Waka Floka Type | Arulo | 01:43 | 87 | Trap | Hard, Bouncy, Modern trap | Mixkit Stock Music Free License |
-| `Acid Party.mp3` | Acid Party | Arulo | 01:40 | 162 | Trap | Dark, Acid, Driving trap | Mixkit Stock Music Free License |
-| `UK.mp3` | UK | Arulo | 01:42 | 140 | Trap | Dark UK grime/trap, Intense | Mixkit Stock Music Free License |
-| `Party.mp3` | Party | Arulo | 01:36 | 91 | Trap | Dark, Bouncy, Club trap | Mixkit Stock Music Free License |
-| `C.B.P.D.mp3` | C.B.P.D | Arulo | 01:39 | 97 | Hip Hop | Modern hip-hop beat, Confident | Mixkit Stock Music Free License |
-| `Thunder.mp3` | Thunder | Arulo | 01:41 | 95 | Hip Hop | Hard, Driving hip-hop/trap | Mixkit Stock Music Free License |
-| `Trapanomics.mp3` | Trapanomics | Arulo | 01:36 | 158 | Hip Hop | Dark, Moody, Driving trap | Mixkit Stock Music Free License |
-| `G Eazy NBA type.mp3` | G Eazy NBA type | Arulo | 01:44 | 130 | Hip Hop | Modern trap beat, Confident | Mixkit Stock Music Free License |
-| `Trap Electro Vibes.mp3` | Trap Electro Vibes | Alejandro Magaña (A. M.) | 01:55 | 92 | Electronic | Dark electro trap, Driving | Mixkit Stock Music Free License |
-| `Infected Mushroom Vibes.mp3` | Infected Mushroom Vibes | Alejandro Magaña (A. M.) | 01:30 | 145 | EDM | EDM, Dark, Aggressive | Mixkit Stock Music Free License |
-| `Techno Fest Vibes.mp3` | Techno Fest Vibes | Alejandro Magaña (A. M.) | 02:13 | 125 | EDM | EDM, Driving, Festival energy | Mixkit Stock Music Free License |
-| `Flopper.mp3` | Flopper | Michael Ramir C. | 01:52 | 167 | EDM | Dubstep/EDM, Heavy, Driving | Mixkit Stock Music Free License |
+| `Slow Pop.mp3` | Slow Pop | Arulo | 01:37 | 98 | Dream Pop | Mellow dream-pop, Soft, Soothing | Mixkit Stock Music Free License |
+| `Lo-Fi 02.mp3` | Lo-Fi 02 | Lily J | 01:38 | 82 | Chillout | Chill lo-fi beat, Warm, Relaxed | Mixkit Stock Music Free License |
+| `Sleepy Cat.mp3` | Sleepy Cat | Alejandro Magaña (A. M.) | 01:59 | 133 | Chillout | Chillout, Soft, Dreamy | Mixkit Stock Music Free License |
+| `Serene View.mp3` | Serene View | Arulo | 01:53 | 78 | Chillout | Chillout, Serene, Warm | Mixkit Stock Music Free License |
+| `Digital Clouds.mp3` | Digital Clouds | Alejandro Magaña (A. M.) | 01:41 | 128 | Chillout | Chillout, Airy, Calm | Mixkit Stock Music Free License |
+| `Hazy After Hours.mp3` | Hazy After Hours | Alejandro Magaña (A. M.) | 02:07 | 122 | Electronica | Mellow electronica, Smooth, Late-night | Mixkit Stock Music Free License |
+| `Lo-Fi 01.mp3` | Lo-Fi 01 | Lily J | 01:42 | 100 | Electronica | Lo-fi, Soft, Grooving | Mixkit Stock Music Free License |
+| `Lo-Fi 03.mp3` | Lo-Fi 03 | Lily J | 01:53 | 94 | Lounge | Chill lo-fi lounge, Smooth, Relaxed | Mixkit Stock Music Free License |
+| `Sweet September.mp3` | Sweet September | Arulo | 01:38 | 77 | Hip Hop | Mellow lo-fi hip-hop, Warm, Easy | Mixkit Stock Music Free License |
+| `Thinking About You.mp3` | Thinking About You | Arulo | 01:58 | 140 | Chillout | Chillout, Soft, Romantic | Mixkit Stock Music Free License |
+| `Day Dreamin' with U.mp3` | Day Dreamin' with U | Michael Ramir C. | 01:58 | 80 | Chillout | Chillout, Dreamy, Gentle | Mixkit Stock Music Free License |
+| `Slow Walk.mp3` | Slow Walk | Michael Ramir C. | 01:42 | 120 | Chillout | Chillout, Smooth, Easy | Mixkit Stock Music Free License |
+| `These Nights.mp3` | These Nights | Ahjay Stelino | 01:40 | 133 | Chillout | Downtempo chillout, Warm, Soft | Mixkit Stock Music Free License |
+| `Coffee or Tea.mp3` | Coffee or Tea | Michael Ramir C. | 02:04 | 105 | Electronica | Mellow electronica, Calm, Smooth | Mixkit Stock Music Free License |
+| `Loving You Is Easy.mp3` | Loving You Is Easy | Michael Ramir C. | 01:55 | 111 | Dream Pop | Dream pop, Soft, Warm | Mixkit Stock Music Free License |
+| `Angel on Earth.mp3` | Angel on Earth | Michael Ramir C. | 01:49 | 97 | Dream Pop | Dream pop, Gentle, Soothing | Mixkit Stock Music Free License |
+| `Delayed Flight.mp3` | Delayed Flight | Michael Ramir C. | 01:39 | 113 | Indie Pop | Mellow indie-pop, Smooth, Laid-back | Mixkit Stock Music Free License |
+| `Reaching Out.mp3` | Reaching Out | Michael Ramir C. | 01:44 | 76 | Indie Pop | Mellow indie-pop, Warm, Uplifting-soft | Mixkit Stock Music Free License |

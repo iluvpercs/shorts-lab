@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Curated background-music library + energy-peak segment picker.
 
-Tracks in assets/music/ are modern trap / hip-hop / EDM beats from Mixkit
-(mixkit.co) under the Mixkit Stock Music Free License, which allows free
-commercial use in social-media videos and YouTube with no attribution
-required. Every rendered video records the pick in output/<stem>.music.json.
+Tracks in assets/music/ are soothing modern mellow pop / dream pop / indie-pop
+/ lo-fi / chillout tracks from Mixkit (mixkit.co) under the Mixkit Stock Music
+Free License, which allows free commercial use in social-media videos and
+YouTube with no attribution required. Every rendered video records the pick in
+output/<stem>.music.json.
 """
 from __future__ import annotations
 
