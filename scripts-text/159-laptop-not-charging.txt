@@ -1,0 +1,5 @@
+#title: Laptop Plugged In but Not Charging? Check This First
+#counter: CHARGE 1/3
+#desc: Fix a laptop that is plugged in but not charging by testing the charger and port, running the power troubleshooter, and checking battery wear. Follow for more laptop fixes.
+#tags: laptop not charging, laptop charging fix, battery not charging, laptop battery, powercfg battery report, usb c charging, laptop charger, windows 11 tips, laptop fixes, power troubleshooter, battery health, tech tips
+Plugged in, but not charging? One. Try another outlet, inspect the cable and brick for damage, and use your laptop maker's charger with the right wattage. Two. Inspect the charging port for damage. On USB-C, use a Power Delivery charger and a port rated for charging, not a weak phone brick. Three. Run the Windows power troubleshooter, then type powercfg /batteryreport in Terminal and compare design capacity with full charge capacity to spot wear. Four. If the battery is removable, unplug, remove it, hold the power button for fifteen seconds, then reseat it. Follow for more laptop fixes.

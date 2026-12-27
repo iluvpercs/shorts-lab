@@ -1,0 +1,30 @@
+#title: Stuxnet: The Virus That Broke a Nuclear Plant
+#counter: STORY 4/5
+#desc: Iran's nuclear plant was air-gapped. So how did a worm destroy around 1,000 centrifuges? Stuxnet lied to the operators while it worked.
+#tags: cybersecurity, stuxnet, nuclear, iran, malware, worm, zero day, scada, cyberwar, tech story
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (tense synth)
+June 2010. Researchers uncover a worm unlike anything seen before.
+Its target is not banks or websites. It is Iran's Natanz nuclear plant.
+
+Natanz is air-gapped, cut off from the internet.
+So the worm crosses the gap on infected USB drives.
+It uses four Windows zero-days and certificates signed with stolen Realtek and JMicron keys to hide.
+It waits for Siemens control systems and gas centrifuges.
+Then it spins them to sabotage speeds while showing operators normal readings.
+
+Around 1,000 centrifuges are destroyed.
+Later reports tie it to Operation Olympic Games, a US-Israel mission.
+
+The lesson:
+An air gap is only as strong as the people around it.
+Stuxnet changed cyberwar. Code can now break physical machines.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #stuxnet #nuclear

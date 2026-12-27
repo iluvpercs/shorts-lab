@@ -1,0 +1,26 @@
+#title: Colonial Pipeline: One Password Shut Down US Fuel
+#counter: STORY 3/5
+#desc: One leaked VPN password shut down a 5,500-mile fuel pipeline and emptied gas stations across the US Southeast. Here is what happened in May 2021.
+#tags: cybersecurity, colonial pipeline, ransomware, darkside, vpn, mfa, critical infrastructure, gas shortage, tech story, cyber attack
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+May 2021. One leaked password shuts down a fuel pipeline for the East Coast.
+The company is Colonial Pipeline. One compromised VPN password. No multi-factor authentication.
+The DarkSide gang got in, stole 100 gigabytes of data, and locked the billing systems.
+Colonial shut down all 5,500 miles of pipeline as a precaution.
+Panic buying emptied gas stations across the Southeast. In Washington, D.C., 87 percent of stations ran dry.
+Within hours, Colonial paid 75 bitcoin, about $4.4 million, for a decryption tool.
+It was too slow. Backups did more.
+The DOJ later recovered 63.7 bitcoin, worth about $2.3 million.
+
+The lesson:
+One password without MFA can take down critical infrastructure.
+Turn on MFA everywhere, especially on forgotten accounts.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #ransomware #colonialpipeline

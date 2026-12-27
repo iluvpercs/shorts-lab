@@ -1,0 +1,33 @@
+#title: The Cyberattack That Turned Off the Lights in Ukraine
+#counter: STORY 5/5
+#desc: On December 23, 2015, hackers opened circuit breakers in Ukraine and locked operators out. It was the first confirmed hack to take down a power grid.
+#tags: cybersecurity, ukraine, power grid, blackenergy, scada, critical infrastructure, sandworm, russia, cyberattack, tech story
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+December 23, 2015. The lights went out in western Ukraine.
+
+Three regional power companies were hit. About 230,000 people lost power for up to six hours.
+
+Malicious Word attachments in spear-phishing emails installed BlackEnergy malware.
+
+Attackers mapped the grid, stole VPN credentials, and reached the control systems.
+
+Then they opened circuit breakers remotely.
+
+One operator watched his cursor move on its own. Then he was locked out.
+
+They disabled backup power, wiped machines with KillDisk, and flooded call centers with bogus calls.
+
+It was the first confirmed cyberattack to take down a power grid, widely attributed to Russia.
+
+The lesson:
+The weakest point in a power grid can be an inbox.
+A firewall cannot stop stolen credentials.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #ukraine #powergrid

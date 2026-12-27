@@ -134,8 +134,13 @@ def script_meta(mp4_name):
                 continue
             if not s.startswith("#") and s:
                 body.append(s)
-    title = meta.get("title") or re.sub(r"^\d+-", "", mp4_name).replace("-", " ").title()
-    title = title[:95]
+    title = (meta.get("title") or re.sub(r"^\d+-", "", mp4_name).replace("-", " ").title()).strip()
+    # Tested-for-Creators 3,098-Short study: titles WITH a hashtag did ~5% better.
+    # YouTube's title limit is 100 chars, so make room for " #shorts" before trimming.
+    if "#" not in title:
+        suffix = " #shorts"
+        title = title[: 100 - len(suffix)].rstrip() + suffix
+    title = title[:100]
     desc = meta.get("desc") or " ".join(body)
     # YouTube rejects `<` and `>` in descriptions (invalidDescription); use arrows instead.
     desc = desc.replace(">", "→").replace("<", "←")
@@ -149,7 +154,13 @@ def script_meta(mp4_name):
 
 
 def is_story(mp4_name: str) -> bool:
-    """Story pieces carry '#counter: STORY x/y' and jump the upload queue."""
+    """Story pieces carry '#counter: STORY x/y'. They go LAST in the queue.
+
+    Channel data (Dec 2026): the 10 terminal-theme story Shorts (134-143) got
+    0-10 views each (median 1.5) while classic-look quick tips reached 113-913.
+    The 3,098-Short study agrees: famous stories everyone already knows flop.
+    So stories stay in the backlog and never jump ahead of the quick tips.
+    """
     txt = TXT / (mp4_name + ".txt")
     if not txt.exists():
         return False
@@ -313,8 +324,9 @@ def main():
         files = [f for f in files if f.stem in wanted or f.name in wanted]
 
     todo = [f for f in files if f.name not in state]
-    # Story series go out before the next numbered quick-tip batch.
-    todo.sort(key=lambda f: (0 if is_story(f.stem) else 1, f.name))
+    # Quick tips first (classic look, the format that actually gets views);
+    # story scripts are parked at the back of the queue.
+    todo.sort(key=lambda f: (1 if is_story(f.stem) else 0, f.name))
     if args.limit:
         todo = todo[:args.limit]
 

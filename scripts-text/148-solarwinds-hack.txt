@@ -1,0 +1,24 @@
+#title: SolarWinds: The Hack Hidden in a Software Update
+#counter: STORY 5/5
+#desc: A backdoor was hiding inside a routine software update. How a single trusted vendor exposed the US government to one of the worst hacks ever.
+#tags: cybersecurity, solarwinds, supply chain attack, sunburst, cozy bear, svr, apt29, hacking, tech story, espionage
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+December 2020. A top security firm, FireEye, discovers its own secret hacking tools were stolen.
+While investigating, it uncovers something far bigger.
+A backdoor hidden inside a routine software update from SolarWinds, an IT vendor used by the US government.
+About 18,000 customers installed the infected update, including at least nine federal agencies and roughly 100 companies.
+The malware, which FireEye named SUNBURST, sat quietly inside those networks for months.
+US officials later linked the campaign to Russia's SVR and its hacker group Cozy Bear.
+
+The lesson:
+Your software is only as safe as the last update you trusted.
+Supply chain attacks turn trusted vendors into unwitting attackers.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #solarwinds #supplychain

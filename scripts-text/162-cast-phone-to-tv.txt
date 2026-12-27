@@ -1,0 +1,5 @@
+#title: Cast Your Phone to Any TV Without Buying Anything
+#counter: CAST 1/3
+#desc: Cast or mirror your phone to your TV for free using built-in Chromecast, AirPlay, Screen Mirroring, or Windows plus K. No dongle or extra box needed.
+#tags: cast phone to tv, screen mirroring, chromecast, airplay, smart view, windows plus k, phone to tv, cast to tv, android tips, iphone tips, smart tv, tech tips, no hdmi
+Your phone can cast to your TV without buying anything. One. Check your TV. Many Android and Google TVs have Chromecast built in, and many recent Samsung, LG, and Roku TVs support AirPlay. Two. Look for the Cast icon in apps like YouTube, or use Screen Mirroring on iPhone, Smart View on Samsung, or the Cast tile on other Android phones. Three. On Windows, press Windows plus K to connect to a wireless display. Four. For zero lag, a USB-C to HDMI cable works on many recent phones. Follow for more casting tricks.

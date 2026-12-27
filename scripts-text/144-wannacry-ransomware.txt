@@ -1,0 +1,32 @@
+#title: WannaCry: The Ransomware That Froze the NHS
+#counter: STORY 1/5
+#desc: In May 2017, ransomware locked hospitals across Britain and spread across the globe by itself. Then one researcher noticed a hidden off switch.
+#tags: cybersecurity, wannacry, ransomware, nhs, eternalblue, north korea, lazarus, cyber attack, tech story, hacking
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+May 12, 2017. British hospitals wake up to locked computers.
+Pay $300 in Bitcoin or lose your files.
+
+The malware was called WannaCry.
+It spread by itself, hunting unpatched Windows machines.
+Its weapon was EternalBlue, built by the US National Security Agency, then leaked by the Shadow Brokers.
+Microsoft had patched it. Many hospitals hadn't.
+At least 81 NHS trusts were hit. Operations were canceled.
+
+Researcher Marcus Hutchins registered a domain hidden in the code.
+It became a kill switch, and the worm stalled.
+
+Victims paid only about $130,000. Damage ran into billions.
+In December 2017, the US and UK blamed North Korea.
+
+The lesson:
+Patch fast. Back up everything.
+One missed update can shut down a hospital.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #wannacry #ransomware

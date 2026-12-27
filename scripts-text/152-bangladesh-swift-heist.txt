@@ -1,0 +1,35 @@
+#title: The $81 Million Cyber Heist
+#counter: STORY 4/5
+#desc: Hackers sent 35 SWIFT orders from Bangladesh Bank. One typo helped stop most of a billion-dollar theft.
+#tags: cybersecurity, swift, bangladesh bank, cyber heist, lazarus, north korea, banking, malware, tech story, cybercrime
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+February 2016. Attackers inside Bangladesh Bank's network watched how the bank moved money.
+
+Using stolen credentials, they sent 35 SWIFT orders from its account at the New York Fed.
+
+The total: $951 million.
+
+One request sent $20 million to the Shalika Foundation in Sri Lanka.
+
+But they spelled foundation as fandation.
+
+A routing bank asked questions. That $20 million was stopped and later returned. The other $850 million was blocked.
+
+Five orders were approved. $81 million reached the Philippines and was laundered through casinos.
+
+Only $15 million has been recovered.
+
+The U.S. linked the heist to North Korea's Lazarus group.
+
+The lesson:
+A spelling error can be the cheapest alarm.
+A password alone is not proof of identity.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #swift #bangladeshbank

@@ -1,0 +1,5 @@
+#title: PC Goes Straight to BIOS? Your Drive Is Missing
+#counter: BOOT 1/3
+#desc: Fix a PC that boots straight to BIOS by checking the boot order, reseating the SSD, and setting AHCI and UEFI modes for a new drive. Follow for more PC fixes.
+#tags: pc boots to bios, no boot device, bios boot order, ssd not detected, reseat ssd, ahci, uefi boot, windows boot fix, pc build help, computer repair, boot drive missing, tech tips
+Your PC boots straight into BIOS, not Windows. One. Look for your drive in the BIOS boot list. If it is there, put it first, save, and exit. Two. No drive? Power off, unplug the PC, and reseat the SSD. Tighten the M.2 screw or push the SATA data and power cables in firmly. Three. Still missing? Try another SATA port and cable. Four. If it is a new drive or fresh install, set SATA mode to AHCI and boot mode to UEFI. Follow for more PC fixes.

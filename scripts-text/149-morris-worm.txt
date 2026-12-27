@@ -1,0 +1,31 @@
+#title: The 1988 Worm That Took Down the Internet
+#counter: STORY 1/5
+#desc: In 1988, a Cornell student wrote a worm to measure the internet. It infected 6,000 machines and became the first big internet attack.
+#tags: cybersecurity, morris worm, worm, 1988, cornell, internet history, malware, cfaa, hacking, tech story
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (tense synth)
+November 2, 1988. A Cornell student released a small worm onto the internet.
+He just wanted to measure the internet.
+
+The worm spread on its own.
+It slipped in through a sendmail hole, a finger bug, and weak passwords.
+Then a design flaw backfired.
+It copied itself even on infected machines, 14 percent of the time.
+Machines were infected again and again, slowing until they crashed.
+
+Around 6,000 machines went down. Roughly 10 percent of the internet.
+The scare led to the CERT Coordination Center.
+Morris became the first person convicted under the Computer Fraud and Abuse Act.
+
+The lesson:
+A worm built to measure can still shut machines down.
+Test your code before you let it loose.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #worm #internethistory

@@ -1,0 +1,28 @@
+#title: ILOVEYOU: The Love Letter That Cost $10 Billion
+#counter: STORY 2/5
+#desc: In May 2000, a love letter in your inbox hit tens of millions of computers and caused $10 billion in damage. The man behind it walked free.
+#tags: cybersecurity, iloveyou, loveletter, worm, email, social engineering, malware, phishing, internet history, tech story
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+# intro music bed (tense synth)
+May 4, 2000. An email arrives. Subject: ILOVEYOU.
+Open the attachment, and it mails everyone in your address book.
+Then it overwrites your photos and music with copies of itself.
+It looks like a text file, but it is a VBS script.
+It reaches the Pentagon, the CIA, and the UK Parliament.
+Tens of millions of computers are infected. Damage estimates hit $10 billion.
+Police trace it to Onel de Guzman, a Manila student.
+But the Philippines has no hacking law. All charges are dropped.
+In 2019, a reporter finds him working at a phone repair stall.
+
+The lesson:
+Never trust an attachment just because it says I love you.
+One curious click can take down a whole network.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #iloveyou #worm

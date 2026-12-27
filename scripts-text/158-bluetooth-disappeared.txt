@@ -1,0 +1,5 @@
+#title: Bluetooth Disappeared from Your Laptop? Fix It
+#counter: PAIR 1/3
+#desc: Bring missing Bluetooth back on your laptop by checking airplane mode, resetting the adapter, doing a full shutdown, and removing USB 3 interference. Follow for more laptop fixes.
+#tags: bluetooth missing, bluetooth disappeared, bluetooth fix, laptop bluetooth, device manager, bluetooth driver, windows 11 bluetooth, usb 3 interference, laptop tips, windows tips, pc fixes, tech tips
+Bluetooth vanished and the toggle is gone? One. Check airplane mode and the Bluetooth switch first. Two. Open Device Manager, choose Show hidden devices from the View menu, then uninstall the adapter listed under Bluetooth. Restart. If it is still missing, shut down fully by holding Shift while clicking Shut down, because Fast Startup can keep stale hardware state. Three. Unplug USB 3 hubs and drives; they can interfere with Bluetooth. Four. Reinstall the Bluetooth driver from your laptop maker's support site. Follow for more laptop fixes.

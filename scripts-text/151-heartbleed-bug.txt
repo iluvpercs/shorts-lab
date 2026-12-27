@@ -1,0 +1,35 @@
+#title: Heartbleed: The Bug That Bled the Internet
+#counter: STORY 3/5
+#desc: One missing check in OpenSSL let anyone read secrets locked inside secure servers. In April 2014, the whole internet found out.
+#tags: cybersecurity, heartbleed, openssl, encryption, tls, data breach, internet history, tech story, security bug
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+April 2014. The padlock on much of the internet was leaking.
+
+Heartbleed was a flaw in OpenSSL, the code behind millions of secure connections.
+
+It hid in OpenSSL's heartbeat feature, which checks if a server is still alive.
+
+A missing bounds check let attackers request a tiny reply and receive up to 64 kilobytes of server memory.
+
+Passwords, private keys, session cookies.
+
+17 percent of secure web servers were exposed.
+
+Google's Neel Mehta and researchers at Codenomicon found it independently.
+
+OpenSSL 1.0.1g fixed it on April 7.
+
+Patching was not enough. Services had to replace exposed keys and certificates.
+
+The lesson:
+One missing check can undo years of trust.
+Encryption is only as strong as the code behind it.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #heartbleed #openssl

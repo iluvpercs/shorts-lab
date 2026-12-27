@@ -1,0 +1,5 @@
+#title: Wi-Fi Connected but No Internet? Fix It
+#counter: WIFI 1/3
+#desc: Get Wi-Fi working again when it says connected but nothing loads: reboot the router, rejoin the network, reset IP and DNS, and switch off any VPN. Follow for more Wi-Fi fixes.
+#tags: wifi connected no internet, wifi no internet, wifi fix, internet not working, router fix, dns settings, wifi troubleshooting, phone wifi fix, pc wifi fix, vpn, network fixes, tech tips
+Wi-Fi says connected, but pages still will not load. One. Check another device. If that one is offline too, reboot the router and modem, then check the router's internet or WAN light. If it is off or red, the router itself has no internet service. Two. On the stuck phone or PC, forget the network and join it again. Three. In the network settings, set IP assignment to automatic and DNS to 1.1.1.1 or 8.8.8.8. Four. Turn off any VPN and retry. Follow for more Wi-Fi fixes.

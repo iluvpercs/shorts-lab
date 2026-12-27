@@ -1,0 +1,5 @@
+#title: Phone Charging Slow? It's Probably Your Cable
+#counter: PLUG 1/3
+#desc: Slow phone charging usually comes down to the charger, cable, or port. Check your brick, switch to USB-C to USB-C, clean the port, and skip weak USB outlets.
+#tags: phone charging slow, slow charging, usb-c pd, charging cable, phone charger, clean charging port, iphone charging, android charging, phone tips, tech tips, charging speed, usb-c
+Phone charging slow? It's probably not your phone. One. Check the brick. An old five-watt cube crawls, so use a USB-C PD charger on iPhone or Android. Two. Swap the cable. A worn USB-A cable can bottleneck fast charging, so try a USB-C to USB-C cable. Three. Clean the port. Power off, then gently dig out pocket lint with a wooden toothpick. Four. Plug straight into a wall outlet, not a weak laptop port or car USB. Also, phones slow charging on purpose when hot or past eighty percent. Follow for more charging tips.

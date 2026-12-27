@@ -1,0 +1,5 @@
+#title: Turn an Old Android into a Free Music Player
+#counter: TUNES 1/3
+#desc: Give an old Android phone a second life as a free music player: reset it, run Wi-Fi only, load your MP3s, and keep it charged on a Bluetooth speaker.
+#tags: old android, music player, diy music player, free music player, reuse old phone, old phone tricks, android tips, mp3 player, offline music, bluetooth speaker, tech hacks, old tech, diy
+Don't toss that old Android. Turn it into a free music player. One. Back up what you want, remove the old Google account if it isn't needed, then factory reset the phone for a clean start. Two. Remove the SIM, turn on airplane mode, then switch Wi-Fi back on for syncing. Three. Copy your MP3s over, or download playlists for offline use in your music app. Four. Connect a Bluetooth speaker, keep the phone on a charger by the bed, and turn on Stay awake while charging in Developer options. Follow for more old-tech upgrades.

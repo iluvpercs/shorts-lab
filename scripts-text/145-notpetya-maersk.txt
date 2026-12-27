@@ -1,0 +1,30 @@
+#title: NotPetya: The $10 Billion Cyberattack
+#counter: STORY 2/5
+#desc: In 2017, a fake ransomware attack wiped out companies worldwide, and its ransom note was a lie. Who was really behind it?
+#tags: cybersecurity, notpetya, ransomware, ukraine, maersk, wiper, russia, gru, cyber attack, tech story
+#theme: terminal
+#palette: dark
+#voice: ava
+#rate: +0%
+#scene: 1
+
+June 27, 2017. Ukraine, the day before a national holiday.
+Computers running tax software start dying.
+
+It looked like ransomware: $300 in Bitcoin, or lose everything.
+It arrived inside a poisoned update to M.E.Doc, Ukraine's tax software.
+It stole passwords and spread with EternalBlue, the same exploit from WannaCry.
+It locked the drives for good. Recovery was impossible.
+This was a wiper disguised as ransomware.
+
+Outside Ukraine, Maersk, the world's largest shipping company, lost hundreds of millions.
+Merck, TNT, and Saint-Gobain were hit too. Total damage topped $10 billion.
+Investigators blamed Russia's GRU. The US later indicted six of its officers.
+
+The lesson:
+Keep offline backups. Test them.
+One trusted update can take down a country.
+
+Follow for more cyber stories.
+
+#shorts #tech #cybersecurity #notpetya #ransomware

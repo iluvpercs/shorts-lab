@@ -1,0 +1,5 @@
+#title: Turn an Old Router into a Free Network Switch
+#counter: SWITCH 1/3
+#desc: Turn an old router into a free network switch: factory reset it, turn off Wi-Fi and DHCP, change its LAN IP, then connect LAN to LAN for extra wired ports. Follow for more free upgrades.
+#tags: old router, network switch, ethernet switch, router tips, home network, lan, dhcp, ethernet splitter, diy tech, networking, tech tips, free upgrades
+Got an old router in a drawer? Turn it into a free network switch. One. Factory reset it with the pinhole button, then log in to its settings page from a browser. The login is on the label. Two. Turn off its Wi-Fi and its DHCP server. Three. Change its LAN IP to a free address on your main network, outside the main router's DHCP range. Four. Connect a LAN port on the main router to a LAN port on the old one, then plug your wired devices into the rest. Follow for more free upgrades.
