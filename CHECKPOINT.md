@@ -1,6 +1,6 @@
 # CHECKPOINT.md
 
-_Updated 2026-12-27 ~08:30 UTC (14:00 IST Sun)._
+_Updated 2026-12-28 ~07:35 UTC (13:05 IST Mon)._
 
 ## Goal
 - Faceless YouTube Shorts channel **Geeky Dork Tech** (PC / Windows / phone / AI quick wins + narrative tech-story Shorts; chalk stickman + curated stock photos + neural TTS + yellow karaoke captions; themes: blueprint, magazine, scrapbook, terminal, neon).
@@ -58,7 +58,13 @@ _Updated 2026-12-27 ~08:30 UTC (14:00 IST Sun)._
   - Queue after push: 108–113 (push run) → 114–119 (cron) → 120–125 → 126–131 → 132 + 154–158 → 159–163 → stories 134–153 last.
 
 ### In progress / pending
-- ✅ **27 Dec pivot pushed** — commit `6d505ba` (49 files: 108–132 classic rewrite, 144–153 stories, 154–163 quick tips, `scripts/upload.py`, `ideas/shorts-algorithm-findings.md`, `agent-swarm.html`, `CHECKPOINT.md`). Cloud run **`52078019946`** queued 07:56Z (renders all **152** scripts ~55–65 min, uploads **108–113** classic look with `#shorts` titles + NCS credit, IG-mirrors what is public). Stories 144–153 render but sort LAST. Today's cron (`0 14 * * *` UTC, starts ~18:40Z) should then upload 114–119 and IG-mirror 102–107 (+ any of 108–113 already public).
+- ✅ **28 Dec status — today's videos are already uploaded + scheduled; nothing was missing.**
+  - Push run **`52078019946`** completed success 1h46m58s (27 Dec 07:56Z): uploaded **108–113** (classic look, `#shorts` titles, NCS credit).
+  - Cron run **`52154488540`** completed success 1h3m8s (27 Dec 18:44Z): uploaded **114–119**; IG step posted 4 (**106, 107, 108, 109**).
+  - State at origin `e5b0c3c`: **129 uploaded** (001–107, 108–119, 134–143), **119 IG** (001–109, 134–143). Not on IG yet: **110–119** (IG step ran 19:47Z before they were public; next cloud run's IG step posts up to 50).
+  - **Today Mon 28 Dec schedule (IST / UTC):** 110 Google Maps offline & 114 PC build order 06:35/01:05Z; 111 $320 PC & 115 1TB SSD 931GB 08:15/02:45Z; 112 stop swiping apps & 116 2016 GPU 35B AI 12:25/06:55Z; 113 monitor no signal & 117 Gmail storage 13:30/08:00Z; 118 Excel Flash Fill 19:35/14:05Z; 119 WhatsApp privacy 21:15/15:45Z. Today has **10** videos (pairs at identical minutes — `peak_slots()` does not avoid slots already used by the previous upload; harmless for timing per the study, but next code change could skip taken `publishAt` slots).
+  - **Early views (public scrape 07:15Z 28 Dec):** 108 = 0, 109 = 2, 110 = 1, 111 = 1, 112 = 0, 114 = 1, 115 = 0, 116 = 0 (all ≤18h old; 113/117/118/119 not public yet). Compare 27 Dec old-theme uploads 106 = 28, 107 = 44 and 096 = 136. Whole-channel scrape: n=124 public, median 11, max 913, 12 zeros, 9 ≥100. Too early to judge the classic pivot; keep watching 113–119 over 48–72h.
+  - Next: today's cron (`0 14 * * *` UTC, GitHub often starts it 14:00–19:00Z) renders all scripts then uploads **120–125** and IG-mirrors 110–119 once they are public. Remaining quick tips after 120–125: **126–132 + 154–163** (21), then stories 144–153 (parked last).
 - ⏳ Quick-tip batch: uploaded so far 084–089 (25 Dec, old Mixkit bed), **090–107** (NCS bed + credit line). Calendar-day count 27 Dec: 105 `1KPEDKR9JFU`, 106 `PK4f7xPetxE`, 107 `3zPN-QPWCsQ` publish 08:45/15:05/16:45Z.
 - ✅ NCS music live: push run `51743627443` (25 Dec 06:58Z, success 48m37s) uploaded **090–095**; cron `51837723697` (25 Dec 19:38Z, success 51m3s) uploaded **096–101** and IG-mirrored 9; cron `51991493897` (26 Dec 18:41Z, success 58m0s) uploaded **102–107** and IG-mirrored 093–101 (9). State at origin `5e8f990`: **117 uploaded (001–107 + 134–143), 111 IG (001–101 + 134–143)**. Verified via `yt_desc_check.py`: descriptions of 090 (`-mOUpM2dbEQ`), 091, 093, 094 carry `Music: <artist> - <track> [NCS Release] @nocopyrightsounds #ncs`; log `music bed:` lines show NCS tracks (On & On, Back To You, Lost, Memory Lane, Live Your Life, If I Disappear, Memory, Summersong 2018, …).
   - IDs: 090 `-mOUpM2dbEQ`, 091 `AdU2JO17KG8`, 092 `jimiYpTf2O0`, 093 `zxk4YL8Mt9Q`, 094 `Ls1tJSCUKyU`, 095 `rsxVdxnyfJM`, 096 `kKmWaKMrFQY`, 097 `lQhLm8Q3mIE`, 098 `H4fjnWsA3YI`, 099 `jyoChKhwyTs`, 100 `9VaABMpsAlk`, 101 `kS0rUWK8Qio`, 102 `cq-_i-BEdiQ`, 103 `4Tgz24GAxTw`, 104 `TyMkNG3Bthg`, 105 `1KPEDKR9JFU`, 106 `PK4f7xPetxE`, 107 `3zPN-QPWCsQ`.
@@ -101,7 +107,7 @@ _Updated 2026-12-27 ~08:30 UTC (14:00 IST Sun)._
 - `data/uploaded.json` + `data/instagram.json` at origin `07f50ea` had 81/72; local worktree now has 81/81 (073–081 + 134 posted then 134 removed for clean re-upload).
 
 ## Exact Next Step
-1. NCS library is live (push `70f402a`, state origin `5e8f990` = 117 uploaded / 111 IG); nothing to push for music. Only safe-path edits (CHECKPOINT/docs/ideas/data) should be pushed until the user gives the next direction — do not touch `scripts/**.py`, `scripts-text/**.txt` or the workflow unless a new render is intended.
-2. Wait for today's cron (`0 14 * * *` UTC, starts ~18:40–19:40Z): should upload **108–113** (NCS bed + credit) and IG-mirror **102–107**; then verify state (expect ~123 uploaded / 117 IG) and update CHECKPOINT. Check `gh run list --limit 3` after ~20:00Z.
-3. If user asks for music tweaks: edit TRACKS in `%TEMP%\opencode\build_ncs_lib.py`, rebuild `assets/music/`, update README/credits/CHECKPOINT/agent-swarm, push (triggers cloud run; renders all 132, ~50 min; must not be cancelled mid-upload — upload happens near the end ~45+ min in).
-4. Still pending user asks: keep-NCS vs more-instrumental/chill picks; manual chart-pop audio attach; hyperframes motion graphics; Blender models (free-only).
+1. Today's (28 Dec) 10 videos are uploaded + scheduled — do NOT trigger another upload run today; let the 14:00Z cron do **120–125** and IG-mirror 110–119. After ~20:30Z check `gh run list --workflow render-shorts --limit 2`, pull state, verify 120–125 IDs/titles/descriptions + IG count (expect ~135 uploaded / ~129 IG), update CHECKPOINT.
+2. Re-scrape public views 48–72h after the pivot (108–119) with `python "$env:TEMP\opencode\scrape_public_stats.py"` + `analyze_stats.py`; baseline = median of last 20; if any new classic Short hits ≥3× baseline, next 6 scripts = same sub-format new twist; if 20–30 Shorts pass with no hit, change the idea (not posting time).
+3. Only safe-path edits (CHECKPOINT/docs/ideas/data) should be pushed while no render is intended — touching `scripts/**.py`, `scripts-text/**.txt` or the workflow triggers a full cloud render (~1h45m) + 6 uploads.
+4. Still pending user asks: keep-NCS vs more-instrumental/chill picks; manual chart-pop audio attach; hyperframes/Remotion motion graphics (skills installed, not wired in); Blender models (free-only).
