@@ -1,0 +1,5 @@
+#title: Phone Storage Full? Free Space Without Deleting Photos
+#counter: SPACE 1/3
+#desc: Free up phone storage without deleting photos by clearing app caches, trimming WhatsApp videos, and moving media to your PC.
+#tags: phone storage full, free up storage, android tips, iphone storage, clear cache, whatsapp storage, phone tips, delete cache, storage space, tech tips, android tricks, iphone tips
+Phone storage full? You can free space without deleting a single photo. One. Open Settings, then Storage, or Battery and device care on Samsung, to see what is actually big. Two. Clear the cache, not the data, of large apps like browsers, social and streaming apps. Three. In WhatsApp, open Storage and data, then Manage storage, and delete big videos forwarded in group chats. Four. Move photos and videos to your PC, then check Downloads and old voice notes. Follow for more phone tips.

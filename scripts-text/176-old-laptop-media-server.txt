@@ -1,0 +1,5 @@
+#title: Turn an Old Laptop into a Free Home Media Server
+#counter: SERVER 1/3
+#desc: Give an old laptop a second life as a free home media server with Jellyfin and stream your movies to your TV, phone or streaming stick.
+#tags: old laptop, media server, jellyfin, home server, stream movies, diy tech, free software, old laptop uses, plex alternative, home theater, tech tips, pc tips
+Don't let that old laptop gather dust. Make it your home movie server for free. One. Plug it in, connect it to your Wi-Fi, and in Power Options set closing the lid to do nothing. Two. Install Jellyfin, the free media server, or simply share a folder on your network. Three. Plug in an external drive full of movies and point Jellyfin at it. Four. Install the free Jellyfin app on your TV, phone, or streaming stick on the same Wi-Fi and press play. Follow for more free tech tricks.

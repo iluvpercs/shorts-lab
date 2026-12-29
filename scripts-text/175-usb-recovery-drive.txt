@@ -1,0 +1,5 @@
+#title: Turn a USB Stick into a Free Windows Rescue Drive
+#counter: RESCUE 1/3
+#desc: Turn a spare USB stick into a free Windows recovery drive that can repair or reinstall Windows when your PC will not boot.
+#tags: usb recovery drive, windows rescue drive, recovery usb, windows 11, fix windows, boot repair, windows tips, pc tips, free windows tools, computer repair, windows recovery, tech tips
+Windows will not boot one day? Be ready for free. One. Grab a spare USB stick of at least sixteen gigabytes. Everything on it gets erased. Two. Search Windows for Create a recovery drive and open it. Tick the box to back up system files for a full installer, which needs more space, or leave it for repair tools only. Three. Select your USB drive and let the tool finish, then label it and store it in a drawer. Follow for more Windows tips.

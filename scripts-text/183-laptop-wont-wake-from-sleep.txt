@@ -1,0 +1,5 @@
+#title: Laptop Won't Wake From Sleep? Fix It
+#counter: SLEEP 1/3
+#desc: Fix a laptop that won't wake from sleep by forcing a restart, checking the charger, unplugging docks, and adjusting wake settings in Device Manager. Follow for more laptop fixes.
+#tags: laptop won't wake, sleep mode, laptop stuck, wake from sleep, device manager, fast startup, power troubleshooter, windows 11 tips, laptop fixes, pc fixes, tech tips, computer tips
+Laptop won't wake from sleep? Try this. One. Hold the power button for ten to fifteen seconds to force it off, then turn it back on. Two. Plug in the charger and check the battery was not flat. Three. Unplug docks, hubs, and USB drives, and test the built-in keyboard and trackpad. Four. Still stuck? Open Device Manager, find your keyboard and mouse, and under Power Management untick Allow this device to wake the computer. Also turn off Fast Startup, run the power troubleshooter, and install chipset and BIOS updates from your laptop maker. Follow for more laptop fixes.

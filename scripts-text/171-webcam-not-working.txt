@@ -1,0 +1,5 @@
+#title: Webcam Not Working? Check These 3 Things
+#counter: WEB 1/3
+#desc: Fix a webcam that shows a black screen or is not detected by checking the privacy shutter, camera permissions, app settings, and Device Manager.
+#tags: webcam not working, camera not working, webcam black screen, camera permission, windows camera, device manager, zoom camera, laptop camera, webcam fix, windows 11 tips, video call, tech tips
+Webcam showing a black screen or not working at all? Check these. One. Look for a privacy shutter or camera switch on your laptop. Many have a tiny slider that covers the lens. Two. In Settings, Privacy and security, Camera, turn on camera access and let desktop apps use it. Three. In your app or browser, pick the right camera and allow the site to use it. Four. Open Device Manager, find Cameras or Imaging devices, uninstall the camera, then scan for hardware changes. Close apps like Zoom or Teams that may hold it. Follow for more webcam fixes.

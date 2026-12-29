@@ -1,0 +1,5 @@
+#title: PC Randomly Restarts? Check These 3 Things
+#counter: RESTART 1/3
+#desc: Fix a PC that randomly restarts by checking cooling and dust, power cables, RAM, Event Viewer logs, and automatic restart settings. Follow for more PC fixes.
+#tags: pc randomly restarts, pc restarting, random reboot, overheating, pc troubleshooting, event viewer, power supply, ram issues, windows 11, pc fixes, computer repair, tech tips
+PC randomly restarts? Check these three things. One. Overheating. Unplug it, clean the vents, then confirm the CPU fan spins at boot. Two. Power and memory. Keep it unplugged and check that the main motherboard power connector and CPU and GPU power cables are fully seated. Then reseat the RAM sticks or test one at a time. Three. In Event Viewer, open Windows Logs, System, and look for a Critical event at the restart time. In System Properties, Advanced, Startup and Recovery, turn off automatic restart. Still happening? Suspect the power supply. Follow for more PC fixes.

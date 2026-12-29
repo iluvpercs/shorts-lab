@@ -1,0 +1,5 @@
+#title: Turn On File History Before Your Drive Dies
+#counter: BACKUP 1/3
+#desc: Turn on Windows File History to back up important files to an external drive so you can restore them if your drive dies or a file changes. Follow for more backup tips.
+#tags: file history, windows backup, backup files, external drive, restore files, windows 11 tips, pc tips, data backup, onedrive backup, computer tips, tech tips, pc fixes
+One day your hard drive will die. Be ready for free. One. Plug in an external drive. Two. Search for File History in Start, open it, pick that drive, and click Turn on. Three. Add any extra folders you care about, and keep the drive plugged in now and then so it can save fresh copies. Four. If a file is lost or changed, open File History and restore the old version. Remember, a synced OneDrive folder is not a backup. Follow for more Windows backup tips.

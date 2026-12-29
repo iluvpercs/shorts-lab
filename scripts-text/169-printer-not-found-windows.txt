@@ -1,0 +1,5 @@
+#title: Windows Can't Find Your Printer? Fix It
+#counter: PRINT 1/3
+#desc: Fix Windows when it cannot find your printer by checking Wi-Fi, removing and re-adding it, clearing the print queue, and restarting the Print Spooler.
+#tags: printer not found, printer offline, windows printer, printer fix, print spooler, wireless printer, windows 11, printer troubleshooting, add printer, home office, tech tips, pc tips
+Windows says it can't find your printer? Try this. One. Make sure the printer and PC are on the same Wi-Fi network. Many printers only support 2.4GHz, so connect to that band. Two. Open Settings, Bluetooth and devices, Printers and scanners, remove the old printer, then add it again. Three. Open the print queue, cancel stuck jobs, then restart the Print Spooler service. Four. Still missing? Run the printer troubleshooter, and for USB, try another port and cable. Follow for more printer fixes.

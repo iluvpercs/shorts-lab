@@ -1,0 +1,5 @@
+#title: Keyboard Typing the Wrong Letters? Fix It
+#counter: KEYS 1/3
+#desc: Fix a keyboard typing wrong letters or numbers by checking language layout, Num Lock, Sticky Keys, connection, and the keyboard itself. Follow for more PC fixes.
+#tags: keyboard typing wrong letters, keyboard fix, wrong keyboard layout, num lock, sticky keys, windows 11 keyboard, keyboard language, pc troubleshooting, keyboard tips, windows tips, pc fixes, tech tips
+Typing wrong letters or numbers? Fix it fast. One. Press Windows key plus Space, or click the taskbar language indicator, to switch layouts. On a phone, tap the keyboard's globe key. Two. On laptops where U, I, and O type 4, 5, and 6, turn off Num Lock with Fn plus Num Lock. Three. If Shift acts stuck, press Shift five times and turn Sticky Keys off in Settings, Accessibility, Keyboard. Four. Reconnect wired or wireless keyboards, swap batteries, and try another USB port. Still wrong? Test another keyboard. Follow for more PC fixes.

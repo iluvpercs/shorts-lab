@@ -1,0 +1,5 @@
+#title: Microphone Not Working? Check This First
+#counter: MIC 1/3
+#desc: Fix a muted or silent microphone by checking app permissions, input device, hardware mute switches, in-app settings, and your audio driver. Follow for more PC fixes.
+#tags: microphone not working, mic fix, windows 11 microphone, mic settings, microphone privacy, audio input, mic permissions, pc troubleshooting, voice recorder, windows tips, pc fixes, tech tips
+Microphone not working? Check this first. One. Open Settings, Privacy and security, Microphone, and allow microphone access for apps and desktop apps. Two. In Settings, System, Sound, pick the right input device and watch the input level bar while you talk. Three. Check for a hardware mute switch or key on your laptop or headset, and check the headset mic plug is fully seated. Four. In your browser or meeting app, pick the right microphone, then test it in Voice Recorder. Still dead? Update or reinstall your audio driver. Follow for more PC fixes.

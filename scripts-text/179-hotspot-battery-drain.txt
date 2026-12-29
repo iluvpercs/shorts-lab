@@ -1,0 +1,5 @@
+#title: Stop Your Phone Hotspot From Draining Battery
+#counter: HOTSPOT 1/3
+#desc: Stop your phone hotspot from draining battery by switching to USB tethering, setting a timeout, keeping the phone cool, and limiting connected devices. Follow for more battery tips.
+#tags: hotspot, battery drain, phone hotspot, usb tethering, android tips, iphone tips, battery tips, save battery, mobile hotspot, tech tips, phone tricks, wifi hotspot
+Your hotspot is eating your phone battery. One. Plug the phone into your laptop and use USB tethering instead. It shares the connection while charging the phone. Two. Turn the hotspot off as soon as you finish, and set the timeout to a few minutes. Three. Keep the phone cool and out of the sun, and lower screen brightness, because heat plus hotspot drains battery fast. Four. In hotspot settings, limit it to one or two devices and turn off extend range or six gigahertz modes if offered. Follow for more battery tips.

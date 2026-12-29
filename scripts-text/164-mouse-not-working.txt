@@ -1,0 +1,5 @@
+#title: Mouse Not Working? Check This First
+#counter: MOUSE 1/3
+#desc: Fix a dead or frozen mouse by checking its port, batteries, pairing, and driver, then testing it on another PC. Follow for more PC fixes.
+#tags: mouse not working, mouse fix, usb mouse, wireless mouse, pc troubleshooting, mouse driver, windows 11, device manager, computer fixes, tech tips, pc tips, computer tips
+Mouse cursor frozen? Check this before buying a new one. One. Plug it into a different USB port, ideally a rear port on a desktop, not a hub or dock. Wireless? Swap or charge the batteries, then reconnect the USB receiver or re-pair Bluetooth. Two. Unplug and replug it. Still dead? Open Device Manager, find Mice and other pointing devices, uninstall your mouse, and restart your PC. Three. Test it on another computer. If it still fails, wipe the sensor and use a mousepad, not glass or a glossy desk. Follow for more PC fixes.

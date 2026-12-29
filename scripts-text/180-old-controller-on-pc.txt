@@ -1,0 +1,5 @@
+#title: Use an Old Console Controller on Your PC for Free
+#counter: PAD 1/3
+#desc: Use an old Xbox, PlayStation DualShock 4, or DualSense controller on your Windows PC for free over USB or Bluetooth. Follow for more PC tricks.
+#tags: old controller, xbox controller pc, ps4 controller pc, ps5 controller pc, controller on pc, bluetooth controller, steam input, joy.cpl, pc gaming, windows 11 tips, tech tips, diy tech
+Got an old console controller? Use it on your PC for free. One. An Xbox One or newer controller works over USB. Most newer ones pair over Bluetooth too: hold the pair button until the light flashes, then pair it in Windows Bluetooth settings. Two. A PlayStation DualShock 4 or DualSense works over USB or Bluetooth too. If Bluetooth is flaky, plug it in. Three. Open joy.cpl to test it, or use Steam Input to remap buttons. Four. Most modern PC games pick it up automatically. Follow for more PC tricks.

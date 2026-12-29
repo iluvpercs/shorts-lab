@@ -1,0 +1,5 @@
+#title: No Sound From Your PC? Check This First
+#counter: AUDIO 1/3
+#desc: Fix missing PC audio by checking the output device, volume mixer, cables, default device in Settings, and your sound driver. Follow for more Windows fixes.
+#tags: no sound, sound not working, windows 11 audio, audio fix, volume mixer, sound settings, audio driver, pc troubleshooting, windows tips, pc fixes, tech tips, computer tips
+No sound from your PC? Check this first. One. Click the speaker icon and pick the right output device, not your monitor by mistake. In Volume mixer, check per-app volume and mute buttons too. Two. For wired speakers or headphones, try another port, and on a desktop use the green audio jack. If your monitor has speakers, check its volume and mute. Three. Open Settings, System, Sound, choose the correct default device, then run the built-in troubleshooter. Four. Still silent? Update or roll back your audio driver in Device Manager. Follow for more Windows fixes.

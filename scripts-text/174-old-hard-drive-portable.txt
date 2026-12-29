@@ -1,0 +1,5 @@
+#title: Turn an Old Hard Drive into a Free Portable Drive
+#counter: DRIVE 1/3
+#desc: Turn an old hard drive from a retired PC into a free portable USB drive with a cheap adapter or enclosure. Follow for more free tech tricks.
+#tags: old hard drive, portable drive, usb to sata adapter, hard drive enclosure, diy tech, free tech, pc tips, backup drive, external hard drive, tech tips, reuse old hardware, old pc
+Got an old PC collecting dust? Its hard drive can become a free portable drive. One. Shut down and unplug the old computer, then remove the drive inside. Laptop drives are smaller, desktop drives are larger. Two. Buy an inexpensive USB to SATA adapter or enclosure. A larger desktop drive needs one with its own power supply. Three. Plug it into your current PC and back up anything valuable first. If nothing appears, open Disk Management to initialise and format it. Check its health with CrystalDiskInfo. Follow for more free tech tricks.

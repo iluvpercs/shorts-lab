@@ -1,0 +1,5 @@
+#title: Your PC Clock Is Always Wrong? Fix It
+#counter: CLOCK 1/3
+#desc: Fix a Windows clock that keeps losing time by syncing it automatically, resyncing with w32tm, or replacing a flat CMOS battery.
+#tags: pc clock wrong, windows clock, clock keeps changing, time sync, w32tm, cmos battery, cr2032, bios battery, windows 11 tips, pc fixes, computer tips, tech tips
+Your PC clock keeps showing the wrong time? Here's the quick fix. One. Open Settings, Time and language, Date and time. Turn on Set time automatically and Set time zone automatically, then press Sync now. That alone fixes most clocks. Two. If it still drifts, open Command Prompt as administrator and run w32tm /resync. Three. If the clock resets every time the PC is unplugged, the coin-cell battery on the motherboard, usually a CR2032, is flat. Replace it. Follow for more PC fixes.
