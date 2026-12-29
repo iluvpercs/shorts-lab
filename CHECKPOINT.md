@@ -1,6 +1,6 @@
 # CHECKPOINT.md
 
-_Updated 2026-12-28 ~07:35 UTC (13:05 IST Mon)._
+_Updated 2026-12-29 ~14:15 UTC (19:45 IST Tue)._
 
 ## Goal
 - Faceless YouTube Shorts channel **Geeky Dork Tech** (PC / Windows / phone / AI quick wins + narrative tech-story Shorts; chalk stickman + curated stock photos + neural TTS + yellow karaoke captions; themes: blueprint, magazine, scrapbook, terminal, neon).
@@ -58,6 +58,14 @@ _Updated 2026-12-28 ~07:35 UTC (13:05 IST Mon)._
   - Queue after push: 108–113 (push run) → 114–119 (cron) → 120–125 → 126–131 → 132 + 154–158 → 159–163 → stories 134–153 last.
 
 ### In progress / pending
+- ✅ **29 Dec — slot-collision fix pushed + next batch uploading now.**
+  - Cron `52410446937` (started 28 Dec 23:41Z, success 1h19m56s): uploaded **120–125**; IG posted **110–119** (10).
+  - State at origin `63806d7`: **135 uploaded** (001–125 + 134–143), **129 IG** (001–119 + 134–143).
+  - Today Tue 29 Dec: 120 (08:15 IST, public), 121 (12:25 IST, public), 122 (13:30 IST, public), **123 19:35 IST**, **124 21:15 IST**; 125 goes Wed 30 Dec 06:35 IST. Only 4 videos land on 29 Dec because the cron started 23:41Z (after the 06:35 IST slot had passed).
+  - **Fix pushed `1646c5f`** (`scripts/upload.py`): new `taken_publish_times(state)` + `peak_slots(..., skip=...)` — slots already booked by earlier uploads' `publishAt` are skipped (also caps the 15-minute `earliest` logic unchanged; 120-day search window). Verified locally: from 29 Dec 14:05Z with current state, next 6 slots = Wed 30 Dec 08:15, 12:25, 13:30, 19:35, 21:15 IST + Thu 31 Dec 06:35 IST (old code would have double-booked Tue 21:15 & Wed 06:35). `python -m py_compile` OK.
+  - **Cloud run `52537115315`** (push `1646c5f`, started 29 Dec 14:04Z, in progress): renders all 152 scripts (~1h20m) then uploads **126–131** into those slots. If GitHub's 14:00Z cron lands, it queues behind (concurrency) and would upload **132 + 154–158**.
+  - **Views scrape 29 Dec 14:10Z (n=132 public, median 10, max 914):** 106 = 61, 107 = 106 (yesterday's old-theme "old gadget → free X" videos keep climbing) · 108 = 0, 109 = 2, 110 = 13, 111 = 6, 112 = 0, 113 = 6, 114 = 1, 115 = 0, 116 = 0, 117 = 0, 118 = 1, 119 = 0 · 120 = 2, 121 = 0, 122 = 4, 123 = 0. Classic pivot still no breakout after ~2 days; 110 (Google Maps offline, 13) leads the new batch.
+  - **Inventory:** after 126–131 the remaining quick tips are 132 + 154–163 = **11**, then stories 144–153 (parked last). At 6/day the quick-tip queue empties in ~2 days → need a new swarm of classic quick tips before stories start uploading.
 - ✅ **28 Dec status — today's videos are already uploaded + scheduled; nothing was missing.**
   - Push run **`52078019946`** completed success 1h46m58s (27 Dec 07:56Z): uploaded **108–113** (classic look, `#shorts` titles, NCS credit).
   - Cron run **`52154488540`** completed success 1h3m8s (27 Dec 18:44Z): uploaded **114–119**; IG step posted 4 (**106, 107, 108, 109**).
@@ -107,7 +115,7 @@ _Updated 2026-12-28 ~07:35 UTC (13:05 IST Mon)._
 - `data/uploaded.json` + `data/instagram.json` at origin `07f50ea` had 81/72; local worktree now has 81/81 (073–081 + 134 posted then 134 removed for clean re-upload).
 
 ## Exact Next Step
-1. Today's (28 Dec) 10 videos are uploaded + scheduled — do NOT trigger another upload run today; let the 14:00Z cron do **120–125** and IG-mirror 110–119. After ~20:30Z check `gh run list --workflow render-shorts --limit 2`, pull state, verify 120–125 IDs/titles/descriptions + IG count (expect ~135 uploaded / ~129 IG), update CHECKPOINT.
-2. Re-scrape public views 48–72h after the pivot (108–119) with `python "$env:TEMP\opencode\scrape_public_stats.py"` + `analyze_stats.py`; baseline = median of last 20; if any new classic Short hits ≥3× baseline, next 6 scripts = same sub-format new twist; if 20–30 Shorts pass with no hit, change the idea (not posting time).
-3. Only safe-path edits (CHECKPOINT/docs/ideas/data) should be pushed while no render is intended — touching `scripts/**.py`, `scripts-text/**.txt` or the workflow triggers a full cloud render (~1h45m) + 6 uploads.
+1. Wait for cloud run **`52537115315`** (started 29 Dec 14:04Z, upload at ~15:25Z): `gh run list --workflow render-shorts --limit 3`; then `git pull --rebase origin master`; verify state gained **126–131** with publishAt = Wed 30 Dec 02:45/06:55/08:00/14:05/15:45Z + Thu 31 Dec 01:05Z (NOT Tue 15:45Z / Wed 01:05Z) and IG gained 120–125 (+ any 126+ already public). Check if a queued schedule run also ran (would upload 132 + 154–158) and record both.
+2. Before the quick-tip queue empties (132 + 154–163 = 11 left), launch a swarm for ~20 new classic quick tips (164+) so stories 144–153 stay parked. Then re-scrape views (`scrape_public_stats.py` + `show_new_stats.py`) and apply the hit/flop rule (baseline = median of last 20; hit = ≥3×; next 6 same sub-format; 20–30 with no hit → change the idea).
+3. Only safe-path edits (CHECKPOINT/docs/ideas/data) should be pushed while no render is intended — touching `scripts/**.py`, `scripts-text/**.txt` or the workflow triggers a full cloud render (~1h20m) + 6 uploads.
 4. Still pending user asks: keep-NCS vs more-instrumental/chill picks; manual chart-pop audio attach; hyperframes/Remotion motion graphics (skills installed, not wired in); Blender models (free-only).
