@@ -223,20 +223,44 @@ def get_tz(name: str = "Asia/Kolkata"):
         return timezone.utc
 
 
-def peak_slots(start_utc: datetime, count: int, tz_name: str = "Asia/Kolkata") -> list[datetime]:
-    """Next `count` upload times inside the channel's Shorts peak windows (2 per window, 6/day)."""
+def taken_publish_times(state: dict) -> set:
+    """UTC publish times already booked by uploaded entries (so two runs never share a slot)."""
+    taken = set()
+    for e in state.values():
+        raw = e.get("publishAt") if isinstance(e, dict) else None
+        if not raw:
+            continue
+        try:
+            dt = datetime.fromisoformat(str(raw).replace("Z", "+00:00"))
+            if dt.tzinfo is None:
+                dt = dt.replace(tzinfo=timezone.utc)
+            taken.add(dt.astimezone(timezone.utc).replace(second=0, microsecond=0))
+        except ValueError:
+            pass
+    return taken
+
+
+def peak_slots(start_utc: datetime, count: int, tz_name: str = "Asia/Kolkata",
+               skip: set | None = None) -> list[datetime]:
+    """Next `count` upload times inside the channel's Shorts peak windows (2 per window, 6/day).
+
+    Slots already booked by earlier uploads (`skip`, UTC datetimes) are ignored, so
+    the queue never double-books a minute or stacks more than 6 videos on one day
+    when a push run and the daily cron run land close together.
+    """
+    skip = skip or set()
     tz = get_tz(tz_name)
     earliest = start_utc + timedelta(minutes=15)
     out = []
     day = start_utc.astimezone(tz).date()
-    for _ in range(60):
+    for _ in range(120):
         for h0, h1 in PEAK_WINDOWS[day.weekday()]:
             span = (h1 - h0) * 60
             for frac in (0.20, 0.75):
                 mins = h0 * 60 + int(round(span * frac / 5.0)) * 5
                 local = datetime(day.year, day.month, day.day, mins // 60, mins % 60, tzinfo=tz)
                 utc = local.astimezone(timezone.utc)
-                if utc >= earliest:
+                if utc >= earliest and utc not in skip:
                     out.append(utc)
                     if len(out) >= count:
                         return out
@@ -334,7 +358,7 @@ def main():
     if args.peak_windows or args.schedule or args.schedule_start:
         start = parse_start(args.schedule_start)
         if args.peak_windows:
-            slots = peak_slots(start, len(todo), args.schedule_tz)
+            slots = peak_slots(start, len(todo), args.schedule_tz, skip=taken_publish_times(state))
         else:
             slots = next_slots(start, len(todo), intervals)
         if len(slots) < len(todo):
