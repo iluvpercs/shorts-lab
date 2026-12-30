@@ -1,0 +1,5 @@
+#title: Blue LED: The Decades-Long Hunt That Won a Nobel Prize
+#counter: LED 1/3
+#desc: For decades, bright blue LEDs were the missing piece for white lighting and full-color screens. Follow for more everyday tech history.
+#tags: blue led, led history, shuji nakamura, nobel prize, led lights, how leds work, white led, tech history, hidden origins, everyday tech, inventions, tech trivia
+The bright white screen in your pocket starts with blue. One. Practical LEDs arrived in 1962, but they gave off dim, invisible infrared light, and the first visible ones were red. Two. Bright blue was the hard part. It was needed for white lighting and full-color screens, yet it stayed out of reach for decades. Three. In 1993, Shuji Nakamura demonstrated a high-brightness blue LED at Nichia, and he later shared the 2014 Nobel Prize in Physics with Hiroshi Amano and Isamu Akasaki. Follow for more tech history.

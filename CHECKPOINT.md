@@ -1,6 +1,6 @@
 # CHECKPOINT.md
 
-_Updated 2026-12-29 ~14:15 UTC (19:45 IST Tue)._
+_Updated 2026-12-30 ~17:00 UTC (22:30 IST Wed)._
 
 ## Goal
 - Faceless YouTube Shorts channel **Geeky Dork Tech** (PC / Windows / phone / AI quick wins + narrative tech-story Shorts; chalk stickman + curated stock photos + neural TTS + yellow karaoke captions; themes: blueprint, magazine, scrapbook, terminal, neon).
@@ -58,6 +58,12 @@ _Updated 2026-12-29 ~14:15 UTC (19:45 IST Tue)._
   - Queue after push: 108–113 (push run) → 114–119 (cron) → 120–125 → 126–131 → 132 + 154–158 → 159–163 → stories 134–153 last.
 
 ### In progress / pending
+- ✅ **30 Dec — classic pivot hit the 20–30 no-hit rule → swarm round 4 = NEW sub-format ("Hidden origin of everyday tech"), 20 scripts 184–203.**
+  - **Runs 29–30 Dec:** push run `52539408480` (29 Dec 14:17Z, 1h54m37s) **FAILED** — edge-tts `ConnectionClosedBeforeAudio` ×6 on script 172 (`pc-clock-wrong`), nothing uploaded, no state change (transient TTS drop, not a script problem). Cron `52613798617` (29 Dec 21:06Z, success 1h10m46s) re-rendered all 172 scripts fine and uploaded **132 + 154–158**. State at origin `cc60e55`: **147 uploaded** (001–132 + 134–143 + 154–158), **134 IG** (001–124 + 134–143). Not on IG yet: 125–132, 154–158 (IG step ran before they were public).
+  - **Schedule (IST):** Wed 30 Dec — 125 06:35, 126 08:15, 127 12:25, 128 13:30, 129 19:35, 130 21:15 · Thu 31 Dec — 131 06:35, 132 08:15, 154 12:25, 155 13:30, 156 19:35, 157 21:15 · Fri 1 Jan — 158 06:35. Next free slots (computed from state, `peak_slots` skip): Fri 1 Jan 08:15, 12:25, 13:30, 20:35, 22:15 IST + Sat 2 Jan 07:35 IST → next upload run takes **159–164**.
+  - **Views scrape 30 Dec 16:10Z (n=139 public, median 10, max 915, 16 zeros, 11 ≥100):** 106 = 66, 107 = 109 (old-theme "old gadget → free X" still the only pulse). Classic pivot 108–132: 25 public (130 live today; 131/132 not yet), **median 1, max 23** (122 Samsung battery), values 23, 13, 7, 7, 7, 4, 3, 2, 1, 1, 1, 1, 1, then zeros → **0 hits vs baseline 10 → 20–30 no-hit rule fires: change the idea, not the time.** Stories 134–143 still 0–12.
+  - **Swarm round 4 (30 Dec, 4 subagents):** instead of 20 more "hidden settings" quick tips, new sub-format **"Hidden origin of everyday tech"** (the study's "hidden story behind something you use every day"; our own nostalgia videos 031 = 277 and 032 = 139 were among the best). Same classic whiteboard look + default voice Andrew +8% (no theme/voice/rate headers), 25–33 s, 82–98 words, hook first sentence, `One. … Two. … Three. …` facts, closing "Follow for more …", every date/name checked on Wikipedia. Scripts **184–203**: 184 power symbol, 185 Bluetooth Viking king, 186 save icon floppy disk, 187 Wi-Fi is not "wireless fidelity", 188 F/J keyboard bumps, 189 QWERTY, 190 Ctrl+Alt+Del, 191 @ in email, 192 wooden first mouse, 193 first webcam coffee pot, 194 first text message, 195 Enter = Return, 196 Windows key, 197 blue LED, 198 WWW three Ws, 199 cursor arrow, 200 PlayStation shapes, 201 IBM 350 fridge drive, 202 Nokia tune, 203 USB symbol. Validated `validate_quick.py 184 203`: 0 flagged.
+  - **Queue order now (6/day):** 131–132 → 154–163 → 164–183 → **184–203** → stories 144–153 parked last. 184–203 start publishing ~6 Jan if the queue keeps its pace.
 - ✅ **29 Dec — slot-collision fix pushed + next batch uploading now.**
   - Cron `52410446937` (started 28 Dec 23:41Z, success 1h19m56s): uploaded **120–125**; IG posted **110–119** (10).
   - State at origin `63806d7`: **135 uploaded** (001–125 + 134–143), **129 IG** (001–119 + 134–143).

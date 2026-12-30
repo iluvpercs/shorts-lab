@@ -1,0 +1,5 @@
+#title: Windows Key: The 1994 Button With a 1970s Ancestor
+#counter: WINKEY 1/3
+#desc: The Windows key arrived on the Microsoft Natural Keyboard in 1994 to open the Start menu, but Apple and Unix workstations had similar keys first. Follow for more tech history.
+#tags: windows key, microsoft natural keyboard, windows 95, start menu, keyboard history, command key, super key, tech history, hidden origins, everyday tech, pc keyboard, tech trivia
+Your keyboard has a button Microsoft added in 1994. One. The Windows key debuted on the Microsoft Natural Keyboard, and Windows 95 used it to open the Start menu. Two. Keyboards needed it to earn the Designed for Windows logo, and adding two Windows keys plus a Menu key took the classic 101-key layout to 104 keys. Three. Apple's Command key came first in the 1980s, and before that, Super and Meta keys appeared on 1970s Lisp and Unix workstations. Follow for more tech history.

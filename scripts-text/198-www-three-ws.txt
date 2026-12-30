@@ -1,0 +1,5 @@
+#title: WWW Meaning: Why Web Addresses Start With Three Ws
+#counter: WWW 1/3
+#desc: The www prefix was never required; Internet hosts were named for their services, and a CERN mix-up turned it into a habit. Follow for more tech history.
+#tags: www, world wide web, tim berners-lee, web history, internet history, url, cern, domain names, tech history, hidden origins, everyday tech, tech trivia
+Those three Ws at the start of a web address are optional. One. Tim Berners-Lee invented the World Wide Web at CERN in 1989, and his first web server did not use those three Ws at all. Two. Internet hosts were long named for their services, like ftp for FTP servers and www for web servers. Three. According to CERN colleague Paolo Palazzi, the project page was meant to live at www.cern.ch, but the records were never switched, and everyone copied the pattern. Follow for more tech history.

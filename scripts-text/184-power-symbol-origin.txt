@@ -1,0 +1,5 @@
+#title: Why the Power Symbol Really Means 1 and 0
+#counter: POWER 1/3
+#desc: The power button hides binary code, with a line for 1 and a full circle for 0, combined in one symbol since 1973. Follow for more tech history.
+#tags: power symbol, power button, standby symbol, iec 60417, binary code, tech history, hidden meaning, computer icons, electronics, everyday tech, design history, tech facts
+Your power button is hiding a tiny binary secret. One. The straight line stands for the binary digit one, which simply means on. The full circle stands for zero, which means off. Two. Put them together and you get the familiar broken circle with a line through the top. Three. Technically, that is the standby symbol, meant for sleep or low power, not a full shutdown. The IEC standardized it in 1973, and it still looks the same on your devices today. Follow for more tech history.

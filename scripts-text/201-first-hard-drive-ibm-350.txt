@@ -1,0 +1,5 @@
+#title: The First Hard Drive Weighed About One Ton
+#counter: DRIVE 1/3
+#desc: IBM's 350 disk drive stored about 3.75 MB, weighed around a ton, and leased for $3,200 a month when it was announced in 1956. Follow for more hidden tech origins.
+#tags: first hard drive, ibm 350, ramac, hard drive history, ibm 305 ramac, computer history, storage history, tech history, hidden tech, retro tech, pc history, hard disk drive
+The first hard drive weighed a ton and held under 4 MB. One. IBM announced its 350 disk storage unit in September 1956 as part of the RAMAC computer system. It stored 5 million 6-bit characters, about 3.75 MB. Two. The cabinet stood 68 inches tall and held fifty 24-inch disks. It weighed about a ton, needed forklifts to move, and often flew on cargo planes. Three. The full system was called RAMAC, and it leased for $3,200 a month. IBM withdrew the 350 in 1969. Follow for more hidden tech origins.

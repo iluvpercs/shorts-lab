@@ -1,0 +1,5 @@
+#title: Why the Save Icon Is Still a Floppy Disk
+#counter: SAVE 1/3
+#desc: The save icon is a 3.5-inch floppy disk that held just 1.44 MB, yet it survived long after the drives vanished. Follow for more everyday tech origins.
+#tags: save icon, floppy disk, 3.5 inch floppy, tech history, skeuomorphism, computer icons, ui design, retro tech, everyday tech, hidden origins, tech facts, pc history
+Your favorite apps still save files to a dead format. One. The save icon is a 3.5-inch floppy disk, a plastic square that held about 1.44 megabytes. Two. The 3.5-inch disk arrived in 1983 and became the dominant format by the mid-1990s. By 1996, an estimated five billion floppy disks were in use around the world. Three. Sony ended sales of 3.5-inch disks in Japan in 2011, yet designers kept the icon in software because everyone still instantly recognizes it. Follow for more everyday tech origins.

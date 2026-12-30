@@ -1,0 +1,5 @@
+#title: Why Your Mouse Cursor Arrow Is Tilted
+#counter: CURSOR 1/3
+#desc: Your mouse cursor arrow is tilted for a reason, from its slide rule name to its Xerox PARC tilt and Apple's famous cursor shapes. Follow for more hidden tech origins.
+#tags: mouse cursor, cursor arrow, cursor origin, computer mouse, xerox parc, apple hypercard, susan kare, ui design, tech history, hidden tech, pc facts, computer history
+Your mouse cursor is tilted for a surprisingly practical reason. One. The word cursor comes from Latin, where it meant runner. On old slide rules, the sliding marker that lined up numbers carried the same name. Two. The tilted arrow goes back to Xerox PARC, where a 1981 document says the angle simply looked better on low-resolution screens. High-resolution displays arrived, but the tilt stuck. Three. Apple's HyperCard first used the pointing hand for links, and designer Susan Kare drew the Mac's I-beam cursor. Follow for more hidden tech origins.

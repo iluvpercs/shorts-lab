@@ -1,0 +1,5 @@
+#title: What the USB Trident Symbol Really Means
+#counter: USB 1/3
+#desc: The USB trident's circle, triangle, and square have no official explanation, so here are the popular theories and the standard's 1996 origin. Follow for more hidden tech origins.
+#tags: usb symbol, usb logo, usb trident, usb meaning, usb history, usb implementers forum, ajay bhatt, tech symbols, hidden meanings, tech history, computer facts, pc facts
+The USB trident's shapes have no official meaning. One. The logo is called a trident: one line splits into three branches tipped with a circle, a triangle, and a square. Two. Popular theories say the shapes stand for the different devices one standard can connect, or for the sea god Neptune's trident, but explanations rarely agree. Three. The standard arrived in 1996 from the USB Implementers Forum. Intel's Ajay Bhatt and his team helped develop it, and newer SuperSpeed logos add SS to the same trident. Follow for more hidden tech origins.

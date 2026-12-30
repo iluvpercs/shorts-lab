@@ -1,0 +1,5 @@
+#title: Why the Enter Key Is Really a Typewriter Return
+#counter: ENTER 1/3
+#desc: The Enter key began as a typewriter Return that slid the carriage back and advanced the paper a line. Follow for more everyday tech history.
+#tags: enter key, return key, typewriter, carriage return, keyboard history, typing history, enter vs return, tech history, hidden origins, everyday tech, keyboard facts, tech trivia
+That little Enter key is hiding a typewriter in plain sight. One. On a mechanical typewriter, finishing a line meant two separate moves: returning the carriage to the start, and advancing the paper one line. Two. Those two moves were often combined into a single Return key. Three. Computers added Enter, a key that usually triggers the default action in whatever program is active. On modern computers, both keys generally do the same job, and most laptops merge them into one. Follow for more tech history.

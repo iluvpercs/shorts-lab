@@ -1,0 +1,5 @@
+#title: Why Email Uses the @ Symbol
+#counter: EMAIL 1/3
+#desc: In 1971, Ray Tomlinson needed one character to connect user and machine, and the @ sign was sitting right there. Follow for more hidden tech origins.
+#tags: at symbol, email history, ray tomlinson, at sign, email address, internet history, arpanet, 1971, tech history, computer history, hidden tech origins, how email works
+The @ sign was an obscure key until email saved it. One. In 1971, Ray Tomlinson at BBN Technologies adapted a messaging program so ARPANET computers could swap mail. Two. He needed one symbol to separate the username from the machine. He picked @ because no one else used it, and it simply means at. Three. His first test message between two side-by-side machines was so forgettable he forgot it. The @ sign is centuries older, but email made it famous. Follow for more hidden tech origins.

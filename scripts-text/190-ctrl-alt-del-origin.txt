@@ -1,0 +1,5 @@
+#title: Ctrl+Alt+Del Was Never Meant for You
+#counter: CTRL 1/3
+#desc: Ctrl+Alt+Del started as a secret IBM fix and became the most famous keys on your keyboard. Follow for more hidden tech origins.
+#tags: ctrl alt del, control alt delete, keyboard shortcuts, ibm pc, david bradley, bill gates, pc history, computer history, tech history, hidden tech origins, windows history, three finger salute
+Ctrl+Alt+Del was never meant for you. One. In 1981, IBM engineer David Bradley needed a way to reboot the PC without flipping the power switch. Two. His first combo, Ctrl+Alt+Esc, was too easy to hit by accident. A colleague suggested Delete instead, because nobody could press all three keys with one hand. Three. It was only an internal debug tool, until IBM printed it in its technical manual and the world found it. Years later, Bradley joked that he invented it, but Bill Gates made it famous. Follow for more hidden tech origins.

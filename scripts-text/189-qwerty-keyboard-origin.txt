@@ -1,0 +1,5 @@
+#title: QWERTY Was Never Designed to Slow You Down
+#counter: QWERTY 1/3
+#desc: The real reason your keyboard reads QWERTY: a newspaper editor, a typewriter gamble, and a myth about slow typing. Follow for more hidden tech origins.
+#tags: qwerty, keyboard layout, keyboard history, christopher sholes, typewriter, remington, dvorak keyboard, tech history, computer history, hidden tech origins, pc history, typing
+QWERTY was never designed to slow you down. One. Christopher Latham Sholes, a newspaper editor in Kenosha, Wisconsin, built an early typewriter in the 1870s. Two. The famous story says the keys were scrambled to stop typebars jamming. It is a popular story, but possibly invented. Three. Remington bought the rights in 1873, and its 1878 No. 2 typewriter made the layout a hit. Later, the Dvorak layout, patented in 1936, promised faster typing, yet QWERTY stayed on our desks. Follow for more hidden tech origins.

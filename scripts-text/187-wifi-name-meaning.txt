@@ -1,0 +1,5 @@
+#title: Why Wi-Fi Never Stood for Wireless Fidelity
+#counter: WIFI 1/3
+#desc: Wi-Fi is not short for Wireless Fidelity; Interbrand coined the name in 1999 to echo hi-fi, and the slogan came later. Follow for more everyday tech origins.
+#tags: wifi, wi-fi, wireless fidelity, wifi meaning, tech history, interbrand, etymology, everyday tech, hidden origins, tech facts, internet history, word origins
+Wi-Fi does not stand for Wireless Fidelity. One. In 1999, a trade group hired branding firm Interbrand to name a wireless standard with the clunky title IEEE 802.11b Direct Sequence. Two. Interbrand wanted something catchier, so it borrowed the sound of hi-fi, which people linked to high quality. Three. The name was picked from a shortlist of ten names Interbrand proposed. The group later used Wireless Fidelity as an advertising slogan, which is how the myth was born. Follow for more everyday tech origins.

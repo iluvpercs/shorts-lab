@@ -1,0 +1,5 @@
+#title: Why Bluetooth Is Named After a Viking King
+#counter: BLUE 1/3
+#desc: Bluetooth is named after Harald Bluetooth, a 10th-century Danish king, and its logo hides his initials in two runes. Follow for more tech history.
+#tags: bluetooth, viking king, harald bluetooth, tech history, logo meaning, runes, etymology, wireless tech, everyday tech, hidden origins, tech facts, history facts
+Bluetooth is named after a Viking king from the 10th century. One. In 1997, Intel engineer Jim Kardach proposed the name for short-range wireless tech. He was inspired by stories about Harald Bluetooth, the Danish king who united his kingdom. Two. Kardach chose it to suggest that the technology unites communication protocols, just like Harald united Denmark. Three. The logo is a bind rune merging two Younger Futhark runes, H and B, his initials. The name was only meant to be a placeholder. Follow for more tech history.
